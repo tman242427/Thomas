@@ -6020,4 +6020,1811 @@ window.SUBJECTS = [
     }
   ]
 },
+  {
+    "id": "ancient-china",
+    "name": "Social Studies: Ancient China (Geography through the Han Dynasty)",
+    "emoji": "🐉",
+    "tagline": "Notes outline, flashcards & a new random practice test every time",
+    "intro": "Pick a mode to get ready for your Ancient China test. The practice test gives you a brand-new set of questions every time. You've got this! 💪",
+    "lessons": [
+      {
+        "id": 1,
+        "name": "Geography"
+      },
+      {
+        "id": 2,
+        "name": "Shang Dynasty"
+      },
+      {
+        "id": 3,
+        "name": "Zhou Dynasty & Philosophy"
+      },
+      {
+        "id": 4,
+        "name": "Qin Dynasty"
+      },
+      {
+        "id": 5,
+        "name": "Han Dynasty"
+      }
+    ],
+    "notes": [
+      {
+        "id": "n1",
+        "short": "Geography",
+        "title": "Geography of Ancient China",
+        "html": "<h2>I. Geography of Ancient China</h2>\n<p><em>Learning objective: explain how geography shaped early Chinese civilization and describe how the Shang, Zhou, Qin, and Han dynasties ruled China.</em></p>\n<p><strong>Essential question:</strong> How did China grow from early farming communities into a large empire?</p>\n<ul>\n<li><strong>Huang He (Yellow River):</strong> flows through <strong>northern China</strong>. It carries a fine yellow soil called <strong>loess</strong>. Floods could leave behind <strong>fertile soil</strong> for farming, but they could also <strong>destroy homes and crops</strong>.</li>\n<li><strong>Chang Jiang (Yangtze River):</strong> flows through <strong>central China</strong>. The warmer, wetter lands along it were well suited for growing <strong>rice</strong>.</li>\n<li><strong>Natural barriers:</strong> the <strong>Himalayas</strong>, the <strong>Gobi Desert</strong>, and the <strong>Pacific Ocean</strong> made travel difficult in some directions. People still traded and traveled through mountain passes and across deserts.</li>\n<li><strong>Early settlements:</strong> people settled near rivers for <strong>fresh water and fertile farmland</strong>. Northern farmers grew crops such as <strong>millet</strong>, while <strong>rice</strong> was especially important farther south.</li>\n</ul>\n<p><strong>Quick review:</strong> rivers supported farming and early settlements.</p>"
+      },
+      {
+        "id": "n2",
+        "short": "Shang",
+        "title": "Shang Dynasty (c. 1600–1046 BCE)",
+        "html": "<h2>II. Shang Dynasty, c. 1600–1046 BCE</h2>\n<ul>\n<li><strong>Government:</strong> Shang kings ruled with the help of <strong>nobles and armies</strong>. <strong>Farmers</strong> made up much of the population.</li>\n<li><strong>Bronze working:</strong> skilled artisans made <strong>bronze weapons and vessels</strong> used in religious ceremonies.</li>\n<li><strong>Religion:</strong> the Shang <strong>honored their ancestors</strong> and believed they could influence events in the living world.</li>\n<li><strong>Oracle bones:</strong> Shang rulers asked questions about harvests, warfare, and other concerns. Specialists <strong>heated animal bones or turtle shells</strong> and interpreted the <strong>cracks</strong>. The inscriptions on these bones are among the <strong>earliest surviving examples of Chinese writing</strong>.</li>\n</ul>\n<p><strong>Quick review:</strong> oracle bones preserve early Chinese writing.</p>"
+      },
+      {
+        "id": "n3",
+        "short": "Zhou",
+        "title": "Zhou Dynasty (c. 1046–256 BCE)",
+        "html": "<h2>III. Zhou Dynasty, c. 1046–256 BCE</h2>\n<ul>\n<li><strong>Mandate of Heaven:</strong> the Zhou claimed that <strong>Heaven gave a ruler the right to govern</strong>. An unjust ruler could <strong>lose</strong> that right. The Zhou used this idea to explain why they had <strong>overthrown the Shang</strong>.</li>\n<li><strong>Feudalism:</strong> Zhou kings granted control of <strong>land to nobles</strong> in exchange for <strong>loyalty and military support</strong>. As nobles grew more powerful, Zhou kings <strong>lost control</strong>.</li>\n<li><strong>Warring States Period:</strong> rival states fought for land and power. During this time of conflict, thinkers offered <strong>different ideas about how to restore order</strong>.</li>\n</ul>\n<p><strong>Quick review:</strong> the Mandate of Heaven explained why rulers could gain or lose power.</p>"
+      },
+      {
+        "id": "n4",
+        "short": "Philosophy",
+        "title": "Philosophy: Confucianism, Daoism, Legalism",
+        "html": "<h2>IV. Philosophy (main ideas)</h2>\n<ul>\n<li><strong>Confucianism:</strong> people should <strong>fulfill their responsibilities</strong>, <strong>respect their families</strong>, and <strong>follow the example of ethical leaders</strong>.</li>\n<li><strong>Daoism:</strong> people should <strong>live simply</strong> and in <strong>harmony with the Dao</strong>, or \"the Way.\"</li>\n<li><strong>Legalism:</strong> rulers could maintain order through <strong>strict laws, clear rewards, and harsh punishments</strong>.</li>\n</ul>\n<p>The <strong>Qin</strong> used <strong>Legalist</strong> ideas to enforce order. The <strong>Han</strong> gave <strong>Confucian</strong> ideas a greater role.</p>"
+      },
+      {
+        "id": "n5",
+        "short": "Qin",
+        "title": "Qin Dynasty (221–206 BCE)",
+        "html": "<h2>V. Qin Dynasty, 221–206 BCE</h2>\n<ul>\n<li><strong>Unification:</strong> in 221 BCE the Qin conquered the last rival state. <strong>Qin Shi Huang</strong> became the <strong>first emperor</strong> of a unified China.</li>\n<li><strong>Centralized government:</strong> the emperor <strong>appointed officials</strong> to govern regions and used <strong>Legalist</strong> ideas to enforce order.</li>\n<li><strong>Standardization:</strong> the Qin made <strong>writing, money, weights, and measures</strong> more consistent across the empire. This made trade and government recordkeeping easier.</li>\n<li><strong>Major projects:</strong> the Qin built <strong>roads</strong> and connected or extended existing <strong>northern walls</strong>. The <strong>Terracotta Army</strong>, made up of thousands of clay figures, was buried near the emperor's tomb.</li>\n<li><strong>Fall of the Qin:</strong> heavy demands for labor and harsh rule fueled resentment. <strong>Rebellions</strong> helped bring down the dynasty after the first emperor died.</li>\n</ul>\n<p><strong>Quick review:</strong> the first emperor unified China and standardized important systems.</p>"
+      },
+      {
+        "id": "n6",
+        "short": "Han",
+        "title": "Han Dynasty (202 BCE–220 CE)",
+        "html": "<h2>VI. Han Dynasty, 202 BCE–220 CE</h2>\n<ul>\n<li><strong>Founding:</strong> <strong>Liu Bang</strong>, also known as <strong>Emperor Gaozu</strong>, founded the Han dynasty after defeating his rivals in the struggle that followed the Qin collapse.</li>\n<li><strong>Government:</strong> the Han kept a <strong>centralized government</strong> and gave <strong>Confucian</strong> ideas a greater role. Education in Confucian texts became important for many people preparing for government service.</li>\n<li><strong>Expansion:</strong> under <strong>Emperor Wu</strong>, the Han expanded their territory and increased contact with <strong>Central Asia</strong>.</li>\n<li><strong>Silk Road:</strong> a network of trade routes connected China with Central Asia and lands farther west. Merchants carried goods such as <strong>silk</strong>, and travelers helped spread <strong>ideas and technologies</strong>.</li>\n<li><strong>Inventions and learning:</strong> <strong>papermaking</strong> improved during the Han, making it easier to keep records and share written ideas.</li>\n<li><strong>End of the Han:</strong> rebellions and struggles for power weakened the government. The last Han emperor gave up the throne in <strong>220 CE</strong>.</li>\n</ul>\n<p><strong>Quick review:</strong> Confucian ideas shaped government, and Silk Road trade expanded.</p>"
+      },
+      {
+        "id": "n7",
+        "short": "Review",
+        "title": "Quick Review & Check for Understanding",
+        "html": "<h2>VII. Quick Review</h2>\n<ul>\n<li><strong>Geography:</strong> rivers supported farming and early settlements.</li>\n<li><strong>Shang:</strong> oracle bones preserve early Chinese writing.</li>\n<li><strong>Zhou:</strong> the Mandate of Heaven explained why rulers could gain or lose power.</li>\n<li><strong>Qin:</strong> the first emperor unified China and standardized important systems.</li>\n<li><strong>Han:</strong> Confucian ideas shaped government, and Silk Road trade expanded.</li>\n</ul>\n<h3>Check for understanding</h3>\n<p><strong>How did the Qin make it easier to govern a unified China?</strong><br>They used a centralized government (the emperor appointed officials to govern regions, with Legalist ideas to enforce order) and standardized writing, money, weights, and measures, which made trade and government recordkeeping easier.</p>\n<p><strong>What is one way the Han built on what the Qin had started?</strong><br>The Han kept a centralized government (while giving Confucian ideas a greater role).</p>\n<h3>Timeline</h3>\n<ul>\n<li>c. 1600–1046 BCE: Shang</li>\n<li>c. 1046–256 BCE: Zhou (Warring States Period near the end)</li>\n<li>221–206 BCE: Qin</li>\n<li>202 BCE–220 CE: Han</li>\n</ul>"
+      }
+    ],
+    "flashcards": [
+      {
+        "term": "Huang He (Yellow River)",
+        "def": "Flows through northern China and carries fine yellow soil called loess. Floods left fertile soil but could also destroy homes and crops.",
+        "lesson": 1
+      },
+      {
+        "term": "Loess",
+        "def": "The fine yellow soil carried by the Huang He.",
+        "lesson": 1
+      },
+      {
+        "term": "Chang Jiang (Yangtze River)",
+        "def": "Flows through central China; its warmer, wetter lands were well suited for growing rice.",
+        "lesson": 1
+      },
+      {
+        "term": "Natural barriers",
+        "def": "The Himalayas, the Gobi Desert, and the Pacific Ocean made travel difficult in some directions. People still traveled through mountain passes and across deserts.",
+        "lesson": 1
+      },
+      {
+        "term": "Why did people settle near rivers?",
+        "def": "For fresh water and fertile farmland.",
+        "lesson": 1
+      },
+      {
+        "term": "Millet vs. rice",
+        "def": "Northern farmers grew crops such as millet; rice was especially important farther south.",
+        "lesson": 1
+      },
+      {
+        "term": "Essential question",
+        "def": "How did China grow from early farming communities into a large empire?",
+        "lesson": 1
+      },
+      {
+        "term": "Shang Dynasty (dates)",
+        "def": "c. 1600–1046 BCE.",
+        "lesson": 2
+      },
+      {
+        "term": "Shang government",
+        "def": "Kings ruled with the help of nobles and armies. Farmers made up much of the population.",
+        "lesson": 2
+      },
+      {
+        "term": "Shang bronze working",
+        "def": "Skilled artisans made bronze weapons and vessels used in religious ceremonies.",
+        "lesson": 2
+      },
+      {
+        "term": "Shang religion",
+        "def": "The Shang honored their ancestors and believed they could influence events in the living world.",
+        "lesson": 2
+      },
+      {
+        "term": "Oracle bones",
+        "def": "Shang rulers asked questions about harvests, warfare, and other concerns. Specialists heated animal bones or turtle shells and interpreted the cracks.",
+        "lesson": 2
+      },
+      {
+        "term": "Why oracle bones matter",
+        "def": "Their inscriptions are among the earliest surviving examples of Chinese writing.",
+        "lesson": 2
+      },
+      {
+        "term": "Zhou Dynasty (dates)",
+        "def": "c. 1046–256 BCE.",
+        "lesson": 3
+      },
+      {
+        "term": "Mandate of Heaven",
+        "def": "The Zhou claimed Heaven gave a ruler the right to govern. An unjust ruler could lose that right. The Zhou used it to explain why they overthrew the Shang.",
+        "lesson": 3
+      },
+      {
+        "term": "Feudalism",
+        "def": "Zhou kings granted control of land to nobles in exchange for loyalty and military support. As nobles grew more powerful, Zhou kings lost control.",
+        "lesson": 3
+      },
+      {
+        "term": "Warring States Period",
+        "def": "Rival states fought for land and power. Thinkers offered different ideas about how to restore order.",
+        "lesson": 3
+      },
+      {
+        "term": "Confucianism",
+        "def": "People should fulfill their responsibilities, respect their families, and follow the example of ethical leaders.",
+        "lesson": 3
+      },
+      {
+        "term": "Daoism",
+        "def": "People should live simply and in harmony with the Dao, or \"the Way.\"",
+        "lesson": 3
+      },
+      {
+        "term": "Legalism",
+        "def": "Rulers could maintain order through strict laws, clear rewards, and harsh punishments.",
+        "lesson": 3
+      },
+      {
+        "term": "Qin Dynasty (dates)",
+        "def": "221–206 BCE.",
+        "lesson": 4
+      },
+      {
+        "term": "Unification (221 BCE)",
+        "def": "The Qin conquered the last rival state. Qin Shi Huang became the first emperor of a unified China.",
+        "lesson": 4
+      },
+      {
+        "term": "Qin centralized government",
+        "def": "The emperor appointed officials to govern regions and used Legalist ideas to enforce order.",
+        "lesson": 4
+      },
+      {
+        "term": "Standardization",
+        "def": "The Qin made writing, money, weights, and measures more consistent across the empire, making trade and government recordkeeping easier.",
+        "lesson": 4
+      },
+      {
+        "term": "Qin major projects",
+        "def": "Built roads and connected or extended existing northern walls.",
+        "lesson": 4
+      },
+      {
+        "term": "Terracotta Army",
+        "def": "Thousands of clay figures buried near the first emperor's tomb.",
+        "lesson": 4
+      },
+      {
+        "term": "Fall of the Qin",
+        "def": "Heavy demands for labor and harsh rule fueled resentment. Rebellions helped bring down the dynasty after the first emperor died.",
+        "lesson": 4
+      },
+      {
+        "term": "Han Dynasty (dates)",
+        "def": "202 BCE–220 CE.",
+        "lesson": 5
+      },
+      {
+        "term": "Liu Bang (Emperor Gaozu)",
+        "def": "Founded the Han dynasty after defeating his rivals in the struggle that followed the Qin collapse.",
+        "lesson": 5
+      },
+      {
+        "term": "Han government",
+        "def": "Kept a centralized government and gave Confucian ideas a greater role. Education in Confucian texts became important for government service.",
+        "lesson": 5
+      },
+      {
+        "term": "Emperor Wu",
+        "def": "Under him, the Han expanded their territory and increased contact with Central Asia.",
+        "lesson": 5
+      },
+      {
+        "term": "Silk Road",
+        "def": "A network of trade routes connecting China with Central Asia and lands farther west. Merchants carried goods such as silk, and travelers spread ideas and technologies.",
+        "lesson": 5
+      },
+      {
+        "term": "Papermaking",
+        "def": "Improved during the Han, making it easier to keep records and share written ideas.",
+        "lesson": 5
+      },
+      {
+        "term": "End of the Han",
+        "def": "Rebellions and struggles for power weakened the government. The last Han emperor gave up the throne in 220 CE.",
+        "lesson": 5
+      },
+      {
+        "term": "How did the Qin make it easier to govern?",
+        "def": "Centralized government with appointed officials, plus standardized writing, money, weights, and measures.",
+        "lesson": 4
+      },
+      {
+        "term": "How did the Han build on the Qin?",
+        "def": "They kept a centralized government (and gave Confucian ideas a greater role).",
+        "lesson": 5
+      }
+    ],
+    "tests": [
+      {
+        "id": "china-practice",
+        "name": "Ancient China Practice Test",
+        "desc": "20–25 questions · multiple choice, true/false & matching · a different test every time",
+        "bank": {
+          "min": 20,
+          "max": 25,
+          "matchGroups": 3,
+          "mc": [
+            {
+              "fact": "g1",
+              "lesson": 1,
+              "q": "Which river flows through northern China?",
+              "a": "Huang He (Yellow River)",
+              "d": [
+                "Chang Jiang (Yangtze River)",
+                "Nile River",
+                "Indus River",
+                "Tigris River"
+              ],
+              "explain": "The Huang He flows through northern China."
+            },
+            {
+              "fact": "g4",
+              "lesson": 1,
+              "q": "Which river's warmer, wetter lands were well suited for growing rice?",
+              "a": "Chang Jiang (Yangtze River)",
+              "d": [
+                "Huang He (Yellow River)",
+                "Nile River",
+                "Indus River",
+                "Tigris River"
+              ],
+              "explain": "The warmer, wetter lands along the Chang Jiang were well suited for rice."
+            },
+            {
+              "fact": "g2",
+              "lesson": 1,
+              "q": "What is loess?",
+              "a": "A fine yellow soil carried by the Huang He",
+              "d": [
+                "A type of bronze used for ceremonial vessels",
+                "A crop grown in southern China",
+                "A mountain pass used by traders",
+                "A kind of cloth made from silkworms"
+              ],
+              "explain": "Loess is the fine yellow soil carried by the Huang He."
+            },
+            {
+              "fact": "g2",
+              "lesson": 1,
+              "q": "The Huang He carries a fine yellow soil called what?",
+              "a": "Loess",
+              "d": [
+                "Millet",
+                "Bronze",
+                "Silk",
+                "Paper"
+              ],
+              "explain": "The fine yellow soil is called loess."
+            },
+            {
+              "fact": "g3",
+              "lesson": 1,
+              "q": "How could floods of the Huang He help early farmers?",
+              "a": "They left behind fertile soil for farming",
+              "d": [
+                "They built walls that kept out invaders",
+                "They created new mountain passes",
+                "They turned the land into a desert",
+                "They carried bronze to the villages"
+              ],
+              "explain": "Floods could leave fertile soil, but they could also destroy homes and crops."
+            },
+            {
+              "fact": "g3",
+              "lesson": 1,
+              "q": "What was the downside of Huang He floods?",
+              "a": "They could destroy homes and crops",
+              "d": [
+                "They stopped all trade with Central Asia",
+                "They made rice impossible to grow in the south",
+                "They buried the oracle bones",
+                "They ended the Zhou dynasty"
+              ],
+              "explain": "Floods brought fertile soil but could also destroy homes and crops."
+            },
+            {
+              "fact": "g7",
+              "lesson": 1,
+              "q": "Which crop did northern farmers grow?",
+              "a": "Millet",
+              "d": [
+                "Corn",
+                "Potatoes",
+                "Oranges",
+                "Tomatoes"
+              ],
+              "explain": "Northern farmers grew crops such as millet."
+            },
+            {
+              "fact": "g4",
+              "lesson": 1,
+              "q": "Which crop was especially important farther south in China?",
+              "a": "Rice",
+              "d": [
+                "Millet",
+                "Corn",
+                "Potatoes",
+                "Tomatoes"
+              ],
+              "explain": "Rice was especially important farther south."
+            },
+            {
+              "fact": "g5",
+              "lesson": 1,
+              "q": "Which of these was a natural barrier that made travel difficult in some directions?",
+              "a": "Gobi Desert",
+              "d": [
+                "Huang He",
+                "Chang Jiang",
+                "Silk Road",
+                "Loess"
+              ],
+              "explain": "The Himalayas, the Gobi Desert, and the Pacific Ocean were natural barriers."
+            },
+            {
+              "fact": "g5",
+              "lesson": 1,
+              "q": "Which of these was a natural barrier for ancient China?",
+              "a": "Himalayas",
+              "d": [
+                "Huang He",
+                "Chang Jiang",
+                "Terracotta Army",
+                "Anyang"
+              ],
+              "explain": "The Himalayas, Gobi Desert, and Pacific Ocean were natural barriers."
+            },
+            {
+              "fact": "g5",
+              "lesson": 1,
+              "q": "Even with natural barriers, how did people still trade and travel?",
+              "a": "Through mountain passes and across deserts",
+              "d": [
+                "They never traveled; the barriers stopped all trade",
+                "They tunneled under the mountains",
+                "They crossed the Pacific Ocean in huge ships"
+              ],
+              "explain": "People still traded and traveled through mountain passes and across deserts."
+            },
+            {
+              "fact": "g6",
+              "lesson": 1,
+              "q": "Why did early people settle near rivers?",
+              "a": "For fresh water and fertile farmland",
+              "d": [
+                "To be close to oracle bone specialists",
+                "To be near the Terracotta Army",
+                "To avoid farming",
+                "To block the mountain passes"
+              ],
+              "explain": "People settled near rivers for fresh water and fertile farmland."
+            },
+            {
+              "fact": "s1",
+              "lesson": 2,
+              "q": "Which dynasty ruled China c. 1600–1046 BCE?",
+              "a": "Shang",
+              "d": [
+                "Zhou",
+                "Qin",
+                "Han"
+              ],
+              "explain": "The Shang dynasty ruled c. 1600–1046 BCE."
+            },
+            {
+              "fact": "s2",
+              "lesson": 2,
+              "q": "How did Shang kings rule?",
+              "a": "With the help of nobles and armies",
+              "d": [
+                "By appointing officials in every region",
+                "By asking Confucian scholars to run the government",
+                "By following the Mandate of Heaven to overthrow the Zhou"
+              ],
+              "explain": "Shang kings ruled with the help of nobles and armies."
+            },
+            {
+              "fact": "s3",
+              "lesson": 2,
+              "q": "Who made up much of the Shang population?",
+              "a": "Farmers",
+              "d": [
+                "Emperors",
+                "Silk Road merchants",
+                "Legalist officials",
+                "Terracotta soldiers"
+              ],
+              "explain": "Farmers made up much of the Shang population."
+            },
+            {
+              "fact": "s4",
+              "lesson": 2,
+              "q": "What did skilled Shang artisans make from bronze?",
+              "a": "Weapons and vessels used in religious ceremonies",
+              "d": [
+                "Paper for keeping records",
+                "The Terracotta Army",
+                "Standardized coins for the whole empire"
+              ],
+              "explain": "Shang artisans made bronze weapons and ceremonial vessels."
+            },
+            {
+              "fact": "s5",
+              "lesson": 2,
+              "q": "What did the Shang believe about their ancestors?",
+              "a": "Ancestors could influence events in the living world",
+              "d": [
+                "Ancestors had no effect on the living",
+                "Ancestors gave rulers the Mandate of Heaven",
+                "Ancestors should be ignored in favor of strict laws"
+              ],
+              "explain": "The Shang honored their ancestors and believed they could influence events in the living world."
+            },
+            {
+              "fact": "s6",
+              "lesson": 2,
+              "q": "What were oracle bones used for?",
+              "a": "Asking questions about harvests, warfare, and other concerns",
+              "d": [
+                "Writing laws for the Qin emperor",
+                "Measuring weights and distances",
+                "Building roads and walls",
+                "Trading goods along the Silk Road"
+              ],
+              "explain": "Shang rulers asked questions about harvests, warfare, and other concerns."
+            },
+            {
+              "fact": "s7",
+              "lesson": 2,
+              "q": "How did specialists get answers from oracle bones?",
+              "a": "They heated the bones or shells and interpreted the cracks",
+              "d": [
+                "They read Confucian texts aloud",
+                "They counted the rings on bronze vessels",
+                "They threw the bones into the Huang He"
+              ],
+              "explain": "Specialists heated animal bones or turtle shells and interpreted the cracks."
+            },
+            {
+              "fact": "s8",
+              "lesson": 2,
+              "q": "Why are the inscriptions on oracle bones important?",
+              "a": "They are among the earliest surviving examples of Chinese writing",
+              "d": [
+                "They list the laws of the Qin dynasty",
+                "They are maps of the Silk Road",
+                "They record the Mandate of Heaven"
+              ],
+              "explain": "Oracle-bone inscriptions are among the earliest surviving examples of Chinese writing."
+            },
+            {
+              "fact": "s8",
+              "lesson": 2,
+              "q": "Which dynasty's oracle bones preserve some of the earliest Chinese writing?",
+              "a": "Shang",
+              "d": [
+                "Zhou",
+                "Qin",
+                "Han"
+              ],
+              "explain": "Shang oracle bones preserve early Chinese writing."
+            },
+            {
+              "fact": "z1",
+              "lesson": 3,
+              "q": "Which dynasty ruled China c. 1046–256 BCE?",
+              "a": "Zhou",
+              "d": [
+                "Shang",
+                "Qin",
+                "Han"
+              ],
+              "explain": "The Zhou dynasty ruled c. 1046–256 BCE."
+            },
+            {
+              "fact": "z2",
+              "lesson": 3,
+              "q": "What was the Mandate of Heaven?",
+              "a": "The idea that Heaven gave a ruler the right to govern",
+              "d": [
+                "A tax paid by farmers",
+                "A law that standardized money",
+                "A trade route to Central Asia",
+                "A test for government workers"
+              ],
+              "explain": "The Zhou claimed that Heaven gave a ruler the right to govern."
+            },
+            {
+              "fact": "z3",
+              "lesson": 3,
+              "q": "According to the Mandate of Heaven, what could happen to an unjust ruler?",
+              "a": "He could lose the right to govern",
+              "d": [
+                "He would be given more land",
+                "He would automatically become emperor",
+                "He would become more powerful"
+              ],
+              "explain": "An unjust ruler could lose the right to govern."
+            },
+            {
+              "fact": "z4",
+              "lesson": 3,
+              "q": "Why did the Zhou use the Mandate of Heaven?",
+              "a": "To explain why they had overthrown the Shang",
+              "d": [
+                "To explain why they built the Terracotta Army",
+                "To explain how the Silk Road began",
+                "To explain why the Qin fell"
+              ],
+              "explain": "The Zhou used it to explain why they had overthrown the Shang."
+            },
+            {
+              "fact": "z5",
+              "lesson": 3,
+              "q": "In Zhou feudalism, what did nobles give in exchange for control of land?",
+              "a": "Loyalty and military support",
+              "d": [
+                "Oracle bones",
+                "Bronze vessels",
+                "Silk and paper"
+              ],
+              "explain": "Nobles received land in exchange for loyalty and military support."
+            },
+            {
+              "fact": "z6",
+              "lesson": 3,
+              "q": "What happened as Zhou nobles grew more powerful?",
+              "a": "Zhou kings lost control",
+              "d": [
+                "Zhou kings gained more control",
+                "The Qin were defeated",
+                "The Han dynasty began"
+              ],
+              "explain": "As nobles grew more powerful, Zhou kings lost control."
+            },
+            {
+              "fact": "z7",
+              "lesson": 3,
+              "q": "What was the Warring States Period?",
+              "a": "A time when rival states fought for land and power",
+              "d": [
+                "A time of peace under one emperor",
+                "A time of Silk Road trade with Central Asia",
+                "A time when Shang kings used oracle bones"
+              ],
+              "explain": "During the Warring States Period, rival states fought for land and power."
+            },
+            {
+              "fact": "z8",
+              "lesson": 3,
+              "q": "During the Warring States Period, what did thinkers offer?",
+              "a": "Different ideas about how to restore order",
+              "d": [
+                "Plans to build the Terracotta Army",
+                "Methods for improving papermaking",
+                "New ways to read oracle bones"
+              ],
+              "explain": "Thinkers offered different ideas about how to restore order."
+            },
+            {
+              "fact": "p1",
+              "lesson": 3,
+              "q": "Which philosophy taught that people should fulfill their responsibilities, respect their families, and follow ethical leaders?",
+              "a": "Confucianism",
+              "d": [
+                "Daoism",
+                "Legalism",
+                "Feudalism"
+              ],
+              "explain": "That is Confucianism."
+            },
+            {
+              "fact": "p2",
+              "lesson": 3,
+              "q": "Which philosophy says people should live simply and in harmony with the Dao?",
+              "a": "Daoism",
+              "d": [
+                "Confucianism",
+                "Legalism",
+                "The Mandate of Heaven"
+              ],
+              "explain": "That is Daoism."
+            },
+            {
+              "fact": "p3",
+              "lesson": 3,
+              "q": "Which philosophy says rulers can keep order through strict laws, clear rewards, and harsh punishments?",
+              "a": "Legalism",
+              "d": [
+                "Confucianism",
+                "Daoism",
+                "The Mandate of Heaven"
+              ],
+              "explain": "That is Legalism."
+            },
+            {
+              "fact": "p3",
+              "lesson": 3,
+              "q": "A ruler says, \"If the punishments are harsh and the rewards are clear, people will obey.\" Which philosophy is this?",
+              "a": "Legalism",
+              "d": [
+                "Confucianism",
+                "Daoism",
+                "Feudalism"
+              ],
+              "explain": "Strict laws, clear rewards, and harsh punishments are Legalist ideas."
+            },
+            {
+              "fact": "p2",
+              "lesson": 3,
+              "q": "In Daoism, what does the word \"Dao\" mean?",
+              "a": "The Way",
+              "d": [
+                "The Law",
+                "The Emperor",
+                "The River"
+              ],
+              "explain": "Dao means \"the Way.\""
+            },
+            {
+              "fact": "p4",
+              "lesson": 3,
+              "q": "Which dynasty used Legalist ideas to enforce order?",
+              "a": "Qin",
+              "d": [
+                "Han",
+                "Shang",
+                "Zhou"
+              ],
+              "explain": "The Qin used Legalist ideas to enforce order."
+            },
+            {
+              "fact": "p5",
+              "lesson": 3,
+              "q": "Which philosophy's ideas had a greater role in Han government?",
+              "a": "Confucianism",
+              "d": [
+                "Legalism",
+                "Daoism",
+                "Oracle-bone religion"
+              ],
+              "explain": "The Han gave Confucian ideas a greater role."
+            },
+            {
+              "fact": "q1",
+              "lesson": 4,
+              "q": "Who became the first emperor of a unified China in 221 BCE?",
+              "a": "Qin Shi Huang",
+              "d": [
+                "Liu Bang",
+                "Emperor Wu",
+                "Emperor Gaozu"
+              ],
+              "explain": "Qin Shi Huang became the first emperor of a unified China."
+            },
+            {
+              "fact": "q2",
+              "lesson": 4,
+              "q": "What happened in 221 BCE?",
+              "a": "The Qin conquered the last rival state",
+              "d": [
+                "The Han dynasty was founded",
+                "The last Han emperor gave up the throne",
+                "The Zhou overthrew the Shang"
+              ],
+              "explain": "In 221 BCE the Qin conquered the last rival state."
+            },
+            {
+              "fact": "q3",
+              "lesson": 4,
+              "q": "How did the Qin emperor govern the regions of China?",
+              "a": "He appointed officials to govern them",
+              "d": [
+                "He gave the land to nobles in exchange for loyalty",
+                "He asked oracle bones who should rule",
+                "He let every region rule itself"
+              ],
+              "explain": "The Qin used a centralized government with appointed officials."
+            },
+            {
+              "fact": "q4",
+              "lesson": 4,
+              "q": "What did the Qin make more consistent across the empire?",
+              "a": "Writing, money, weights, and measures",
+              "d": [
+                "Religious ceremonies and burial customs",
+                "The crops grown in each region",
+                "The rivers and mountains"
+              ],
+              "explain": "The Qin standardized writing, money, weights, and measures."
+            },
+            {
+              "fact": "q4",
+              "lesson": 4,
+              "q": "Why did standardization help the Qin?",
+              "a": "It made trade and government recordkeeping easier",
+              "d": [
+                "It ended all rebellions",
+                "It stopped the Huang He from flooding",
+                "It created the Silk Road"
+              ],
+              "explain": "Standardization made trade and government recordkeeping easier."
+            },
+            {
+              "fact": "q5",
+              "lesson": 4,
+              "q": "What is the Terracotta Army?",
+              "a": "Thousands of clay figures buried near the emperor's tomb",
+              "d": [
+                "A real army that defended the northern walls",
+                "The army that overthrew the Qin",
+                "Zhou soldiers from the Warring States Period"
+              ],
+              "explain": "The Terracotta Army was made of thousands of clay figures buried near the emperor's tomb."
+            },
+            {
+              "fact": "q6",
+              "lesson": 4,
+              "q": "What did the Qin do with the northern walls?",
+              "a": "Connected or extended existing walls",
+              "d": [
+                "Tore them all down",
+                "Built them only in the south",
+                "Ignored them completely"
+              ],
+              "explain": "The Qin built roads and connected or extended existing northern walls."
+            },
+            {
+              "fact": "q7",
+              "lesson": 4,
+              "q": "What helped bring down the Qin dynasty?",
+              "a": "Heavy demands for labor, harsh rule, and rebellions",
+              "d": [
+                "Natural barriers such as the Himalayas",
+                "Too much Silk Road trade",
+                "The spread of papermaking"
+              ],
+              "explain": "Heavy labor demands and harsh rule fueled resentment, and rebellions helped bring the Qin down."
+            },
+            {
+              "fact": "q8",
+              "lesson": 4,
+              "q": "Which dynasty ruled China from 221 to 206 BCE?",
+              "a": "Qin",
+              "d": [
+                "Shang",
+                "Zhou",
+                "Han"
+              ],
+              "explain": "The Qin dynasty ruled 221–206 BCE."
+            },
+            {
+              "fact": "h1",
+              "lesson": 5,
+              "q": "Who founded the Han dynasty?",
+              "a": "Liu Bang (Emperor Gaozu)",
+              "d": [
+                "Qin Shi Huang",
+                "Emperor Wu",
+                "Confucius"
+              ],
+              "explain": "Liu Bang, also known as Emperor Gaozu, founded the Han dynasty."
+            },
+            {
+              "fact": "h2",
+              "lesson": 5,
+              "q": "How did the Han treat Confucian ideas in government?",
+              "a": "They gave them a greater role",
+              "d": [
+                "They banned them",
+                "They replaced them with Legalism",
+                "They ignored them"
+              ],
+              "explain": "The Han gave Confucian ideas a greater role."
+            },
+            {
+              "fact": "h3",
+              "lesson": 5,
+              "q": "What became important for many people preparing for Han government service?",
+              "a": "Education in Confucian texts",
+              "d": [
+                "Learning to read oracle bones",
+                "Training as a bronze artisan",
+                "Mastering Legalist punishments"
+              ],
+              "explain": "Education in Confucian texts became important for government service."
+            },
+            {
+              "fact": "h4",
+              "lesson": 5,
+              "q": "Under which emperor did the Han expand their territory and increase contact with Central Asia?",
+              "a": "Emperor Wu",
+              "d": [
+                "Qin Shi Huang",
+                "Liu Bang",
+                "The Shang kings"
+              ],
+              "explain": "Under Emperor Wu, the Han expanded and increased contact with Central Asia."
+            },
+            {
+              "fact": "h5",
+              "lesson": 5,
+              "q": "What was the Silk Road?",
+              "a": "A network of trade routes connecting China with Central Asia and lands farther west",
+              "d": [
+                "A single road built by Qin Shi Huang",
+                "A river in northern China",
+                "A wall along the northern border"
+              ],
+              "explain": "The Silk Road was a network of trade routes."
+            },
+            {
+              "fact": "h6",
+              "lesson": 5,
+              "q": "Besides goods like silk, what did Silk Road travelers help spread?",
+              "a": "Ideas and technologies",
+              "d": [
+                "Oracle bones",
+                "Legalist punishments",
+                "Huang He floods"
+              ],
+              "explain": "Travelers helped spread ideas and technologies."
+            },
+            {
+              "fact": "h7",
+              "lesson": 5,
+              "q": "Which improvement during the Han made it easier to keep records and share written ideas?",
+              "a": "Papermaking",
+              "d": [
+                "Bronze working",
+                "Oracle bones",
+                "Standardized weights"
+              ],
+              "explain": "Papermaking improved during the Han."
+            },
+            {
+              "fact": "h8",
+              "lesson": 5,
+              "q": "What weakened the Han government?",
+              "a": "Rebellions and struggles for power",
+              "d": [
+                "The rise of the Shang",
+                "Oracle bone predictions",
+                "New natural barriers"
+              ],
+              "explain": "Rebellions and struggles for power weakened the Han."
+            },
+            {
+              "fact": "h9",
+              "lesson": 5,
+              "q": "When did the last Han emperor give up the throne?",
+              "a": "220 CE",
+              "d": [
+                "221 BCE",
+                "206 BCE",
+                "202 BCE"
+              ],
+              "explain": "The last Han emperor gave up the throne in 220 CE."
+            },
+            {
+              "fact": "h10",
+              "lesson": 5,
+              "q": "Which dynasty ruled China from 202 BCE to 220 CE?",
+              "a": "Han",
+              "d": [
+                "Shang",
+                "Zhou",
+                "Qin"
+              ],
+              "explain": "The Han dynasty ruled 202 BCE–220 CE."
+            },
+            {
+              "fact": "h11",
+              "lesson": 5,
+              "q": "What did the Han keep from the Qin?",
+              "a": "A centralized government",
+              "d": [
+                "Feudalism with nobles controlling land",
+                "Oracle bone ceremonies",
+                "Harsh punishments as the main idea"
+              ],
+              "explain": "The Han kept a centralized government."
+            }
+          ],
+          "tf": [
+            {
+              "fact": "g1",
+              "lesson": 1,
+              "a": true,
+              "q": "The Huang He (Yellow River) flows through northern China.",
+              "explain": "The Huang He flows through northern China."
+            },
+            {
+              "fact": "g1",
+              "lesson": 1,
+              "a": false,
+              "q": "The Huang He flows through central China.",
+              "explain": "The Huang He is in northern China; the Chang Jiang flows through central China."
+            },
+            {
+              "fact": "g4",
+              "lesson": 1,
+              "a": true,
+              "q": "The Chang Jiang (Yangtze River) flows through central China.",
+              "explain": "The Chang Jiang flows through central China."
+            },
+            {
+              "fact": "g4",
+              "lesson": 1,
+              "a": false,
+              "q": "The Chang Jiang flows through northern China and carries loess.",
+              "explain": "The Chang Jiang is in central China; the Huang He carries loess."
+            },
+            {
+              "fact": "g2",
+              "lesson": 1,
+              "a": true,
+              "q": "Loess is a fine yellow soil carried by the Huang He.",
+              "explain": "Loess is the fine yellow soil carried by the Huang He."
+            },
+            {
+              "fact": "g2",
+              "lesson": 1,
+              "a": false,
+              "q": "Loess is a grain that grew best in southern China.",
+              "explain": "Loess is a soil, not a grain."
+            },
+            {
+              "fact": "g3",
+              "lesson": 1,
+              "a": true,
+              "q": "Huang He floods could leave behind fertile soil, but they could also destroy homes and crops.",
+              "explain": "Floods had both good and bad effects."
+            },
+            {
+              "fact": "g3",
+              "lesson": 1,
+              "a": false,
+              "q": "Huang He floods only helped farmers and never caused damage.",
+              "explain": "Floods could also destroy homes and crops."
+            },
+            {
+              "fact": "g8",
+              "lesson": 1,
+              "a": true,
+              "q": "The warmer, wetter lands along the Chang Jiang were well suited for growing rice.",
+              "explain": "Rice grew well along the Chang Jiang."
+            },
+            {
+              "fact": "g8",
+              "lesson": 1,
+              "a": false,
+              "q": "Rice was mostly grown in the north, while millet was the main crop in the south.",
+              "explain": "It was the other way around: millet in the north, rice farther south."
+            },
+            {
+              "fact": "g5",
+              "lesson": 1,
+              "a": true,
+              "q": "The Himalayas, the Gobi Desert, and the Pacific Ocean made travel difficult in some directions.",
+              "explain": "These were natural barriers."
+            },
+            {
+              "fact": "g5",
+              "lesson": 1,
+              "a": false,
+              "q": "Natural barriers made it impossible for people in ancient China to trade or travel.",
+              "explain": "People still traded and traveled through mountain passes and across deserts."
+            },
+            {
+              "fact": "g6",
+              "lesson": 1,
+              "a": true,
+              "q": "People settled near rivers for fresh water and fertile farmland.",
+              "explain": "Rivers gave fresh water and fertile farmland."
+            },
+            {
+              "fact": "g6",
+              "lesson": 1,
+              "a": false,
+              "q": "Early Chinese people settled far from rivers to avoid floods.",
+              "explain": "They settled near rivers for water and fertile farmland."
+            },
+            {
+              "fact": "g7",
+              "lesson": 1,
+              "a": true,
+              "q": "Northern farmers grew crops such as millet.",
+              "explain": "Millet was a northern crop."
+            },
+            {
+              "fact": "g7",
+              "lesson": 1,
+              "a": false,
+              "q": "Millet was the most important crop farther south, where rice could not grow.",
+              "explain": "Rice was especially important farther south."
+            },
+            {
+              "fact": "s1",
+              "lesson": 2,
+              "a": true,
+              "q": "The Shang dynasty ruled c. 1600–1046 BCE.",
+              "explain": "The Shang ruled c. 1600–1046 BCE."
+            },
+            {
+              "fact": "s1",
+              "lesson": 2,
+              "a": false,
+              "q": "The Shang dynasty came after the Zhou dynasty.",
+              "explain": "The Shang came before the Zhou."
+            },
+            {
+              "fact": "s2",
+              "lesson": 2,
+              "a": true,
+              "q": "Shang kings ruled with the help of nobles and armies.",
+              "explain": "Shang kings relied on nobles and armies."
+            },
+            {
+              "fact": "s2",
+              "lesson": 2,
+              "a": false,
+              "q": "Shang kings ruled alone, with no nobles or armies.",
+              "explain": "They ruled with the help of nobles and armies."
+            },
+            {
+              "fact": "s3",
+              "lesson": 2,
+              "a": true,
+              "q": "Farmers made up much of the Shang population.",
+              "explain": "Farmers were much of the population."
+            },
+            {
+              "fact": "s3",
+              "lesson": 2,
+              "a": false,
+              "q": "Most Shang people were bronze artisans.",
+              "explain": "Farmers made up much of the population; artisans were skilled specialists."
+            },
+            {
+              "fact": "s4",
+              "lesson": 2,
+              "a": true,
+              "q": "Shang artisans made bronze weapons and vessels used in religious ceremonies.",
+              "explain": "Bronze working was a Shang skill."
+            },
+            {
+              "fact": "s4",
+              "lesson": 2,
+              "a": false,
+              "q": "Shang artisans made paper for religious ceremonies.",
+              "explain": "Shang artisans worked in bronze; papermaking improved during the Han."
+            },
+            {
+              "fact": "s5",
+              "lesson": 2,
+              "a": true,
+              "q": "The Shang honored their ancestors and believed they could influence events in the living world.",
+              "explain": "That was Shang religion."
+            },
+            {
+              "fact": "s5",
+              "lesson": 2,
+              "a": false,
+              "q": "The Shang believed their ancestors had no power over the living world.",
+              "explain": "They believed ancestors could influence events."
+            },
+            {
+              "fact": "s6",
+              "lesson": 2,
+              "a": true,
+              "q": "Shang rulers used oracle bones to ask questions about harvests and warfare.",
+              "explain": "Oracle bones were used for questions about harvests, warfare, and other concerns."
+            },
+            {
+              "fact": "s6",
+              "lesson": 2,
+              "a": false,
+              "q": "Oracle bones were used to record the laws of the Qin dynasty.",
+              "explain": "Oracle bones were Shang, not Qin."
+            },
+            {
+              "fact": "s7",
+              "lesson": 2,
+              "a": true,
+              "q": "Specialists heated animal bones or turtle shells and interpreted the cracks.",
+              "explain": "That is how oracle bones were read."
+            },
+            {
+              "fact": "s7",
+              "lesson": 2,
+              "a": false,
+              "q": "Specialists carved cracks into bronze vessels and read them.",
+              "explain": "They heated animal bones or turtle shells."
+            },
+            {
+              "fact": "s8",
+              "lesson": 2,
+              "a": true,
+              "q": "Inscriptions on oracle bones are among the earliest surviving examples of Chinese writing.",
+              "explain": "Oracle-bone inscriptions are early Chinese writing."
+            },
+            {
+              "fact": "s8",
+              "lesson": 2,
+              "a": false,
+              "q": "The earliest surviving Chinese writing was found on paper from the Han dynasty.",
+              "explain": "The earliest surviving writing is on Shang oracle bones."
+            },
+            {
+              "fact": "z1",
+              "lesson": 3,
+              "a": true,
+              "q": "The Zhou dynasty ruled c. 1046–256 BCE.",
+              "explain": "The Zhou ruled c. 1046–256 BCE."
+            },
+            {
+              "fact": "z1",
+              "lesson": 3,
+              "a": false,
+              "q": "The Zhou dynasty ruled before the Shang dynasty.",
+              "explain": "The Zhou came after the Shang."
+            },
+            {
+              "fact": "z2",
+              "lesson": 3,
+              "a": true,
+              "q": "The Zhou claimed that Heaven gave a ruler the right to govern.",
+              "explain": "That is the Mandate of Heaven."
+            },
+            {
+              "fact": "z2",
+              "lesson": 3,
+              "a": false,
+              "q": "The Mandate of Heaven said a ruler could never lose the right to govern.",
+              "explain": "An unjust ruler could lose that right."
+            },
+            {
+              "fact": "z4",
+              "lesson": 3,
+              "a": true,
+              "q": "The Zhou used the Mandate of Heaven to explain why they had overthrown the Shang.",
+              "explain": "The Zhou used it to justify overthrowing the Shang."
+            },
+            {
+              "fact": "z4",
+              "lesson": 3,
+              "a": false,
+              "q": "The Shang used the Mandate of Heaven to explain why they overthrew the Zhou.",
+              "explain": "It was the Zhou who overthrew the Shang."
+            },
+            {
+              "fact": "z5",
+              "lesson": 3,
+              "a": true,
+              "q": "Under Zhou feudalism, nobles received land in exchange for loyalty and military support.",
+              "explain": "That is feudalism."
+            },
+            {
+              "fact": "z5",
+              "lesson": 3,
+              "a": false,
+              "q": "Under Zhou feudalism, nobles received land without owing the king loyalty or military support.",
+              "explain": "Nobles owed loyalty and military support."
+            },
+            {
+              "fact": "z6",
+              "lesson": 3,
+              "a": true,
+              "q": "As Zhou nobles grew more powerful, Zhou kings lost control.",
+              "explain": "Powerful nobles weakened the kings."
+            },
+            {
+              "fact": "z6",
+              "lesson": 3,
+              "a": false,
+              "q": "As Zhou nobles grew more powerful, Zhou kings gained more control.",
+              "explain": "Kings lost control."
+            },
+            {
+              "fact": "z7",
+              "lesson": 3,
+              "a": true,
+              "q": "During the Warring States Period, rival states fought for land and power.",
+              "explain": "That is the Warring States Period."
+            },
+            {
+              "fact": "z7",
+              "lesson": 3,
+              "a": false,
+              "q": "The Warring States Period was a time of peace under one ruler.",
+              "explain": "It was a time of conflict between rival states."
+            },
+            {
+              "fact": "z8",
+              "lesson": 3,
+              "a": true,
+              "q": "During the Warring States Period, thinkers offered different ideas about how to restore order.",
+              "explain": "Confucianism, Daoism, and Legalism are examples."
+            },
+            {
+              "fact": "z8",
+              "lesson": 3,
+              "a": false,
+              "q": "Nobody had ideas for restoring order during the Warring States Period.",
+              "explain": "Thinkers offered different ideas."
+            },
+            {
+              "fact": "p1",
+              "lesson": 3,
+              "a": true,
+              "q": "Confucianism taught that people should fulfill their responsibilities and respect their families.",
+              "explain": "That is Confucianism."
+            },
+            {
+              "fact": "p1",
+              "lesson": 3,
+              "a": false,
+              "q": "Confucianism taught that rulers should use harsh punishments to keep order.",
+              "explain": "That describes Legalism."
+            },
+            {
+              "fact": "p2",
+              "lesson": 3,
+              "a": true,
+              "q": "Daoism teaches people to live simply and in harmony with the Dao, or \"the Way.\"",
+              "explain": "That is Daoism."
+            },
+            {
+              "fact": "p2",
+              "lesson": 3,
+              "a": false,
+              "q": "Daoism teaches that strict laws and harsh punishments keep order.",
+              "explain": "That describes Legalism."
+            },
+            {
+              "fact": "p3",
+              "lesson": 3,
+              "a": true,
+              "q": "Legalism says rulers can maintain order through strict laws, clear rewards, and harsh punishments.",
+              "explain": "That is Legalism."
+            },
+            {
+              "fact": "p3",
+              "lesson": 3,
+              "a": false,
+              "q": "Legalism says people should live simply and avoid laws.",
+              "explain": "That sounds like Daoism; Legalism uses strict laws."
+            },
+            {
+              "fact": "p4",
+              "lesson": 3,
+              "a": true,
+              "q": "The Qin used Legalist ideas to enforce order.",
+              "explain": "The Qin used Legalism."
+            },
+            {
+              "fact": "p4",
+              "lesson": 3,
+              "a": false,
+              "q": "The Qin government was based on Confucian ideas about ethical leaders.",
+              "explain": "The Qin used Legalist ideas; the Han gave Confucian ideas a greater role."
+            },
+            {
+              "fact": "p5",
+              "lesson": 3,
+              "a": true,
+              "q": "The Han gave Confucian ideas a greater role in government.",
+              "explain": "That is how the Han ruled."
+            },
+            {
+              "fact": "p5",
+              "lesson": 3,
+              "a": false,
+              "q": "The Han ended all education in Confucian texts.",
+              "explain": "Confucian education became important under the Han."
+            },
+            {
+              "fact": "q1",
+              "lesson": 4,
+              "a": true,
+              "q": "In 221 BCE the Qin conquered the last rival state, and Qin Shi Huang became the first emperor of a unified China.",
+              "explain": "That is unification."
+            },
+            {
+              "fact": "q1",
+              "lesson": 4,
+              "a": false,
+              "q": "Liu Bang became the first emperor of a unified China in 221 BCE.",
+              "explain": "Qin Shi Huang was the first emperor; Liu Bang founded the Han."
+            },
+            {
+              "fact": "q3",
+              "lesson": 4,
+              "a": true,
+              "q": "The Qin emperor appointed officials to govern regions.",
+              "explain": "That is centralized government."
+            },
+            {
+              "fact": "q3",
+              "lesson": 4,
+              "a": false,
+              "q": "The Qin emperor gave regions to nobles to rule with no officials.",
+              "explain": "The emperor appointed officials."
+            },
+            {
+              "fact": "q4",
+              "lesson": 4,
+              "a": true,
+              "q": "The Qin made writing, money, weights, and measures more consistent across the empire.",
+              "explain": "That is standardization."
+            },
+            {
+              "fact": "q4",
+              "lesson": 4,
+              "a": false,
+              "q": "The Qin let each region keep its own money, weights, and measures.",
+              "explain": "The Qin made them more consistent."
+            },
+            {
+              "fact": "q9",
+              "lesson": 4,
+              "a": true,
+              "q": "Standardization made trade and government recordkeeping easier.",
+              "explain": "A common system is easier to use."
+            },
+            {
+              "fact": "q9",
+              "lesson": 4,
+              "a": false,
+              "q": "Standardization made trade harder because every region used different systems.",
+              "explain": "Standardization made trade easier."
+            },
+            {
+              "fact": "q5",
+              "lesson": 4,
+              "a": true,
+              "q": "The Terracotta Army, made up of thousands of clay figures, was buried near the first emperor's tomb.",
+              "explain": "That is the Terracotta Army."
+            },
+            {
+              "fact": "q5",
+              "lesson": 4,
+              "a": false,
+              "q": "The Terracotta Army was made of bronze figures placed along the Silk Road.",
+              "explain": "It was clay figures buried near the emperor's tomb."
+            },
+            {
+              "fact": "q6",
+              "lesson": 4,
+              "a": true,
+              "q": "The Qin built roads and connected or extended existing northern walls.",
+              "explain": "Those were major Qin projects."
+            },
+            {
+              "fact": "q6",
+              "lesson": 4,
+              "a": false,
+              "q": "The Qin built the Silk Road to connect China with Central Asia.",
+              "explain": "The Silk Road is linked to the Han."
+            },
+            {
+              "fact": "q7",
+              "lesson": 4,
+              "a": true,
+              "q": "Heavy demands for labor and harsh rule fueled resentment toward the Qin.",
+              "explain": "Resentment led to rebellions."
+            },
+            {
+              "fact": "q7",
+              "lesson": 4,
+              "a": false,
+              "q": "The Qin dynasty was popular and lasted for centuries after the first emperor died.",
+              "explain": "Rebellions helped bring the dynasty down after the first emperor died."
+            },
+            {
+              "fact": "q8",
+              "lesson": 4,
+              "a": true,
+              "q": "The Qin dynasty lasted from 221 to 206 BCE.",
+              "explain": "The Qin ruled 221–206 BCE."
+            },
+            {
+              "fact": "q8",
+              "lesson": 4,
+              "a": false,
+              "q": "The Qin dynasty lasted from 202 BCE to 220 CE.",
+              "explain": "Those are the Han dates."
+            },
+            {
+              "fact": "h10",
+              "lesson": 5,
+              "a": true,
+              "q": "The Han dynasty ruled from 202 BCE to 220 CE.",
+              "explain": "The Han ruled 202 BCE–220 CE."
+            },
+            {
+              "fact": "h10",
+              "lesson": 5,
+              "a": false,
+              "q": "The Han dynasty ruled before the Qin dynasty.",
+              "explain": "The Han came after the Qin."
+            },
+            {
+              "fact": "h1",
+              "lesson": 5,
+              "a": true,
+              "q": "Liu Bang, also known as Emperor Gaozu, founded the Han dynasty.",
+              "explain": "Liu Bang founded the Han."
+            },
+            {
+              "fact": "h1",
+              "lesson": 5,
+              "a": false,
+              "q": "Qin Shi Huang founded the Han dynasty.",
+              "explain": "Qin Shi Huang was the first Qin emperor."
+            },
+            {
+              "fact": "h11",
+              "lesson": 5,
+              "a": true,
+              "q": "The Han kept a centralized government.",
+              "explain": "The Han kept a centralized government."
+            },
+            {
+              "fact": "h11",
+              "lesson": 5,
+              "a": false,
+              "q": "The Han got rid of centralized government and returned to the Zhou system.",
+              "explain": "The Han kept a centralized government."
+            },
+            {
+              "fact": "h3",
+              "lesson": 5,
+              "a": true,
+              "q": "Education in Confucian texts became important for many people preparing for government service in the Han.",
+              "explain": "That is how Confucian ideas shaped government."
+            },
+            {
+              "fact": "h3",
+              "lesson": 5,
+              "a": false,
+              "q": "Under the Han, only knowledge of oracle bones mattered for government service.",
+              "explain": "Confucian education became important."
+            },
+            {
+              "fact": "h4",
+              "lesson": 5,
+              "a": true,
+              "q": "Under Emperor Wu, the Han expanded their territory and increased contact with Central Asia.",
+              "explain": "That is Emperor Wu's expansion."
+            },
+            {
+              "fact": "h4",
+              "lesson": 5,
+              "a": false,
+              "q": "Under Emperor Wu, the Han shrank their territory and cut off contact with Central Asia.",
+              "explain": "They expanded and increased contact."
+            },
+            {
+              "fact": "h5",
+              "lesson": 5,
+              "a": true,
+              "q": "The Silk Road was a network of trade routes connecting China with Central Asia and lands farther west.",
+              "explain": "That is the Silk Road."
+            },
+            {
+              "fact": "h5",
+              "lesson": 5,
+              "a": false,
+              "q": "The Silk Road was a single road built by Qin Shi Huang to link the northern walls.",
+              "explain": "It was a network of trade routes."
+            },
+            {
+              "fact": "h6",
+              "lesson": 5,
+              "a": true,
+              "q": "Silk Road travelers helped spread ideas and technologies.",
+              "explain": "Goods, ideas, and technologies traveled."
+            },
+            {
+              "fact": "h6",
+              "lesson": 5,
+              "a": false,
+              "q": "Only goods traveled on the Silk Road; no ideas or technologies spread.",
+              "explain": "Travelers also spread ideas and technologies."
+            },
+            {
+              "fact": "h7",
+              "lesson": 5,
+              "a": true,
+              "q": "Papermaking improved during the Han, making it easier to keep records and share written ideas.",
+              "explain": "That is a Han invention and learning advance."
+            },
+            {
+              "fact": "h7",
+              "lesson": 5,
+              "a": false,
+              "q": "Papermaking improved during the Shang dynasty.",
+              "explain": "Papermaking improved during the Han."
+            },
+            {
+              "fact": "h8",
+              "lesson": 5,
+              "a": true,
+              "q": "Rebellions and struggles for power weakened the Han government.",
+              "explain": "That led to the end of the Han."
+            },
+            {
+              "fact": "h8",
+              "lesson": 5,
+              "a": false,
+              "q": "The Han dynasty ended peacefully, with no rebellions or power struggles.",
+              "explain": "Rebellions and power struggles weakened it."
+            },
+            {
+              "fact": "h9",
+              "lesson": 5,
+              "a": true,
+              "q": "The last Han emperor gave up the throne in 220 CE.",
+              "explain": "The Han ended in 220 CE."
+            },
+            {
+              "fact": "h9",
+              "lesson": 5,
+              "a": false,
+              "q": "The last Han emperor gave up the throne in 221 BCE.",
+              "explain": "The Han ended in 220 CE; 221 BCE is when the Qin unified China."
+            }
+          ],
+          "match": [
+            {
+              "id": "m1",
+              "title": "Match each dynasty to a key fact.",
+              "lesson": 3,
+              "pairs": [
+                [
+                  "Shang",
+                  "Oracle bones preserve early Chinese writing"
+                ],
+                [
+                  "Zhou",
+                  "Used the Mandate of Heaven to explain overthrowing the Shang"
+                ],
+                [
+                  "Qin",
+                  "First emperor unified China; Terracotta Army"
+                ],
+                [
+                  "Han",
+                  "Silk Road trade expanded under this dynasty"
+                ]
+              ]
+            },
+            {
+              "id": "m2",
+              "title": "Match each dynasty to what it was known for.",
+              "lesson": 3,
+              "pairs": [
+                [
+                  "Shang",
+                  "Bronze weapons and ceremonial vessels"
+                ],
+                [
+                  "Zhou",
+                  "Feudalism: land granted to nobles for loyalty"
+                ],
+                [
+                  "Qin",
+                  "Standardized writing, money, weights, and measures"
+                ],
+                [
+                  "Han",
+                  "Papermaking improved"
+                ]
+              ]
+            },
+            {
+              "id": "m3",
+              "title": "Match each dynasty to a person, event, or time.",
+              "lesson": 3,
+              "pairs": [
+                [
+                  "Shang",
+                  "Ruled c. 1600–1046 BCE"
+                ],
+                [
+                  "Zhou",
+                  "Warring States Period came during this dynasty"
+                ],
+                [
+                  "Qin",
+                  "Qin Shi Huang, the first emperor"
+                ],
+                [
+                  "Han",
+                  "Founded by Liu Bang (Emperor Gaozu)"
+                ]
+              ]
+            },
+            {
+              "id": "m4",
+              "title": "Match each philosophy or idea to its main point.",
+              "lesson": 3,
+              "pairs": [
+                [
+                  "Confucianism",
+                  "Fulfill responsibilities, respect families, follow ethical leaders"
+                ],
+                [
+                  "Daoism",
+                  "Live simply and in harmony with the Dao, \"the Way\""
+                ],
+                [
+                  "Legalism",
+                  "Keep order with strict laws, clear rewards, and harsh punishments"
+                ],
+                [
+                  "Mandate of Heaven",
+                  "Heaven gives a ruler the right to govern, and an unjust ruler can lose it"
+                ],
+                [
+                  "Feudalism",
+                  "Nobles get land in exchange for loyalty and military support"
+                ]
+              ]
+            },
+            {
+              "id": "m5",
+              "title": "Match each ruler or group to what they did.",
+              "lesson": 4,
+              "pairs": [
+                [
+                  "Qin Shi Huang",
+                  "Became the first emperor of a unified China"
+                ],
+                [
+                  "Liu Bang (Emperor Gaozu)",
+                  "Founded the Han dynasty after defeating his rivals"
+                ],
+                [
+                  "Emperor Wu",
+                  "Expanded Han territory and increased contact with Central Asia"
+                ],
+                [
+                  "Shang kings",
+                  "Ruled with the help of nobles and armies"
+                ],
+                [
+                  "Zhou kings",
+                  "Granted land to nobles, but lost control as nobles grew powerful"
+                ]
+              ]
+            },
+            {
+              "id": "m6",
+              "title": "Match each geography term to its description.",
+              "lesson": 1,
+              "pairs": [
+                [
+                  "Huang He",
+                  "River through northern China"
+                ],
+                [
+                  "Chang Jiang",
+                  "River through central China with warm, wet lands good for rice"
+                ],
+                [
+                  "Loess",
+                  "Fine yellow soil carried by the Huang He"
+                ],
+                [
+                  "Millet",
+                  "Crop grown by northern farmers"
+                ],
+                [
+                  "Natural barriers",
+                  "The Himalayas, the Gobi Desert, and the Pacific Ocean"
+                ]
+              ]
+            },
+            {
+              "id": "m7",
+              "title": "Match each term to its meaning.",
+              "lesson": 4,
+              "pairs": [
+                [
+                  "Oracle bones",
+                  "Heated animal bones or turtle shells with cracks that were interpreted"
+                ],
+                [
+                  "Terracotta Army",
+                  "Thousands of clay figures buried near the emperor's tomb"
+                ],
+                [
+                  "Silk Road",
+                  "A network of trade routes linking China with Central Asia and lands to the west"
+                ],
+                [
+                  "Standardization",
+                  "Making writing, money, weights, and measures consistent"
+                ],
+                [
+                  "Bronze",
+                  "Metal used to make Shang weapons and ceremonial vessels"
+                ]
+              ]
+            },
+            {
+              "id": "m8",
+              "title": "Match each date or period to what happened.",
+              "lesson": 4,
+              "pairs": [
+                [
+                  "221 BCE",
+                  "The Qin conquered the last rival state"
+                ],
+                [
+                  "202 BCE",
+                  "The Han dynasty began"
+                ],
+                [
+                  "220 CE",
+                  "The last Han emperor gave up the throne"
+                ],
+                [
+                  "Warring States Period",
+                  "Rival states fought for land and power"
+                ],
+                [
+                  "Fall of the Qin",
+                  "Rebellions brought down the dynasty after the first emperor died"
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
 ];

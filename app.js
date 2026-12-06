@@ -245,7 +245,7 @@
   // ——— Quiz: building the menu ———
   function uniqueQuestions(s) {
     const seen = new Map();
-    (s.tests || []).forEach((t) => t.questions.forEach((q) => { if (!seen.has(q.id)) seen.set(q.id, q); }));
+    (s.tests || []).forEach((t) => (t.questions || []).forEach((q) => { if (!seen.has(q.id)) seen.set(q.id, q); }));
     return Array.from(seen.values());
   }
   // Copy of a question with its choices shuffled (answer index remapped).
@@ -259,10 +259,124 @@
     });
   }
 
+  // ——— Question bank (optional: test.bank) ———
+  // bank = { min, max, matchGroups, mc: [{fact, lesson, q, a, d: [...], explain}],
+  //          tf: [{fact, lesson, a: true|false, q, explain}],
+  //          match: [{id, lesson, title, pairs: [[term, description], ...]}] }
+  // Each call draws a new random set of min..max questions (a matching group counts as one question),
+  // never using two items about the same fact, and shuffles every set of choices.
+  function randInt(lo, hi) { return lo + Math.floor(Math.random() * (hi - lo + 1)); }
+  function pickDistinct(items, n, used) {
+    const out = [];
+    shuffle(items).forEach((it) => {
+      if (out.length >= n) return;
+      if (it.fact && used.has(it.fact)) return;
+      out.push(it);
+      if (it.fact) used.add(it.fact);
+    });
+    return out;
+  }
+  function buildFromBank(bank) {
+    const total = randInt(bank.min || 20, bank.max || 25);
+    const groups = Math.min(bank.matchGroups || 0, (bank.match || []).length);
+    const rest = total - groups;
+    const nTf = Math.floor(rest / 2) + (rest % 2 && Math.random() < 0.5 ? 1 : 0);
+    const nMc = rest - nTf;
+    const used = new Set();
+    const list = [];
+    pickDistinct(bank.mc || [], nMc, used).forEach((it) => {
+      const choices = [it.a].concat(shuffle(it.d.filter((x) => x !== it.a)).slice(0, 3));
+      list.push(withShuffledChoices({ id: "bk-mc-" + it.fact, lesson: it.lesson, q: it.q, choices: choices, answer: 0, explain: it.explain }));
+    });
+    pickDistinct(bank.tf || [], nTf, used).forEach((it) => {
+      list.push({ id: "bk-tf-" + it.fact, lesson: it.lesson, tf: true, q: it.q, choices: ["True", "False"], answer: it.a ? 0 : 1, explain: it.explain });
+    });
+    shuffle(bank.match || []).slice(0, groups).forEach((g) => {
+      const chosen = shuffle(g.pairs).slice(0, Math.min(g.pairs.length, randInt(4, 5)));
+      const options = shuffle(chosen.map((p) => p[1]));
+      list.push({
+        id: "bk-m-" + g.id, lesson: g.lesson, type: "match", q: g.title,
+        terms: chosen.map((p) => p[0]), options: options,
+        answerMap: chosen.map((p) => options.indexOf(p[1])),
+        explain: "Each term goes with its own description."
+      });
+    });
+    return shuffle(list);
+  }
+
+  // ——— Matching questions (q.type === "match") ———
+  function isMatch(q) { return q.type === "match"; }
+  function renderMatch(q, box) {
+    box.classList.add("matching");
+    const opts = document.createElement("ol");
+    opts.className = "match-options";
+    q.options.forEach((o, i) => {
+      const li = document.createElement("li");
+      li.innerHTML = '<span class="mo-letter">' + String.fromCharCode(65 + i) + "</span><span>" + escapeHtml(o) + "</span>";
+      opts.appendChild(li);
+    });
+    box.appendChild(opts);
+    q.terms.forEach((t, i) => {
+      const row = document.createElement("div");
+      row.className = "match-row";
+      let html = '<label class="match-term" for="mt-' + i + '">' + escapeHtml(t) + "</label>" +
+        '<select class="match-select" id="mt-' + i + '" data-idx="' + i + '"><option value="">Pick…</option>';
+      q.options.forEach((o, k) => { html += '<option value="' + k + '">' + String.fromCharCode(65 + k) + "</option>"; });
+      row.innerHTML = html + "</select>";
+      box.appendChild(row);
+    });
+  }
+  function submitMatch(q, fb) {
+    const sels = Array.from($("#quiz-choices").querySelectorAll(".match-select"));
+    const picks = sels.map((s) => (s.value === "" ? -1 : +s.value));
+    if (picks.some((p) => p < 0)) {
+      fb.textContent = "Match every term first — you've got this!";
+      fb.className = "quiz-feedback no";
+      return;
+    }
+    if (new Set(picks).size !== picks.length) {
+      fb.textContent = "Each description is used only once — check for repeats.";
+      fb.className = "quiz-feedback no";
+      return;
+    }
+    quizLocked = true;
+    let right = 0;
+    sels.forEach((s, i) => {
+      const ok = picks[i] === q.answerMap[i];
+      if (ok) right++;
+      s.disabled = true;
+      s.closest(".match-row").classList.add(ok ? "correct" : "wrong");
+      if (!ok) {
+        const note = document.createElement("span");
+        note.className = "match-fix";
+        note.textContent = "→ " + String.fromCharCode(65 + q.answerMap[i]);
+        s.closest(".match-row").appendChild(note);
+      }
+    });
+    const isCorrect = right === q.terms.length;
+    fb.className = "quiz-feedback " + (isCorrect ? "ok" : "no");
+    fb.textContent = isCorrect
+      ? "Correct! ✓ All " + q.terms.length + " matches are right."
+      : "Not quite ✗ You matched " + right + " of " + q.terms.length + ". Correct answers: " +
+        q.terms.map((t, i) => t + " = " + String.fromCharCode(65 + q.answerMap[i])).join("; ") + ".";
+    quizAnswers.push({ q: q, picks: picks, correct: isCorrect });
+    $("#btn-submit-q").classList.add("hidden");
+    $("#btn-next-q").classList.remove("hidden");
+    $("#btn-next-q").textContent = quizIndex + 1 >= quizList.length ? "See Results →" : "Next Question →";
+  }
+
   function quizDefinitions(s) {
     const pool = uniqueQuestions(s);
     const defs = { tests: [], mixed: [], lessons: [], tf: [] };
     (s.tests || []).forEach((t) => {
+      if (t.bank) {
+        // Question bank: a fresh random test is drawn every time (see buildFromBank).
+        defs.tests.push({
+          emoji: "🎲", name: t.name, desc: t.desc || "New random test every time", bank: true,
+          build: () => buildFromBank(t.bank)
+        });
+        return;
+      }
       defs.tests.push({
         emoji: "📝", name: t.name, desc: t.desc || (t.questions.length + " questions"),
         build: () => (t.shuffle ? shuffle(t.questions).map(withShuffledChoices) : t.questions.slice())
@@ -461,6 +575,7 @@
     quizIndex = 0;
     quizAnswers = [];
     $("#quiz-name").textContent = def.name;
+    $("#btn-retry").textContent = def.bank ? "🎲 New Test (different questions)" : "Try Again";
     showQuizPanel("play");
     renderQuestion();
   }
@@ -473,7 +588,7 @@
     quizLocked = false;
     $("#quiz-bar").style.width = (quizIndex / quizList.length) * 100 + "%";
     $("#quiz-num").textContent = "Question " + (quizIndex + 1) + " of " + quizList.length;
-    const typeLabel = q.label || (isTyped(q) ? "Type your answer" : q.tf ? "True or False?" : (multi ? "Multi-select — pick all that apply" : "Multiple choice"));
+    const typeLabel = q.label || (isMatch(q) ? "Matching — pick a letter for each term" : isTyped(q) ? "Type your answer" : q.tf ? "True or False?" : (multi ? "Multi-select — pick all that apply" : "Multiple choice"));
     $("#quiz-question").innerHTML = '<span class="q-type">' + typeLabel + "</span><br>" + escapeHtml(q.q) +
       (q.visual ? '<div class="q-visual">' + q.visual + "</div>" : "");
 
@@ -481,9 +596,11 @@
     box.innerHTML = "";
     box.classList.toggle("tf", !!(q.tf || q.yn));
     box.classList.remove("typed");
+    box.classList.remove("matching");
     $("#quiz-feedback").classList.add("hidden");
     $("#btn-submit-q").classList.remove("hidden");
     $("#btn-next-q").classList.add("hidden");
+    if (isMatch(q)) { renderMatch(q, box); return; }
     if (isTyped(q)) { renderTyped(q, box); return; }
     q.choices.forEach((c, i) => {
       const btn = document.createElement("button");
@@ -526,6 +643,7 @@
     if (quizLocked) return;
     const q = currentQ();
     const fb = $("#quiz-feedback");
+    if (isMatch(q)) { submitMatch(q, fb); return; }
     if (isTyped(q)) { submitTyped(q, fb); return; }
     if (quizSelected.length === 0) {
       fb.textContent = "Pick an answer first — you've got this!";
@@ -596,8 +714,10 @@
       review.appendChild(h);
       wrong.forEach((a) => {
         const q = a.q;
-        const yours = a.typed ? a.typed.join("; ") : a.selected.map((i) => q.choices[i]).join("; ");
-        const correct = isTyped(q) ? q.answerText : answerList(q).map((i) => q.choices[i]).join("; ");
+        const yours = isMatch(q) ? q.terms.map((t, i) => t + " → " + q.options[a.picks[i]]).join("; ")
+          : a.typed ? a.typed.join("; ") : a.selected.map((i) => q.choices[i]).join("; ");
+        const correct = isMatch(q) ? q.terms.map((t, i) => t + " → " + q.options[q.answerMap[i]]).join("; ")
+          : isTyped(q) ? q.answerText : answerList(q).map((i) => q.choices[i]).join("; ");
         const div = document.createElement("div");
         div.className = "review-item";
         div.innerHTML = "<h4>" + escapeHtml(q.q) + "</h4>" +

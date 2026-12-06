@@ -808,3 +808,40 @@ body {
 }
 @media (prefers-reduced-motion: reduce) { .geo-hl, .geo-ring { animation: none; } }
 .geo-status.scored { font-size: 1.15rem; color: var(--sand); text-transform: none; letter-spacing: 0; }
+
+/* ——— Matching questions (question-bank tests) ——— */
+.quiz-choices.matching { gap: 12px; }
+.match-options {
+  list-style: none; margin: 0; padding: 12px 14px;
+  display: flex; flex-direction: column; gap: 8px;
+  background: var(--navy-card);
+  border: 2px solid rgba(168,184,200,0.25);
+  border-radius: 14px;
+}
+.match-options li { display: flex; gap: 10px; align-items: flex-start; font-size: 1rem; line-height: 1.35; }
+.mo-letter {
+  flex-shrink: 0; width: 26px; height: 26px; border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: 0.85rem;
+  border: 2px solid rgba(168,184,200,0.45); color: var(--text-muted);
+}
+.match-row {
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  padding: 12px 14px;
+  background: var(--navy-card);
+  border: 2px solid rgba(168,184,200,0.25);
+  border-radius: 14px;
+}
+.match-row.correct { border-color: var(--success); background: rgba(93,202,138,0.18); }
+.match-row.wrong { border-color: var(--danger); background: rgba(232,122,107,0.15); }
+.match-term { flex: 1 1 140px; font-weight: 700; font-size: 1.05rem; }
+.match-select {
+  flex: 0 0 auto; min-width: 96px;
+  font-size: 1.1rem; /* >=16px so iOS doesn't zoom */
+  font-family: inherit;
+  padding: 10px 12px; border-radius: 10px;
+  border: 2px solid rgba(168,184,200,0.35);
+  background: var(--navy); color: var(--text); outline: none;
+}
+.match-select:focus { border-color: var(--teal); box-shadow: 0 0 0 3px var(--teal-glow); }
+.match-fix { font-weight: 700; color: var(--sand); }
