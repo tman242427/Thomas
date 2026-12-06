@@ -1756,6 +1756,779 @@ window.SUBJECTS = [
     ]
   },
   {
+    "id": "escience-ecology",
+    "name": "Science: Ecology Unit",
+    "emoji": "🌿",
+    "tagline": "Ecology Unit · Word parts, ecosystems, and living vs. nonliving",
+    "intro": "Pick a mode to get ready for the Ecology Unit vocabulary. You've got this! 💪",
+    "lessons": [
+      {
+        "id": 1,
+        "name": "Word Parts"
+      },
+      {
+        "id": 2,
+        "name": "Ecology, Ecosystem & Organism"
+      },
+      {
+        "id": 3,
+        "name": "Abiotic & Biotic Factors"
+      }
+    ],
+    "notes": [
+      {
+        "id": "word-parts",
+        "short": "Word Parts",
+        "title": "Ecology Unit: Word Parts",
+        "html": "<h2>Word Parts</h2>\n<p>Word parts have meanings that can help you figure out bigger words. Use these word parts throughout the Ecology Unit.</p>\n<ul>\n<li><strong>a-</strong> means without</li>\n<li><strong>bio-</strong> means life</li>\n<li><strong>eco-</strong> means environment</li>\n<li><strong>-ic</strong> means having to do with (it can help make an adjective)</li>\n<li><strong>-logy</strong> means the study of</li>\n<li><strong>system</strong> means a set of connected things that work together</li>\n</ul>\n<div class=\"callout\"><strong>Memory tip for a-:</strong> Think of a minus sign, or something with nothing in it. The word part <strong>a-</strong> means <strong>without</strong>.</div>\n"
+      },
+      {
+        "id": "eco-words",
+        "short": "Key Words",
+        "title": "Ecology, Ecosystem & Organism",
+        "html": "<h2>Ecology, Ecosystem &amp; Organism</h2>\n<h3>Ecology</h3>\n<ul>\n<li><strong>Eco-</strong> means environment. <strong>-logy</strong> means the study of.</li>\n<li>From the word parts, ecology means <strong>the study of the environment</strong>.</li>\n<li>Teacher definition: Ecology is <strong>the branch of science that deals with the study of living things and their relationship with the environment</strong>.</li>\n<li>When you study ecology, you learn about plants, animals, and the environment.</li>\n</ul>\n<h3>Ecosystem</h3>\n<ul>\n<li><strong>Eco-</strong> means environment. <strong>System</strong> means a set of connected things that work together.</li>\n<li>Teacher definition: An ecosystem is <strong>all living and nonliving things in a given area that interact with each other</strong>.</li>\n<li>Examples of ecosystems: a <strong>desert</strong>, a <strong>forest</strong>, and an <strong>ocean</strong>.</li>\n<li>Everything in a desert environment, including the sand, rocks, cacti, and reptiles, is an ecosystem.</li>\n</ul>\n<h3>Organism</h3>\n<ul>\n<li>An organism is <strong>an individual living thing, such as an animal or plant</strong>.</li>\n<li>Examples of organisms: a <strong>dog</strong>, a <strong>tree</strong>, and a <strong>person</strong>.</li>\n<li>A tree is an organism because it is a living and growing object.</li>\n</ul>\n"
+      },
+      {
+        "id": "abiotic-biotic",
+        "short": "Abiotic & Biotic",
+        "title": "Abiotic & Biotic Factors",
+        "html": "<h2>Abiotic &amp; Biotic Factors</h2>\n<h3>Abiotic Factors</h3>\n<ul>\n<li><strong>A-</strong> means without. <strong>Bio-</strong> means life. <strong>-ic</strong> means having to do with.</li>\n<li>Abiotic factors are <strong>the nonliving parts of an ecosystem</strong>.</li>\n<li>Examples from the teacher definition: the <strong>Sun</strong>, <strong>soil</strong>, <strong>water</strong>, <strong>temperature</strong>, and <strong>air</strong>.</li>\n<li>More examples: <strong>rocks</strong>, <strong>oxygen</strong>, <strong>water</strong>, and <strong>sunlight</strong>.</li>\n</ul>\n<h3>Biotic Factors</h3>\n<ul>\n<li><strong>Bio-</strong> means life. <strong>-ic</strong> means having to do with.</li>\n<li>Biotic factors are <strong>the living parts of an ecosystem</strong>.</li>\n<li>Examples from the teacher definition: <strong>animals</strong>, <strong>plants</strong>, and <strong>microorganisms</strong>.</li>\n<li>More examples: <strong>flowers</strong>, <strong>animals</strong>, and <strong>humans</strong>.</li>\n<li>On the Ecology packet, a synonym for biotic factors is <strong>organism</strong>.</li>\n</ul>\n<div class=\"callout\"><strong>Quick check:</strong> Living parts of an ecosystem are biotic. Nonliving parts are abiotic. All the living and nonliving things in one area that interact make an ecosystem.</div>\n"
+      }
+    ],
+    "flashcards": [
+      {
+        "term": "a-",
+        "def": "A word part that means without.",
+        "lesson": 1
+      },
+      {
+        "term": "bio-",
+        "def": "A word part that means life.",
+        "lesson": 1
+      },
+      {
+        "term": "eco-",
+        "def": "A word part that means environment.",
+        "lesson": 1
+      },
+      {
+        "term": "-ic",
+        "def": "A word part that means having to do with. It can help turn a word into an adjective.",
+        "lesson": 1
+      },
+      {
+        "term": "-logy",
+        "def": "A word part that means the study of.",
+        "lesson": 1
+      },
+      {
+        "term": "system",
+        "def": "A set of connected things that work together.",
+        "lesson": 1
+      },
+      {
+        "term": "How can you remember that a- means without?",
+        "def": "Think of a minus sign, or color the A so it looks like it has nothing in it. A- means without.",
+        "lesson": 1,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "Ecology",
+        "def": "The branch of science that deals with the study of living things and their relationship with the environment.",
+        "lesson": 2
+      },
+      {
+        "term": "What do the word parts in ecology mean?",
+        "def": "Eco- means environment, and -logy means the study of. Together they point to the study of the environment.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "When you study ecology, what do you learn about?",
+        "def": "Plants, animals, and the environment.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "Ecosystem",
+        "def": "All living and nonliving things in a given area that interact with each other.",
+        "lesson": 2
+      },
+      {
+        "term": "What do the word parts in ecosystem mean?",
+        "def": "Eco- means environment, and system means a set of connected things that work together.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "Name three examples of ecosystems.",
+        "def": "A desert, a forest, and an ocean.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "Organism",
+        "def": "An individual living thing, such as an animal or plant.",
+        "lesson": 2
+      },
+      {
+        "term": "Name three examples of organisms.",
+        "def": "A dog, a tree, and a person.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "Why is a tree an organism?",
+        "def": "A tree is an organism because it is a living and growing object.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "Abiotic factors",
+        "def": "The nonliving parts of an ecosystem. Examples include the Sun, soil, water, temperature, air, rocks, oxygen, and sunlight.",
+        "lesson": 3
+      },
+      {
+        "term": "What do the word parts in abiotic mean?",
+        "def": "A- means without, bio- means life, and -ic means having to do with.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "Biotic factors",
+        "def": "The living parts of an ecosystem. Examples include animals, plants, microorganisms, flowers, and humans.",
+        "lesson": 3
+      },
+      {
+        "term": "What do the word parts in biotic mean?",
+        "def": "Bio- means life, and -ic means having to do with.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "Name examples of biotic factors.",
+        "def": "Animals, plants, microorganisms, flowers, and humans.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "What vocabulary word is a synonym for biotic factors?",
+        "def": "Organism.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      }
+    ],
+    "tests": [
+      {
+        "id": "practice",
+        "name": "Practice Test",
+        "desc": "37 questions · multiple choice and fill-in · Ecology Unit vocabulary · shuffled",
+        "shuffle": true,
+        "questions": [
+          {
+            "id": "eco_wp_a",
+            "lesson": 1,
+            "q": "What does the word part a- mean?",
+            "choices": [
+              "life",
+              "without",
+              "environment",
+              "the study of"
+            ],
+            "answer": 1,
+            "explain": "The word part a- means without. A memory tip is to think of a minus sign, or something with nothing in it."
+          },
+          {
+            "id": "eco_wp_bio",
+            "lesson": 1,
+            "q": "What does the word part bio- mean?",
+            "choices": [
+              "without",
+              "environment",
+              "life",
+              "a set of connected things"
+            ],
+            "answer": 2,
+            "explain": "The word part bio- means life. You will see it in words like biotic and abiotic."
+          },
+          {
+            "id": "eco_wp_eco",
+            "lesson": 1,
+            "q": "What does the word part eco- mean?",
+            "choices": [
+              "environment",
+              "life",
+              "without",
+              "having to do with"
+            ],
+            "answer": 0,
+            "explain": "The word part eco- means environment. It is the first part of ecology and ecosystem."
+          },
+          {
+            "id": "eco_wp_ic",
+            "lesson": 1,
+            "q": "What does the word part -ic mean?",
+            "choices": [
+              "the study of",
+              "without",
+              "life",
+              "having to do with"
+            ],
+            "answer": 3,
+            "explain": "The word part -ic means having to do with. It can help turn a word into an adjective, like biotic or abiotic."
+          },
+          {
+            "id": "eco_wp_logy",
+            "lesson": 1,
+            "q": "What does the word part -logy mean?",
+            "choices": [
+              "having to do with",
+              "the study of",
+              "environment",
+              "without"
+            ],
+            "answer": 1,
+            "explain": "The word part -logy means the study of. In ecology, eco- means environment and -logy means the study of."
+          },
+          {
+            "id": "eco_wp_system",
+            "lesson": 1,
+            "q": "What does the word part system mean?",
+            "choices": [
+              "an individual living thing",
+              "the study of",
+              "a set of connected things that work together",
+              "the nonliving parts of an ecosystem"
+            ],
+            "answer": 2,
+            "explain": "System means a set of connected things that work together. That is the second part of the word ecosystem."
+          },
+          {
+            "id": "eco_in_a",
+            "lesson": 1,
+            "type": "input",
+            "q": "Fill in the blank: The word part a- means _____.",
+            "fields": [
+              {
+                "kind": "text",
+                "keywords": [
+                  [
+                    "without"
+                  ]
+                ],
+                "placeholder": "Type the meaning",
+                "alsoAccept": [
+                  "without",
+                  "w/o"
+                ]
+              }
+            ],
+            "answerText": "without",
+            "explain": "The word part a- means without. That is why abiotic factors are the nonliving parts of an ecosystem."
+          },
+          {
+            "id": "eco_in_bio",
+            "lesson": 1,
+            "type": "input",
+            "q": "Fill in the blank: The word part bio- means _____.",
+            "fields": [
+              {
+                "kind": "text",
+                "keywords": [
+                  [
+                    "life"
+                  ]
+                ],
+                "placeholder": "Type the meaning",
+                "alsoAccept": [
+                  "life",
+                  "living"
+                ]
+              }
+            ],
+            "answerText": "life",
+            "explain": "The word part bio- means life. You see it in biotic (living) and abiotic (without life)."
+          },
+          {
+            "id": "eco_in_eco",
+            "lesson": 1,
+            "type": "input",
+            "q": "Fill in the blank: The word part eco- means _____.",
+            "fields": [
+              {
+                "kind": "text",
+                "keywords": [
+                  [
+                    "environment"
+                  ]
+                ],
+                "placeholder": "Type the meaning",
+                "alsoAccept": [
+                  "environment",
+                  "the environment"
+                ]
+              }
+            ],
+            "answerText": "environment",
+            "explain": "The word part eco- means environment. It starts the words ecology and ecosystem."
+          },
+          {
+            "id": "eco_in_logy",
+            "lesson": 1,
+            "type": "input",
+            "q": "Fill in the blank: The word part -logy means _____.",
+            "fields": [
+              {
+                "kind": "text",
+                "keywords": [
+                  [
+                    "study"
+                  ]
+                ],
+                "placeholder": "Type the meaning",
+                "alsoAccept": [
+                  "the study of",
+                  "study of",
+                  "study"
+                ]
+              }
+            ],
+            "answerText": "the study of",
+            "explain": "The word part -logy means the study of. Ecology is the study of the environment."
+          },
+          {
+            "id": "eco_in_ic",
+            "lesson": 1,
+            "type": "input",
+            "q": "Fill in the blank: The word part -ic means _____.",
+            "fields": [
+              {
+                "kind": "text",
+                "keywords": [
+                  [
+                    "having to do with"
+                  ]
+                ],
+                "placeholder": "Type the meaning",
+                "alsoAccept": [
+                  "having to do with",
+                  "having to do with (adjective former)",
+                  "adjective former"
+                ]
+              }
+            ],
+            "answerText": "having to do with",
+            "explain": "The word part -ic means having to do with. It can also help make an adjective."
+          },
+          {
+            "id": "eco_ecology_parts",
+            "lesson": 2,
+            "q": "In the word ecology, what do the word parts eco- and -logy mean?",
+            "choices": [
+              "eco- means life, and -logy means without",
+              "eco- means environment, and -logy means the study of",
+              "eco- means living, and -logy means nonliving",
+              "eco- means system, and -logy means connected things"
+            ],
+            "answer": 1,
+            "explain": "Eco- means environment, and -logy means the study of. So ecology means the study of the environment."
+          },
+          {
+            "id": "eco_ecology_def",
+            "lesson": 2,
+            "q": "What is the teacher definition of ecology?",
+            "choices": [
+              "All living and nonliving things in a given area that interact with each other",
+              "An individual living thing, such as an animal or plant",
+              "The branch of science that deals with the study of living things and their relationship with the environment",
+              "The nonliving parts of an ecosystem"
+            ],
+            "answer": 2,
+            "explain": "Ecology is the branch of science that deals with the study of living things and their relationship with the environment."
+          },
+          {
+            "id": "eco_ecology_learn",
+            "lesson": 2,
+            "q": "When you study ecology, you learn about…",
+            "choices": [
+              "Only rocks and soil",
+              "Only word parts, not living things",
+              "Plants, animals, and the environment",
+              "Just the nonliving parts of a desert"
+            ],
+            "answer": 2,
+            "explain": "When studying ecology, you learn about plants, animals, and the environment."
+          },
+          {
+            "id": "eco_in_ecology",
+            "lesson": 2,
+            "type": "input",
+            "q": "Fill in the blank: The study of the environment is _____.",
+            "fields": [
+              {
+                "kind": "text",
+                "keywords": [
+                  [
+                    "ecology"
+                  ]
+                ],
+                "placeholder": "Type the word",
+                "alsoAccept": [
+                  "ecology"
+                ]
+              }
+            ],
+            "answerText": "ecology",
+            "explain": "The study of the environment is ecology. Eco- means environment, and -logy means the study of."
+          },
+          {
+            "id": "eco_ecosystem_system",
+            "lesson": 2,
+            "q": "In the word ecosystem, what does system mean?",
+            "choices": [
+              "The study of",
+              "Without life",
+              "An individual plant or animal",
+              "A set of connected things that work together"
+            ],
+            "answer": 3,
+            "explain": "System means a set of connected things that work together. Eco- means environment, so an ecosystem is the connected living and nonliving things in an environment."
+          },
+          {
+            "id": "eco_ecosystem_def",
+            "lesson": 2,
+            "q": "What is an ecosystem?",
+            "choices": [
+              "All living and nonliving things in a given area that interact with each other",
+              "Only the living things in an area",
+              "The branch of science that studies the environment",
+              "One individual living thing"
+            ],
+            "answer": 0,
+            "explain": "An ecosystem is all living and nonliving things in a given area that interact with each other."
+          },
+          {
+            "id": "eco_ecosystem_ex",
+            "lesson": 2,
+            "q": "Which list shows three examples of ecosystems?",
+            "choices": [
+              "Dog, tree, and person",
+              "Desert, forest, and ocean",
+              "Rocks, oxygen, and sunlight",
+              "Flowers, animals, and humans"
+            ],
+            "answer": 1,
+            "explain": "A desert, a forest, and an ocean are examples of ecosystems. Dog, tree, and person are organisms. Rocks, oxygen, and sunlight are abiotic factors. Flowers, animals, and humans are biotic factors."
+          },
+          {
+            "id": "eco_desert_eco",
+            "lesson": 2,
+            "q": "Everything in a desert environment, including the sand, rocks, cacti, and reptiles, is called…",
+            "choices": [
+              "an organism",
+              "ecology",
+              "an ecosystem",
+              "a biotic factor"
+            ],
+            "answer": 2,
+            "explain": "The sand and rocks (nonliving) and the cacti and reptiles (living) are all part of one desert ecosystem."
+          },
+          {
+            "id": "eco_in_ecosystem",
+            "lesson": 2,
+            "type": "input",
+            "q": "Fill in the blank: All of the living and nonliving things in a specific area are called an _____.",
+            "fields": [
+              {
+                "kind": "text",
+                "keywords": [
+                  [
+                    "ecosystem"
+                  ]
+                ],
+                "placeholder": "Type the word",
+                "alsoAccept": [
+                  "ecosystem",
+                  "eco system",
+                  "eco-system"
+                ]
+              }
+            ],
+            "answerText": "ecosystem",
+            "explain": "All of the living and nonliving things in a specific area are called an ecosystem."
+          },
+          {
+            "id": "eco_organism_def",
+            "lesson": 2,
+            "q": "What is an organism?",
+            "choices": [
+              "The nonliving parts of an ecosystem",
+              "All living and nonliving things in an area",
+              "An individual living thing, such as an animal or plant",
+              "The study of the environment"
+            ],
+            "answer": 2,
+            "explain": "An organism is an individual living thing, such as an animal or plant."
+          },
+          {
+            "id": "eco_organism_ex",
+            "lesson": 2,
+            "q": "Which list shows three examples of organisms?",
+            "choices": [
+              "Desert, forest, and ocean",
+              "Dog, tree, and person",
+              "Sun, soil, and water",
+              "Rocks, oxygen, and sunlight"
+            ],
+            "answer": 1,
+            "explain": "A dog, a tree, and a person are organisms because each one is an individual living thing."
+          },
+          {
+            "id": "eco_tree_organism",
+            "lesson": 2,
+            "q": "A tree is an organism because…",
+            "choices": [
+              "it is a nonliving part of a forest",
+              "it is a living and growing object",
+              "it is the same thing as an ecosystem",
+              "it is made only of rocks and soil"
+            ],
+            "answer": 1,
+            "explain": "A tree is an organism because it is a living and growing object."
+          },
+          {
+            "id": "eco_in_organism",
+            "lesson": 2,
+            "type": "input",
+            "q": "Fill in the blank: An _____ is an individual living thing, such as an animal or plant.",
+            "fields": [
+              {
+                "kind": "text",
+                "keywords": [
+                  [
+                    "organism"
+                  ]
+                ],
+                "placeholder": "Type the word",
+                "alsoAccept": [
+                  "organism"
+                ]
+              }
+            ],
+            "answerText": "organism",
+            "explain": "An organism is an individual living thing, such as an animal or plant. A dog, a tree, and a person are examples."
+          },
+          {
+            "id": "eco_abiotic_parts",
+            "lesson": 3,
+            "q": "In the word abiotic, what do the word parts a-, bio-, and -ic mean?",
+            "choices": [
+              "a- means life, bio- means environment, and -ic means the study of",
+              "a- means without, bio- means life, and -ic means having to do with",
+              "a- means living, bio- means plant, and -ic means animal",
+              "a- means system, bio- means connected, and -ic means together"
+            ],
+            "answer": 1,
+            "explain": "A- means without, bio- means life, and -ic means having to do with. Abiotic factors have to do with being without life: they are nonliving."
+          },
+          {
+            "id": "eco_abiotic_def",
+            "lesson": 3,
+            "q": "What are abiotic factors?",
+            "choices": [
+              "The living parts of an ecosystem",
+              "An individual living thing, such as an animal or plant",
+              "The nonliving parts of an ecosystem",
+              "All living and nonliving things that interact in an area"
+            ],
+            "answer": 2,
+            "explain": "Abiotic factors are the nonliving parts of an ecosystem. Examples include the Sun, soil, water, temperature, air, rocks, oxygen, and sunlight."
+          },
+          {
+            "id": "eco_abiotic_ex",
+            "lesson": 3,
+            "q": "Which list is made of abiotic factors?",
+            "choices": [
+              "Flowers, animals, and humans",
+              "Dog, tree, and person",
+              "Desert, forest, and ocean",
+              "Rocks, oxygen, water, and sunlight"
+            ],
+            "answer": 3,
+            "explain": "Rocks, oxygen, water, and sunlight are abiotic factors (nonliving). The Sun, soil, temperature, and air are abiotic too."
+          },
+          {
+            "id": "eco_abiotic_not",
+            "lesson": 3,
+            "q": "Which of these is NOT an abiotic factor?",
+            "choices": [
+              "Sunlight",
+              "Soil",
+              "A flower",
+              "Temperature"
+            ],
+            "answer": 2,
+            "explain": "A flower is living, so it is a biotic factor. Sunlight, soil, and temperature are nonliving, so they are abiotic factors."
+          },
+          {
+            "id": "eco_class_sunlight",
+            "lesson": 3,
+            "q": "Is sunlight a biotic factor or an abiotic factor?",
+            "choices": [
+              "Biotic, because it helps plants grow",
+              "Abiotic, because it is a nonliving part of an ecosystem",
+              "Biotic, because it is an organism",
+              "Neither, because sunlight is an ecosystem"
+            ],
+            "answer": 1,
+            "explain": "Sunlight is a nonliving part of an ecosystem, so it is an abiotic factor."
+          },
+          {
+            "id": "eco_in_abiotic",
+            "lesson": 3,
+            "type": "input",
+            "q": "Fill in the blank: Abiotic factors are the _____ parts of an ecosystem.",
+            "fields": [
+              {
+                "kind": "text",
+                "keywords": [
+                  [
+                    "nonliving",
+                    "non-living",
+                    "non living",
+                    "not living"
+                  ]
+                ],
+                "placeholder": "Type living or nonliving",
+                "alsoAccept": [
+                  "nonliving",
+                  "non-living",
+                  "non living",
+                  "not living"
+                ]
+              }
+            ],
+            "answerText": "nonliving",
+            "explain": "Abiotic factors are the nonliving parts of an ecosystem. A- means without, and bio- means life."
+          },
+          {
+            "id": "eco_biotic_parts",
+            "lesson": 3,
+            "q": "In the word biotic, what do the word parts bio- and -ic mean?",
+            "choices": [
+              "bio- means without, and -ic means environment",
+              "bio- means the study of, and -ic means a system",
+              "bio- means life, and -ic means having to do with",
+              "bio- means nonliving, and -ic means rocks"
+            ],
+            "answer": 2,
+            "explain": "Bio- means life, and -ic means having to do with. Biotic factors have to do with life: they are the living parts of an ecosystem."
+          },
+          {
+            "id": "eco_biotic_def",
+            "lesson": 3,
+            "q": "What are biotic factors?",
+            "choices": [
+              "The living parts of an ecosystem",
+              "The nonliving parts of an ecosystem",
+              "Only the water, air, and soil in an area",
+              "The study of living things and the environment"
+            ],
+            "answer": 0,
+            "explain": "Biotic factors are the living parts of an ecosystem, such as animals, plants, and microorganisms."
+          },
+          {
+            "id": "eco_biotic_ex",
+            "lesson": 3,
+            "q": "Which list is made of biotic factors?",
+            "choices": [
+              "Rocks, oxygen, and sunlight",
+              "Sun, soil, water, and air",
+              "Flowers, animals, and humans",
+              "Sand, rocks, and temperature"
+            ],
+            "answer": 2,
+            "explain": "Flowers, animals, and humans are living, so they are biotic factors. Animals, plants, and microorganisms are biotic too."
+          },
+          {
+            "id": "eco_synonym",
+            "lesson": 3,
+            "q": "Which of the following vocabulary words is a synonym for biotic factors?",
+            "choices": [
+              "Ecology",
+              "Ecosystem",
+              "Organism"
+            ],
+            "answer": 2,
+            "explain": "Organism is a synonym for biotic factors. Biotic factors are the living parts of an ecosystem, and an organism is an individual living thing."
+          },
+          {
+            "id": "eco_class_flower",
+            "lesson": 3,
+            "q": "Is a flower a biotic factor or an abiotic factor?",
+            "choices": [
+              "Abiotic, because it grows in soil",
+              "Biotic, because it is a living part of an ecosystem",
+              "Abiotic, because it needs sunlight",
+              "Neither, because a flower is an ecosystem"
+            ],
+            "answer": 1,
+            "explain": "A flower is living, so it is a biotic factor. Soil and sunlight, which a flower may need, are abiotic."
+          },
+          {
+            "id": "eco_class_oxygen",
+            "lesson": 3,
+            "q": "Oxygen is an example of…",
+            "choices": [
+              "an organism",
+              "a biotic factor",
+              "an abiotic factor",
+              "an ecosystem"
+            ],
+            "answer": 2,
+            "explain": "Oxygen is a nonliving part of an ecosystem, so it is an abiotic factor."
+          },
+          {
+            "id": "eco_in_biotic",
+            "lesson": 3,
+            "type": "input",
+            "q": "Fill in the blank: Biotic factors are the _____ parts of an ecosystem.",
+            "fields": [
+              {
+                "kind": "text",
+                "keywords": [
+                  [
+                    "the living"
+                  ]
+                ],
+                "placeholder": "Type living or nonliving",
+                "alsoAccept": [
+                  "living",
+                  "the living",
+                  "living parts",
+                  "the living parts"
+                ]
+              }
+            ],
+            "answerText": "living",
+            "explain": "Biotic factors are the living parts of an ecosystem. Bio- means life, and -ic means having to do with."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "ela-grammar-tenses",
     "name": "ELA Grammar: Simple Verb Tenses",
     "emoji": "✏️",
