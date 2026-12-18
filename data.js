@@ -38,6 +38,3365 @@ window.APP_CONFIG = {
 
 window.SUBJECTS = [
   {
+    "id": "ss-midterm",
+    "name": "Social Studies Midterm — World History",
+    "emoji": "🌍",
+    "tagline": "Grade 6 World History Midterm · 89 questions · Mesopotamia, Egypt & China",
+    "intro": "Pick a mode to get ready for your World History Midterm. You've got this! 💪",
+    "lessons": [
+      {
+        "id": 1,
+        "name": "Mesopotamia (Parts 1–2)"
+      },
+      {
+        "id": 2,
+        "name": "Egypt (Parts 3–5)"
+      },
+      {
+        "id": 3,
+        "name": "China (Parts 7–10)"
+      }
+    ],
+    "notes": [
+      {
+        "id": "about",
+        "short": "About",
+        "title": "About this Midterm Review",
+        "html": "<h2>Grade 6 | World History Midterm</h2><p>This review follows Thomas's midterm packet, question by question. Each short-answer question from the packet has been turned into a multiple-choice question.</p><ul><li><strong>Mesopotamia</strong> — Parts 1–2 (questions 1–20)</li><li><strong>Egypt</strong> — Parts 3–5 (questions 21–51)</li><li><strong>China</strong> — Parts 7–10 (questions 61–98)</li></ul><p><strong>Note:</strong> Part 6 (questions 52–60) was not in the photos of the packet, so it is not included here. If you have that page, it can be added.</p><p>Go to <strong>Quiz</strong> to take the full 89-question midterm in packet order, a shuffled version, a random 25-question practice test, or just one section.</p>"
+      },
+      {
+        "id": "meso",
+        "short": "Mesopotamia",
+        "title": "Mesopotamia (Parts 1–2)",
+        "html": "<h2>Mesopotamia — Parts 1–2 (Q1–20)</h2><p><em>Questions and correct answers from the midterm packet.</em></p><ol><li><strong>1. What is the time before written records called?</strong><br>✓ Prehistory<br><small>Prehistory is the time before people kept written records. History begins once people started writing things down.</small></li><li><strong>2. What studies places and how people interact with their environment?</strong><br>✓ Geography<br><small>Geography is the study of places and how people interact with their environment.</small></li><li><strong>3. What is the study of past people and events?</strong><br>✓ History<br><small>History is the study of past people and events.</small></li><li><strong>4. What is a permanent community called?</strong><br>✓ Settlement<br><small>A settlement is a permanent community where people live.</small></li><li><strong>5. What is a society with shared government and religion called?</strong><br>✓ Civilization<br><small>A civilization is a society with a shared government, religion, and culture.</small></li><li><strong>6. Much of Mesopotamia was in what modern country?</strong><br>✓ Iraq<br><small>Most of ancient Mesopotamia lies in modern-day Iraq.</small></li><li><strong>7. Which rivers surrounded Mesopotamia?</strong><br>✓ Tigris and Euphrates<br><small>Mesopotamia means \"land between the rivers\" — the Tigris and Euphrates rivers.</small></li><li><strong>8. What nickname is given to Mesopotamia?</strong><br>✓ Cradle of Civilization<br><small>Mesopotamia is called the \"Cradle of Civilization\" because some of the world's first civilizations, like Sumer, grew there.</small></li><li><strong>9. Which civilization developed early in Mesopotamia?</strong><br>✓ Sumer<br><small>Sumer was the early civilization that developed in southern Mesopotamia. The Han and Qin were in China, and Egypt was along the Nile.</small></li><li><strong>10. What fertile sediment was left by rivers?</strong><br>✓ Silt<br><small>Silt is the fertile sediment that rivers left behind after flooding, which made the soil good for farming.</small></li><li><strong>11. What is the practice of bringing water to crops using canals, dams and levees?</strong><br>✓ Irrigation<br><small>Irrigation is bringing water to crops using canals, dams and levees. It let Sumerian farmers grow food even when rain was scarce.</small></li><li><strong>12. What did each Sumerian city-state have to govern itself?</strong><br>✓ Its own government and ruler<br><small>Each Sumerian city-state was independent. It had its own government and ruler to govern itself and the farmland around it.</small></li><li><strong>13. How did walls and armies help city-states?</strong><br>✓ They protected and defended the city-states<br><small>Walls and armies protected and defended the city-states from enemy attacks.</small></li><li><strong>14. Name the two main parts of Sumer's economy.</strong><br>✓ Farming and trade<br><small>The two main parts of Sumer's economy were farming and trade. Farmers grew extra food, and traders exchanged goods with other lands.</small></li><li><strong>15. What is belief in many gods called?</strong><br>✓ Polytheism<br><small>Polytheism is belief in many gods. (Monotheism is belief in one god.) The Sumerians were polytheistic.</small></li><li><strong>16. What was a Sumerian temple called, and who could enter its sacred shrine?</strong><br>✓ A ziggurat; only priests<br><small>A Sumerian temple was called a ziggurat. Only priests could enter its sacred shrine at the top.</small></li><li><strong>17. Name the trained writers, their writing system, and the material they wrote on.</strong><br>✓ Scribes; cuneiform; clay tablets<br><small>Sumer's trained writers were scribes. They wrote in cuneiform (wedge-shaped writing) on clay tablets.</small></li><li><strong>18. What is a long story about a hero called? Name the famous Mesopotamian hero.</strong><br>✓ An epic; Gilgamesh<br><small>A long story about a hero is called an epic. The famous Mesopotamian hero was Gilgamesh, from the Epic of Gilgamesh.</small></li><li><strong>19. Name three inventions or tools that helped Sumerians travel, trade or farm.</strong><br>✓ The wheel, the sail and the plow<br><small>The wheel, the sail and the plow helped Sumerians travel, trade and farm.</small></li><li><strong>20. What financial problem could force families to sell their children?</strong><br>✓ Debt<br><small>Debt — owing money or goods they could not pay back — could force families to sell their children.</small></li></ol>"
+      },
+      {
+        "id": "egypt",
+        "short": "Egypt",
+        "title": "Egypt (Parts 3–5)",
+        "html": "<h2>Egypt — Parts 3–5 (Q21–51)</h2><p><em>Questions and correct answers from the midterm packet.</em></p><ol><li><strong>21. Which direction does the Nile flow toward the Mediterranean Sea?</strong><br>✓ North<br><small>The Nile flows north toward the Mediterranean Sea.</small></li><li><strong>22. Where was Upper Egypt located?</strong><br>✓ South<br><small>Upper Egypt was in the south, upstream, where the Nile begins its journey north.</small></li><li><strong>23. Where was Lower Egypt located?</strong><br>✓ North<br><small>Lower Egypt was in the north, downstream, near the Nile Delta and the Mediterranean Sea.</small></li><li><strong>24. What is the fan-shaped area at the mouth of the Nile called?</strong><br>✓ Delta<br><small>The fan-shaped area at the mouth of the Nile is called a delta.</small></li><li><strong>25. Who united Upper and Lower Egypt?</strong><br>✓ Narmer<br><small>Narmer, a king of Upper Egypt, united Upper and Lower Egypt.</small></li><li><strong>26. What symbol represented the union of the two kingdoms?</strong><br>✓ Double crown<br><small>The double crown, combining the crowns of Upper and Lower Egypt, represented the union of the two kingdoms.</small></li><li><strong>27. What did the word pharaoh originally mean?</strong><br>✓ Great house<br><small>The word pharaoh originally meant \"great house,\" the palace where the king lived.</small></li><li><strong>28. What government closely connects religion and political authority?</strong><br>✓ Theocracy<br><small>A theocracy is a government that closely connects religion and political authority. Egyptians saw the pharaoh as both a king and a god.</small></li><li><strong>29. Which objects represented the pharaoh's power and responsibilities?</strong><br>✓ Crook and flail<br><small>The crook and flail represented the pharaoh's power and responsibilities.</small></li><li><strong>30. What was the title of the pharaoh's chief queen?</strong><br>✓ Great Royal Wife<br><small>The pharaoh's chief queen held the title Great Royal Wife.</small></li><li><strong>31. Which famous female pharaoh ruled during the New Kingdom?</strong><br>✓ Hatshepsut<br><small>Hatshepsut was a famous female pharaoh who ruled Egypt during the New Kingdom. She was known for trade expeditions.</small></li><li><strong>32. Who promoted worship centered on the sun god Aten (Aton)?</strong><br>✓ Akhenaton<br><small>Akhenaton promoted worship centered on the sun god Aten.</small></li><li><strong>33. Who became pharaoh at about age 10?</strong><br>✓ Tutankhamun<br><small>Tutankhamun (King Tut) became pharaoh at about age 10.</small></li><li><strong>34. Who discovered King Tut's tomb in 1922?</strong><br>✓ Howard Carter<br><small>The archaeologist Howard Carter discovered King Tut's tomb in 1922.</small></li><li><strong>35. Who ruled near the end of ancient Egypt's rule by pharaohs?</strong><br>✓ Cleopatra<br><small>Cleopatra ruled near the end of ancient Egypt's rule by pharaohs, before Egypt became part of Rome.</small></li><li><strong>36. What job employed the most Egyptians?</strong><br>✓ Farmer<br><small>Most Egyptians were farmers who grew crops along the Nile.</small></li><li><strong>37. What material was used for most ordinary buildings?</strong><br>✓ Unbaked mud brick<br><small>Most ordinary buildings were made of unbaked mud brick. Stone was saved for temples and tombs.</small></li><li><strong>38. What is trading goods directly without money called?</strong><br>✓ Barter<br><small>Barter is trading goods directly without using money.</small></li><li><strong>39. Name two goods used for payment and where grain could be stored.</strong><br>✓ Grain and copper or other goods; in granaries<br><small>Egyptians paid for things with goods such as grain and copper (or other goods). Grain could be stored in granaries.</small></li><li><strong>40. Which group was emphasized as most important in Egyptian society?</strong><br>✓ Family<br><small>Family was emphasized as the most important group in Egyptian society.</small></li><li><strong>41. Name two legal rights Egyptian women had, according to the guides.</strong><br>✓ They could own property and go to court<br><small>Egyptian women had legal rights, such as owning property and going to court (for example, to make contracts or seek a divorce).</small></li><li><strong>42. What was Egyptian picture-based writing called?</strong><br>✓ Hieroglyphics<br><small>Egyptian picture-based writing was called hieroglyphics.</small></li><li><strong>43. What object helped scholars decode Egyptian writing?</strong><br>✓ The Rosetta Stone<br><small>The Rosetta Stone had the same message in Greek and Egyptian writing, which helped scholars decode hieroglyphics.</small></li><li><strong>44. What plant was used to make writing sheets, baskets and sandals?</strong><br>✓ Papyrus<br><small>Papyrus, a reed plant that grew along the Nile, was used to make writing sheets, baskets and sandals.</small></li><li><strong>45. Name the Egyptian sun god.</strong><br>✓ Ra<br><small>Ra (also called Re) was the Egyptian sun god.</small></li><li><strong>46. Name the god associated with embalming and weighing the heart.</strong><br>✓ Anubis<br><small>Anubis, the jackal-headed god, was associated with embalming and weighing the heart.</small></li><li><strong>47. Name the god who ruled the underworld and judged the dead.</strong><br>✓ Osiris<br><small>Osiris ruled the underworld and judged the dead.</small></li><li><strong>48. What is the belief in life after death called?</strong><br>✓ The afterlife<br><small>The belief in life after death is called the afterlife. Egyptians prepared for it with mummies, tombs and goods.</small></li><li><strong>49. What Egyptian symbol represented life?</strong><br>✓ The ankh<br><small>The ankh, shaped like a cross with a loop on top, represented life.</small></li><li><strong>50. What did the Book of the Dead contain to help the dead?</strong><br>✓ Spells and prayers to guide and protect them in the afterlife<br><small>The Book of the Dead contained spells and prayers to guide and protect the dead on their journey to the afterlife.</small></li><li><strong>51. What was the heart weighed against, and what did it symbolize?</strong><br>✓ A feather; truth, justice and rightness<br><small>The heart was weighed against a feather, which symbolized truth, justice and rightness (Ma'at). A heart heavier than the feather meant a life that was not good.</small></li></ol>"
+      },
+      {
+        "id": "china",
+        "short": "China",
+        "title": "China (Parts 7–10)",
+        "html": "<h2>China — Parts 7–10 (Q61–98)</h2><p><em>Questions and correct answers from the midterm packet.</em></p><ol><li><strong>61. Name the Huang River's other name and explain why it has that color.</strong><br>✓ The Yellow River, because it carries yellow silt called loess<br><small>The Huang River is also called the Yellow River because it carries yellow silt called loess.</small></li><li><strong>62. Why was the Huang River called China's Sorrow?</strong><br>✓ Its floods destroyed homes, crops and lives<br><small>The Huang River was called China's Sorrow because its terrible floods destroyed homes and crops and killed many people.</small></li><li><strong>63. What is another name for the Chang River, and what crop was associated with its region?</strong><br>✓ Yangtze River; rice<br><small>The Chang River is also called the Yangtze River. The warmer, wetter lands along it were good for growing rice.</small></li><li><strong>64. What is loess, and why was it useful?</strong><br>✓ Fine yellow soil; it made the land fertile for farming<br><small>Loess is fine yellow soil carried by the Huang River. It was useful because it made the land fertile for farming.</small></li><li><strong>65. What mountain range separated China and India?</strong><br>✓ The Himalayas<br><small>The Himalayas, the tallest mountains in the world, separated China and India.</small></li><li><strong>66. Name three kinds of natural barriers that made contact with other regions difficult.</strong><br>✓ Mountains, deserts and oceans<br><small>Mountains (like the Himalayas), deserts (like the Gobi) and oceans (the Pacific) made contact with other regions difficult.</small></li><li><strong>67. What is currency?</strong><br>✓ Something used as money to pay for goods and services<br><small>Currency is something used as money to pay for goods and services.</small></li><li><strong>68. What is silk made from?</strong><br>✓ Silkworms<br><small>Silk is made from the cocoons of silkworms.</small></li><li><strong>69. What is civil service?</strong><br>✓ Government work and the people who do it, often chosen by ability or exams<br><small>Civil service is government work — the officials who run the government. In China, many officials were chosen for their ability, often by exams.</small></li><li><strong>70. What is philosophy?</strong><br>✓ The study of ideas about life, knowledge, right and wrong, and how people should live<br><small>Philosophy is the study of ideas about life, knowledge, right and wrong, and how people should live.</small></li><li><strong>71. Describe the Shang Dynasty's government and social structure.</strong><br>✓ Shang kings ruled with the help of nobles (warlords) and armies; most people were farmers<br><small>Shang kings ruled with the help of nobles (warlords) and armies. Society had the king and nobles at the top, and most people were farmers.</small></li><li><strong>72. What were oracle bones used for, and how were they used?</strong><br>✓ To ask questions of the gods and ancestors; heated until they cracked, then the cracks were read<br><small>Oracle bones were used to ask questions of the gods and ancestors. They were heated until they cracked, and the cracks were read to find the answer. Shang rulers talked to the gods this way.</small></li><li><strong>73. Why did Shang people practice ancestor worship?</strong><br>✓ They believed their ancestors could influence events and help or harm the living<br><small>Shang people believed their ancestors could influence events in the living world, so they honored them and asked them for help and advice.</small></li><li><strong>74. What metal technology was associated with the Shang?</strong><br>✓ Bronze<br><small>The Shang were known for bronze. They made bronze weapons and vessels, some of the finest bronze artifacts ever made.</small></li><li><strong>75. Name one Shang achievement and explain why the dynasty fell.</strong><br>✓ Bronze work and writing; the Shang lost the people's support because the kings were cruel and lived in luxury<br><small>Shang achievements include fine bronze work and the first Chinese writing. The dynasty fell when Shang kings lost the people's support because they lived in luxury and treated people cruelly; the Zhou overthrew them.</small></li><li><strong>76. What was the Mandate of Heaven, and how did the Zhou use it?</strong><br>✓ The belief that Heaven gave a ruler the right to rule; the Zhou used it to explain why they overthrew the Shang<br><small>The Mandate of Heaven was the belief that Heaven gave a ruler the right to rule. The Zhou used it to explain why they had the right to overthrow the Shang, and said an unjust ruler could lose the mandate.</small></li><li><strong>77. What is the dynastic cycle?</strong><br>✓ The pattern of dynasties rising, ruling, declining and being replaced by a new dynasty<br><small>The dynastic cycle is the pattern in which a dynasty rises and rules well, then declines and loses the Mandate of Heaven, and is replaced by a new dynasty.</small></li><li><strong>78. What was feudalism?</strong><br>✓ A system in which kings gave land to nobles in exchange for loyalty and military service<br><small>Feudalism was a system in which Zhou kings gave control of land to nobles in exchange for loyalty and military support.</small></li><li><strong>79. What metal technology was associated with the Zhou?</strong><br>✓ Iron<br><small>Iron technology was associated with the Zhou. Iron tools and weapons became common during the Zhou Dynasty.</small></li><li><strong>80. What happened during the Warring States Period, and how did the Zhou end?</strong><br>✓ Rival states fought for land and power, and the Zhou ended when the Qin conquered the other states<br><small>During the Warring States Period, rival states fought for land and power. The Zhou ended when the Qin conquered the rival states and unified China.</small></li><li><strong>81. Which philosophy emphasized moral obligations and doing the right thing?</strong><br>✓ Confucianism<br><small>Confucianism emphasized moral obligations, respect and doing the right thing.</small></li><li><strong>82. Who taught Confucianism, and what is filial piety?</strong><br>✓ Confucius; respect and duty toward one's parents and elders<br><small>Confucius taught Confucianism. Filial piety is respect and duty toward one's parents and elders.</small></li><li><strong>83. Which philosophy is known as the Way, and who was associated with it?</strong><br>✓ Daoism; Laozi<br><small>Daoism is known as the Way (the Dao). Laozi is associated with it.</small></li><li><strong>84. What relationship with nature did Daoism emphasize?</strong><br>✓ Living in harmony with nature<br><small>Daoism emphasized living simply and in harmony with nature and the Dao.</small></li><li><strong>85. Which philosophy emphasized strict laws and punishments?</strong><br>✓ Legalism<br><small>Legalism emphasized strict laws and harsh punishments to keep order.</small></li><li><strong>86. Who was the first ruler to unify China as an empire?</strong><br>✓ Qin Shi Huang<br><small>Qin Shi Huang was the first ruler to unify China as an empire, in 221 BCE.</small></li><li><strong>87. What does a centralized government mean?</strong><br>✓ Power is held by one central authority, such as an emperor, who controls the whole country<br><small>A centralized government means power is held by one central authority, like an emperor, who controls the whole country, often through appointed officials.</small></li><li><strong>88. Name two things the Qin standardized.</strong><br>✓ Writing and money (also weights and measures)<br><small>The Qin standardized writing and money, as well as weights and measures, across the empire.</small></li><li><strong>89. Why did Qin Shi Huang link earlier walls?</strong><br>✓ To defend China from invaders from the north<br><small>Qin Shi Huang linked earlier walls to defend China from invaders from the north. This became the start of the Great Wall.</small></li><li><strong>90. What was the Terracotta Army and why was it buried?</strong><br>✓ Thousands of clay soldiers buried to protect the first emperor in the afterlife<br><small>The Terracotta Army was thousands of life-sized clay soldiers. It was buried near Qin Shi Huang's tomb to protect him in the afterlife.</small></li><li><strong>91. What controversial action involving books occurred under Qin rule?</strong><br>✓ Books that disagreed with Qin ideas were burned<br><small>Under Qin rule, books that disagreed with the emperor's ideas were burned, and some scholars were punished.</small></li><li><strong>92. Explain one achievement and one weakness or cause of the fall of the Qin.</strong><br>✓ Achievement: unified China; weakness: harsh rule and heavy demands that led to rebellions<br><small>The Qin unified China (an achievement). Harsh rule, strict laws and heavy demands for labor caused resentment and rebellions that helped bring down the dynasty.</small></li><li><strong>93. Name the two Han rulers listed in the guide.</strong><br>✓ Liu Bang (Gaozu) and Emperor Wu<br><small>The two Han rulers are Liu Bang (Emperor Gaozu), who founded the Han Dynasty, and Emperor Wu, under whom the Han expanded.</small></li><li><strong>94. Which philosophy influenced Han government?</strong><br>✓ Confucianism<br><small>Confucianism influenced Han government. Confucian ideas and education became important for people preparing for government service.</small></li><li><strong>95. Why is the Han called a Golden Age?</strong><br>✓ It was a time of peace, prosperity, learning and great achievements and inventions<br><small>The Han is called a Golden Age because it was a time of peace, prosperity, learning, and great achievements and inventions.</small></li><li><strong>96. Name a Han invention or achievement and a cause of its fall.</strong><br>✓ Papermaking improved; rebellions and struggles for power weakened the government<br><small>During the Han, papermaking improved. The dynasty fell as rebellions and struggles for power weakened the government.</small></li><li><strong>97. What was the Silk Road?</strong><br>✓ A network of trade routes connecting China with Central Asia and lands farther west<br><small>The Silk Road was a network of trade routes connecting China with Central Asia and lands farther west. Merchants carried goods like silk, and ideas spread along it too.</small></li><li><strong>98. What is cultural diffusion?</strong><br>✓ The spread of ideas, goods and customs from one culture to another<br><small>Cultural diffusion is the spread of ideas, goods, technologies and customs from one culture to another, as happened along the Silk Road.</small></li></ol>"
+      }
+    ],
+    "flashcards": [
+      {
+        "term": "1. What is the time before written records called?",
+        "def": "Prehistory — Prehistory is the time before people kept written records. History begins once people started writing things down.",
+        "lesson": 1,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "2. What studies places and how people interact with their environment?",
+        "def": "Geography — Geography is the study of places and how people interact with their environment.",
+        "lesson": 1,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "3. What is the study of past people and events?",
+        "def": "History — History is the study of past people and events.",
+        "lesson": 1,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "4. What is a permanent community called?",
+        "def": "Settlement — A settlement is a permanent community where people live.",
+        "lesson": 1,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "5. What is a society with shared government and religion called?",
+        "def": "Civilization — A civilization is a society with a shared government, religion, and culture.",
+        "lesson": 1,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "6. Much of Mesopotamia was in what modern country?",
+        "def": "Iraq — Most of ancient Mesopotamia lies in modern-day Iraq.",
+        "lesson": 1,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "7. Which rivers surrounded Mesopotamia?",
+        "def": "Tigris and Euphrates — Mesopotamia means \"land between the rivers\" — the Tigris and Euphrates rivers.",
+        "lesson": 1,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "8. What nickname is given to Mesopotamia?",
+        "def": "Cradle of Civilization — Mesopotamia is called the \"Cradle of Civilization\" because some of the world's first civilizations, like Sumer, grew there.",
+        "lesson": 1,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "9. Which civilization developed early in Mesopotamia?",
+        "def": "Sumer — Sumer was the early civilization that developed in southern Mesopotamia. The Han and Qin were in China, and Egypt was along the Nile.",
+        "lesson": 1,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "10. What fertile sediment was left by rivers?",
+        "def": "Silt — Silt is the fertile sediment that rivers left behind after flooding, which made the soil good for farming.",
+        "lesson": 1,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "11. What is the practice of bringing water to crops using canals, dams and levees?",
+        "def": "Irrigation — Irrigation is bringing water to crops using canals, dams and levees. It let Sumerian farmers grow food even when rain was scarce.",
+        "lesson": 1,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "12. What did each Sumerian city-state have to govern itself?",
+        "def": "Its own government and ruler — Each Sumerian city-state was independent. It had its own government and ruler to govern itself and the farmland around it.",
+        "lesson": 1,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "13. How did walls and armies help city-states?",
+        "def": "They protected and defended the city-states — Walls and armies protected and defended the city-states from enemy attacks.",
+        "lesson": 1,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "14. Name the two main parts of Sumer's economy.",
+        "def": "Farming and trade — The two main parts of Sumer's economy were farming and trade. Farmers grew extra food, and traders exchanged goods with other lands.",
+        "lesson": 1,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "15. What is belief in many gods called?",
+        "def": "Polytheism — Polytheism is belief in many gods. (Monotheism is belief in one god.) The Sumerians were polytheistic.",
+        "lesson": 1,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "16. What was a Sumerian temple called, and who could enter its sacred shrine?",
+        "def": "A ziggurat; only priests — A Sumerian temple was called a ziggurat. Only priests could enter its sacred shrine at the top.",
+        "lesson": 1,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "17. Name the trained writers, their writing system, and the material they wrote on.",
+        "def": "Scribes; cuneiform; clay tablets — Sumer's trained writers were scribes. They wrote in cuneiform (wedge-shaped writing) on clay tablets.",
+        "lesson": 1,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "18. What is a long story about a hero called? Name the famous Mesopotamian hero.",
+        "def": "An epic; Gilgamesh — A long story about a hero is called an epic. The famous Mesopotamian hero was Gilgamesh, from the Epic of Gilgamesh.",
+        "lesson": 1,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "19. Name three inventions or tools that helped Sumerians travel, trade or farm.",
+        "def": "The wheel, the sail and the plow — The wheel, the sail and the plow helped Sumerians travel, trade and farm.",
+        "lesson": 1,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "20. What financial problem could force families to sell their children?",
+        "def": "Debt — Debt — owing money or goods they could not pay back — could force families to sell their children.",
+        "lesson": 1,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "21. Which direction does the Nile flow toward the Mediterranean Sea?",
+        "def": "North — The Nile flows north toward the Mediterranean Sea.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "22. Where was Upper Egypt located?",
+        "def": "South — Upper Egypt was in the south, upstream, where the Nile begins its journey north.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "23. Where was Lower Egypt located?",
+        "def": "North — Lower Egypt was in the north, downstream, near the Nile Delta and the Mediterranean Sea.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "24. What is the fan-shaped area at the mouth of the Nile called?",
+        "def": "Delta — The fan-shaped area at the mouth of the Nile is called a delta.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "25. Who united Upper and Lower Egypt?",
+        "def": "Narmer — Narmer, a king of Upper Egypt, united Upper and Lower Egypt.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "26. What symbol represented the union of the two kingdoms?",
+        "def": "Double crown — The double crown, combining the crowns of Upper and Lower Egypt, represented the union of the two kingdoms.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "27. What did the word pharaoh originally mean?",
+        "def": "Great house — The word pharaoh originally meant \"great house,\" the palace where the king lived.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "28. What government closely connects religion and political authority?",
+        "def": "Theocracy — A theocracy is a government that closely connects religion and political authority. Egyptians saw the pharaoh as both a king and a god.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "29. Which objects represented the pharaoh's power and responsibilities?",
+        "def": "Crook and flail — The crook and flail represented the pharaoh's power and responsibilities.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "30. What was the title of the pharaoh's chief queen?",
+        "def": "Great Royal Wife — The pharaoh's chief queen held the title Great Royal Wife.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "31. Which famous female pharaoh ruled during the New Kingdom?",
+        "def": "Hatshepsut — Hatshepsut was a famous female pharaoh who ruled Egypt during the New Kingdom. She was known for trade expeditions.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "32. Who promoted worship centered on the sun god Aten (Aton)?",
+        "def": "Akhenaton — Akhenaton promoted worship centered on the sun god Aten.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "33. Who became pharaoh at about age 10?",
+        "def": "Tutankhamun — Tutankhamun (King Tut) became pharaoh at about age 10.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "34. Who discovered King Tut's tomb in 1922?",
+        "def": "Howard Carter — The archaeologist Howard Carter discovered King Tut's tomb in 1922.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "35. Who ruled near the end of ancient Egypt's rule by pharaohs?",
+        "def": "Cleopatra — Cleopatra ruled near the end of ancient Egypt's rule by pharaohs, before Egypt became part of Rome.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "36. What job employed the most Egyptians?",
+        "def": "Farmer — Most Egyptians were farmers who grew crops along the Nile.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "37. What material was used for most ordinary buildings?",
+        "def": "Unbaked mud brick — Most ordinary buildings were made of unbaked mud brick. Stone was saved for temples and tombs.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "38. What is trading goods directly without money called?",
+        "def": "Barter — Barter is trading goods directly without using money.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "39. Name two goods used for payment and where grain could be stored.",
+        "def": "Grain and copper or other goods; in granaries — Egyptians paid for things with goods such as grain and copper (or other goods). Grain could be stored in granaries.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "40. Which group was emphasized as most important in Egyptian society?",
+        "def": "Family — Family was emphasized as the most important group in Egyptian society.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "41. Name two legal rights Egyptian women had, according to the guides.",
+        "def": "They could own property and go to court — Egyptian women had legal rights, such as owning property and going to court (for example, to make contracts or seek a divorce).",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "42. What was Egyptian picture-based writing called?",
+        "def": "Hieroglyphics — Egyptian picture-based writing was called hieroglyphics.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "43. What object helped scholars decode Egyptian writing?",
+        "def": "The Rosetta Stone — The Rosetta Stone had the same message in Greek and Egyptian writing, which helped scholars decode hieroglyphics.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "44. What plant was used to make writing sheets, baskets and sandals?",
+        "def": "Papyrus — Papyrus, a reed plant that grew along the Nile, was used to make writing sheets, baskets and sandals.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "45. Name the Egyptian sun god.",
+        "def": "Ra — Ra (also called Re) was the Egyptian sun god.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "46. Name the god associated with embalming and weighing the heart.",
+        "def": "Anubis — Anubis, the jackal-headed god, was associated with embalming and weighing the heart.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "47. Name the god who ruled the underworld and judged the dead.",
+        "def": "Osiris — Osiris ruled the underworld and judged the dead.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "48. What is the belief in life after death called?",
+        "def": "The afterlife — The belief in life after death is called the afterlife. Egyptians prepared for it with mummies, tombs and goods.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "49. What Egyptian symbol represented life?",
+        "def": "The ankh — The ankh, shaped like a cross with a loop on top, represented life.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "50. What did the Book of the Dead contain to help the dead?",
+        "def": "Spells and prayers to guide and protect them in the afterlife — The Book of the Dead contained spells and prayers to guide and protect the dead on their journey to the afterlife.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "51. What was the heart weighed against, and what did it symbolize?",
+        "def": "A feather; truth, justice and rightness — The heart was weighed against a feather, which symbolized truth, justice and rightness (Ma'at). A heart heavier than the feather meant a life that was not good.",
+        "lesson": 2,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "61. Name the Huang River's other name and explain why it has that color.",
+        "def": "The Yellow River, because it carries yellow silt called loess — The Huang River is also called the Yellow River because it carries yellow silt called loess.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "62. Why was the Huang River called China's Sorrow?",
+        "def": "Its floods destroyed homes, crops and lives — The Huang River was called China's Sorrow because its terrible floods destroyed homes and crops and killed many people.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "63. What is another name for the Chang River, and what crop was associated with its region?",
+        "def": "Yangtze River; rice — The Chang River is also called the Yangtze River. The warmer, wetter lands along it were good for growing rice.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "64. What is loess, and why was it useful?",
+        "def": "Fine yellow soil; it made the land fertile for farming — Loess is fine yellow soil carried by the Huang River. It was useful because it made the land fertile for farming.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "65. What mountain range separated China and India?",
+        "def": "The Himalayas — The Himalayas, the tallest mountains in the world, separated China and India.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "66. Name three kinds of natural barriers that made contact with other regions difficult.",
+        "def": "Mountains, deserts and oceans — Mountains (like the Himalayas), deserts (like the Gobi) and oceans (the Pacific) made contact with other regions difficult.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "67. What is currency?",
+        "def": "Something used as money to pay for goods and services — Currency is something used as money to pay for goods and services.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "68. What is silk made from?",
+        "def": "Silkworms — Silk is made from the cocoons of silkworms.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "69. What is civil service?",
+        "def": "Government work and the people who do it, often chosen by ability or exams — Civil service is government work — the officials who run the government. In China, many officials were chosen for their ability, often by exams.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "70. What is philosophy?",
+        "def": "The study of ideas about life, knowledge, right and wrong, and how people should live — Philosophy is the study of ideas about life, knowledge, right and wrong, and how people should live.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "71. Describe the Shang Dynasty's government and social structure.",
+        "def": "Shang kings ruled with the help of nobles (warlords) and armies; most people were farmers — Shang kings ruled with the help of nobles (warlords) and armies. Society had the king and nobles at the top, and most people were farmers.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "72. What were oracle bones used for, and how were they used?",
+        "def": "To ask questions of the gods and ancestors; heated until they cracked, then the cracks were read — Oracle bones were used to ask questions of the gods and ancestors. They were heated until they cracked, and the cracks were read to find the answer. Shang rulers talked to the gods this way.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "73. Why did Shang people practice ancestor worship?",
+        "def": "They believed their ancestors could influence events and help or harm the living — Shang people believed their ancestors could influence events in the living world, so they honored them and asked them for help and advice.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "74. What metal technology was associated with the Shang?",
+        "def": "Bronze — The Shang were known for bronze. They made bronze weapons and vessels, some of the finest bronze artifacts ever made.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "75. Name one Shang achievement and explain why the dynasty fell.",
+        "def": "Bronze work and writing; the Shang lost the people's support because the kings were cruel and lived in luxury — Shang achievements include fine bronze work and the first Chinese writing. The dynasty fell when Shang kings lost the people's support because they lived in luxury and treated people cruelly; the Zhou overthrew them.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "76. What was the Mandate of Heaven, and how did the Zhou use it?",
+        "def": "The belief that Heaven gave a ruler the right to rule; the Zhou used it to explain why they overthrew the Shang — The Mandate of Heaven was the belief that Heaven gave a ruler the right to rule. The Zhou used it to explain why they had the right to overthrow the Shang, and said an unjust ruler could lose the mandate.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "77. What is the dynastic cycle?",
+        "def": "The pattern of dynasties rising, ruling, declining and being replaced by a new dynasty — The dynastic cycle is the pattern in which a dynasty rises and rules well, then declines and loses the Mandate of Heaven, and is replaced by a new dynasty.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "78. What was feudalism?",
+        "def": "A system in which kings gave land to nobles in exchange for loyalty and military service — Feudalism was a system in which Zhou kings gave control of land to nobles in exchange for loyalty and military support.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "79. What metal technology was associated with the Zhou?",
+        "def": "Iron — Iron technology was associated with the Zhou. Iron tools and weapons became common during the Zhou Dynasty.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "80. What happened during the Warring States Period, and how did the Zhou end?",
+        "def": "Rival states fought for land and power, and the Zhou ended when the Qin conquered the other states — During the Warring States Period, rival states fought for land and power. The Zhou ended when the Qin conquered the rival states and unified China.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "81. Which philosophy emphasized moral obligations and doing the right thing?",
+        "def": "Confucianism — Confucianism emphasized moral obligations, respect and doing the right thing.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "82. Who taught Confucianism, and what is filial piety?",
+        "def": "Confucius; respect and duty toward one's parents and elders — Confucius taught Confucianism. Filial piety is respect and duty toward one's parents and elders.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "83. Which philosophy is known as the Way, and who was associated with it?",
+        "def": "Daoism; Laozi — Daoism is known as the Way (the Dao). Laozi is associated with it.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "84. What relationship with nature did Daoism emphasize?",
+        "def": "Living in harmony with nature — Daoism emphasized living simply and in harmony with nature and the Dao.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "85. Which philosophy emphasized strict laws and punishments?",
+        "def": "Legalism — Legalism emphasized strict laws and harsh punishments to keep order.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "86. Who was the first ruler to unify China as an empire?",
+        "def": "Qin Shi Huang — Qin Shi Huang was the first ruler to unify China as an empire, in 221 BCE.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "87. What does a centralized government mean?",
+        "def": "Power is held by one central authority, such as an emperor, who controls the whole country — A centralized government means power is held by one central authority, like an emperor, who controls the whole country, often through appointed officials.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "88. Name two things the Qin standardized.",
+        "def": "Writing and money (also weights and measures) — The Qin standardized writing and money, as well as weights and measures, across the empire.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "89. Why did Qin Shi Huang link earlier walls?",
+        "def": "To defend China from invaders from the north — Qin Shi Huang linked earlier walls to defend China from invaders from the north. This became the start of the Great Wall.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "90. What was the Terracotta Army and why was it buried?",
+        "def": "Thousands of clay soldiers buried to protect the first emperor in the afterlife — The Terracotta Army was thousands of life-sized clay soldiers. It was buried near Qin Shi Huang's tomb to protect him in the afterlife.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "91. What controversial action involving books occurred under Qin rule?",
+        "def": "Books that disagreed with Qin ideas were burned — Under Qin rule, books that disagreed with the emperor's ideas were burned, and some scholars were punished.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "92. Explain one achievement and one weakness or cause of the fall of the Qin.",
+        "def": "Achievement: unified China; weakness: harsh rule and heavy demands that led to rebellions — The Qin unified China (an achievement). Harsh rule, strict laws and heavy demands for labor caused resentment and rebellions that helped bring down the dynasty.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "93. Name the two Han rulers listed in the guide.",
+        "def": "Liu Bang (Gaozu) and Emperor Wu — The two Han rulers are Liu Bang (Emperor Gaozu), who founded the Han Dynasty, and Emperor Wu, under whom the Han expanded.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "94. Which philosophy influenced Han government?",
+        "def": "Confucianism — Confucianism influenced Han government. Confucian ideas and education became important for people preparing for government service.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "95. Why is the Han called a Golden Age?",
+        "def": "It was a time of peace, prosperity, learning and great achievements and inventions — The Han is called a Golden Age because it was a time of peace, prosperity, learning, and great achievements and inventions.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "96. Name a Han invention or achievement and a cause of its fall.",
+        "def": "Papermaking improved; rebellions and struggles for power weakened the government — During the Han, papermaking improved. The dynasty fell as rebellions and struggles for power weakened the government.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "97. What was the Silk Road?",
+        "def": "A network of trade routes connecting China with Central Asia and lands farther west — The Silk Road was a network of trade routes connecting China with Central Asia and lands farther west. Merchants carried goods like silk, and ideas spread along it too.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      },
+      {
+        "term": "98. What is cultural diffusion?",
+        "def": "The spread of ideas, goods and customs from one culture to another — Cultural diffusion is the spread of ideas, goods, technologies and customs from one culture to another, as happened along the Silk Road.",
+        "lesson": 3,
+        "front": "Question",
+        "back": "Answer"
+      }
+    ],
+    "tests": [
+      {
+        "id": "whm-full",
+        "name": "Full Midterm (all 89 questions, packet order)",
+        "desc": "Every question from the packet, in order · same A–D choices as the packet for its multiple-choice questions",
+        "questions": [
+          {
+            "id": "whm1",
+            "lesson": 1,
+            "part": "Part 1 · Early civilizations and Mesopotamia",
+            "num": 1,
+            "q": "1. What is the time before written records called?",
+            "choices": [
+              "History",
+              "Prehistory",
+              "Geography",
+              "Civilization"
+            ],
+            "answer": 1,
+            "explain": "Prehistory is the time before people kept written records. History begins once people started writing things down."
+          },
+          {
+            "id": "whm2",
+            "lesson": 1,
+            "part": "Part 1 · Early civilizations and Mesopotamia",
+            "num": 2,
+            "q": "2. What studies places and how people interact with their environment?",
+            "choices": [
+              "Geography",
+              "History",
+              "Philosophy",
+              "Civil service"
+            ],
+            "answer": 0,
+            "explain": "Geography is the study of places and how people interact with their environment."
+          },
+          {
+            "id": "whm3",
+            "lesson": 1,
+            "part": "Part 1 · Early civilizations and Mesopotamia",
+            "num": 3,
+            "q": "3. What is the study of past people and events?",
+            "choices": [
+              "Trade",
+              "Geography",
+              "History",
+              "Irrigation"
+            ],
+            "answer": 2,
+            "explain": "History is the study of past people and events."
+          },
+          {
+            "id": "whm4",
+            "lesson": 1,
+            "part": "Part 1 · Early civilizations and Mesopotamia",
+            "num": 4,
+            "q": "4. What is a permanent community called?",
+            "choices": [
+              "Empire",
+              "Settlement",
+              "Temple",
+              "Dynasty"
+            ],
+            "answer": 1,
+            "explain": "A settlement is a permanent community where people live."
+          },
+          {
+            "id": "whm5",
+            "lesson": 1,
+            "part": "Part 1 · Early civilizations and Mesopotamia",
+            "num": 5,
+            "q": "5. What is a society with shared government and religion called?",
+            "choices": [
+              "Civilization",
+              "Currency",
+              "Silt",
+              "Barter"
+            ],
+            "answer": 0,
+            "explain": "A civilization is a society with a shared government, religion, and culture."
+          },
+          {
+            "id": "whm6",
+            "lesson": 1,
+            "part": "Part 1 · Early civilizations and Mesopotamia",
+            "num": 6,
+            "q": "6. Much of Mesopotamia was in what modern country?",
+            "choices": [
+              "Egypt",
+              "China",
+              "India",
+              "Iraq"
+            ],
+            "answer": 3,
+            "explain": "Most of ancient Mesopotamia lies in modern-day Iraq."
+          },
+          {
+            "id": "whm7",
+            "lesson": 1,
+            "part": "Part 1 · Early civilizations and Mesopotamia",
+            "num": 7,
+            "q": "7. Which rivers surrounded Mesopotamia?",
+            "choices": [
+              "Nile and Chang",
+              "Tigris and Euphrates",
+              "Huang and Chang",
+              "Nile and Tigris"
+            ],
+            "answer": 1,
+            "explain": "Mesopotamia means \"land between the rivers\" — the Tigris and Euphrates rivers."
+          },
+          {
+            "id": "whm8",
+            "lesson": 1,
+            "part": "Part 1 · Early civilizations and Mesopotamia",
+            "num": 8,
+            "q": "8. What nickname is given to Mesopotamia?",
+            "choices": [
+              "China's Sorrow",
+              "Golden Age",
+              "Cradle of Civilization",
+              "Land of the Pharaohs"
+            ],
+            "answer": 2,
+            "explain": "Mesopotamia is called the \"Cradle of Civilization\" because some of the world's first civilizations, like Sumer, grew there."
+          },
+          {
+            "id": "whm9",
+            "lesson": 1,
+            "part": "Part 1 · Early civilizations and Mesopotamia",
+            "num": 9,
+            "q": "9. Which civilization developed early in Mesopotamia?",
+            "choices": [
+              "Sumer",
+              "Han",
+              "Qin",
+              "Egypt"
+            ],
+            "answer": 0,
+            "explain": "Sumer was the early civilization that developed in southern Mesopotamia. The Han and Qin were in China, and Egypt was along the Nile."
+          },
+          {
+            "id": "whm10",
+            "lesson": 1,
+            "part": "Part 1 · Early civilizations and Mesopotamia",
+            "num": 10,
+            "q": "10. What fertile sediment was left by rivers?",
+            "choices": [
+              "Bronze",
+              "Silk",
+              "Silt",
+              "Papyrus"
+            ],
+            "answer": 2,
+            "explain": "Silt is the fertile sediment that rivers left behind after flooding, which made the soil good for farming."
+          },
+          {
+            "id": "whm11",
+            "lesson": 1,
+            "part": "Part 2 · Mesopotamia",
+            "num": 11,
+            "q": "11. What is the practice of bringing water to crops using canals, dams and levees?",
+            "choices": [
+              "Irrigation",
+              "Fertilization",
+              "Navigation",
+              "Barter"
+            ],
+            "answer": 0,
+            "explain": "Irrigation is bringing water to crops using canals, dams and levees. It let Sumerian farmers grow food even when rain was scarce."
+          },
+          {
+            "id": "whm12",
+            "lesson": 1,
+            "part": "Part 2 · Mesopotamia",
+            "num": 12,
+            "q": "12. What did each Sumerian city-state have to govern itself?",
+            "choices": [
+              "A council of traders from other lands",
+              "Its own government and ruler",
+              "A pharaoh chosen by the gods of Egypt",
+              "One emperor who ruled all of Mesopotamia"
+            ],
+            "answer": 1,
+            "explain": "Each Sumerian city-state was independent. It had its own government and ruler to govern itself and the farmland around it."
+          },
+          {
+            "id": "whm13",
+            "lesson": 1,
+            "part": "Part 2 · Mesopotamia",
+            "num": 13,
+            "q": "13. How did walls and armies help city-states?",
+            "choices": [
+              "They carried water to the crops",
+              "They helped scribes learn to write",
+              "They protected and defended the city-states",
+              "They kept the rivers from flooding the temples"
+            ],
+            "answer": 2,
+            "explain": "Walls and armies protected and defended the city-states from enemy attacks."
+          },
+          {
+            "id": "whm14",
+            "lesson": 1,
+            "part": "Part 2 · Mesopotamia",
+            "num": 14,
+            "q": "14. Name the two main parts of Sumer's economy.",
+            "choices": [
+              "Hunting and gathering",
+              "Silk making and bronze working",
+              "Mining and fishing",
+              "Farming and trade"
+            ],
+            "answer": 3,
+            "explain": "The two main parts of Sumer's economy were farming and trade. Farmers grew extra food, and traders exchanged goods with other lands."
+          },
+          {
+            "id": "whm15",
+            "lesson": 1,
+            "part": "Part 2 · Mesopotamia",
+            "num": 15,
+            "q": "15. What is belief in many gods called?",
+            "choices": [
+              "Polytheism",
+              "Ancestor worship",
+              "Monotheism",
+              "Philosophy"
+            ],
+            "answer": 0,
+            "explain": "Polytheism is belief in many gods. (Monotheism is belief in one god.) The Sumerians were polytheistic."
+          },
+          {
+            "id": "whm16",
+            "lesson": 1,
+            "part": "Part 2 · Mesopotamia",
+            "num": 16,
+            "q": "16. What was a Sumerian temple called, and who could enter its sacred shrine?",
+            "choices": [
+              "A pyramid; only the pharaoh",
+              "A ziggurat; only priests",
+              "A ziggurat; anyone in the city",
+              "A pagoda; only scribes"
+            ],
+            "answer": 1,
+            "explain": "A Sumerian temple was called a ziggurat. Only priests could enter its sacred shrine at the top."
+          },
+          {
+            "id": "whm17",
+            "lesson": 1,
+            "part": "Part 2 · Mesopotamia",
+            "num": 17,
+            "q": "17. Name the trained writers, their writing system, and the material they wrote on.",
+            "choices": [
+              "Priests; oracle bone writing; turtle shells",
+              "Scholars; characters; silk",
+              "Scribes; cuneiform; clay tablets",
+              "Scribes; hieroglyphics; papyrus"
+            ],
+            "answer": 2,
+            "explain": "Sumer's trained writers were scribes. They wrote in cuneiform (wedge-shaped writing) on clay tablets."
+          },
+          {
+            "id": "whm18",
+            "lesson": 1,
+            "part": "Part 2 · Mesopotamia",
+            "num": 18,
+            "q": "18. What is a long story about a hero called? Name the famous Mesopotamian hero.",
+            "choices": [
+              "An epic; Sargon",
+              "A fable; Hammurabi",
+              "A myth; Gilgamesh",
+              "An epic; Gilgamesh"
+            ],
+            "answer": 3,
+            "explain": "A long story about a hero is called an epic. The famous Mesopotamian hero was Gilgamesh, from the Epic of Gilgamesh."
+          },
+          {
+            "id": "whm19",
+            "lesson": 1,
+            "part": "Part 2 · Mesopotamia",
+            "num": 19,
+            "q": "19. Name three inventions or tools that helped Sumerians travel, trade or farm.",
+            "choices": [
+              "The wheel, the sail and the plow",
+              "The compass, paper and gunpowder",
+              "Pyramids, mummies and the ankh",
+              "Iron swords, coins and saddles"
+            ],
+            "answer": 0,
+            "explain": "The wheel, the sail and the plow helped Sumerians travel, trade and farm."
+          },
+          {
+            "id": "whm20",
+            "lesson": 1,
+            "part": "Part 2 · Mesopotamia",
+            "num": 20,
+            "q": "20. What financial problem could force families to sell their children?",
+            "choices": [
+              "High taxes on farmland",
+              "Debt",
+              "Losing a war",
+              "Inflation"
+            ],
+            "answer": 1,
+            "explain": "Debt — owing money or goods they could not pay back — could force families to sell their children."
+          },
+          {
+            "id": "whm21",
+            "lesson": 2,
+            "part": "Part 3 · Egypt: Geography and government",
+            "num": 21,
+            "q": "21. Which direction does the Nile flow toward the Mediterranean Sea?",
+            "choices": [
+              "South",
+              "East",
+              "North",
+              "West"
+            ],
+            "answer": 2,
+            "explain": "The Nile flows north toward the Mediterranean Sea."
+          },
+          {
+            "id": "whm22",
+            "lesson": 2,
+            "part": "Part 3 · Egypt: Geography and government",
+            "num": 22,
+            "q": "22. Where was Upper Egypt located?",
+            "choices": [
+              "South",
+              "North",
+              "East",
+              "West"
+            ],
+            "answer": 0,
+            "explain": "Upper Egypt was in the south, upstream, where the Nile begins its journey north."
+          },
+          {
+            "id": "whm23",
+            "lesson": 2,
+            "part": "Part 3 · Egypt: Geography and government",
+            "num": 23,
+            "q": "23. Where was Lower Egypt located?",
+            "choices": [
+              "South",
+              "West",
+              "East",
+              "North"
+            ],
+            "answer": 3,
+            "explain": "Lower Egypt was in the north, downstream, near the Nile Delta and the Mediterranean Sea."
+          },
+          {
+            "id": "whm24",
+            "lesson": 2,
+            "part": "Part 3 · Egypt: Geography and government",
+            "num": 24,
+            "q": "24. What is the fan-shaped area at the mouth of the Nile called?",
+            "choices": [
+              "Valley",
+              "Delta",
+              "Canal",
+              "Desert"
+            ],
+            "answer": 1,
+            "explain": "The fan-shaped area at the mouth of the Nile is called a delta."
+          },
+          {
+            "id": "whm25",
+            "lesson": 2,
+            "part": "Part 3 · Egypt: Geography and government",
+            "num": 25,
+            "q": "25. Who united Upper and Lower Egypt?",
+            "choices": [
+              "Akhenaton",
+              "Narmer",
+              "King Tut",
+              "Howard Carter"
+            ],
+            "answer": 1,
+            "explain": "Narmer, a king of Upper Egypt, united Upper and Lower Egypt."
+          },
+          {
+            "id": "whm26",
+            "lesson": 2,
+            "part": "Part 3 · Egypt: Geography and government",
+            "num": 26,
+            "q": "26. What symbol represented the union of the two kingdoms?",
+            "choices": [
+              "Ankh",
+              "Rosetta Stone",
+              "Double crown",
+              "Canopic jar"
+            ],
+            "answer": 2,
+            "explain": "The double crown, combining the crowns of Upper and Lower Egypt, represented the union of the two kingdoms."
+          },
+          {
+            "id": "whm27",
+            "lesson": 2,
+            "part": "Part 3 · Egypt: Geography and government",
+            "num": 27,
+            "q": "27. What did the word pharaoh originally mean?",
+            "choices": [
+              "Great house",
+              "Great river",
+              "Sun god",
+              "Royal tomb"
+            ],
+            "answer": 0,
+            "explain": "The word pharaoh originally meant \"great house,\" the palace where the king lived."
+          },
+          {
+            "id": "whm28",
+            "lesson": 2,
+            "part": "Part 3 · Egypt: Geography and government",
+            "num": 28,
+            "q": "28. What government closely connects religion and political authority?",
+            "choices": [
+              "Feudalism",
+              "Civil service",
+              "Barter",
+              "Theocracy"
+            ],
+            "answer": 3,
+            "explain": "A theocracy is a government that closely connects religion and political authority. Egyptians saw the pharaoh as both a king and a god."
+          },
+          {
+            "id": "whm29",
+            "lesson": 2,
+            "part": "Part 3 · Egypt: Geography and government",
+            "num": 29,
+            "q": "29. Which objects represented the pharaoh's power and responsibilities?",
+            "choices": [
+              "Papyrus and reed",
+              "Crook and flail",
+              "Ankh and jar",
+              "Wheel and plow"
+            ],
+            "answer": 1,
+            "explain": "The crook and flail represented the pharaoh's power and responsibilities."
+          },
+          {
+            "id": "whm30",
+            "lesson": 2,
+            "part": "Part 3 · Egypt: Geography and government",
+            "num": 30,
+            "q": "30. What was the title of the pharaoh's chief queen?",
+            "choices": [
+              "Scribe",
+              "Great Royal Wife",
+              "Priestess",
+              "Emperor"
+            ],
+            "answer": 1,
+            "explain": "The pharaoh's chief queen held the title Great Royal Wife."
+          },
+          {
+            "id": "whm31",
+            "lesson": 2,
+            "part": "Part 4 · Egypt: People and daily life",
+            "num": 31,
+            "q": "31. Which famous female pharaoh ruled during the New Kingdom?",
+            "choices": [
+              "Ma'at",
+              "Cleopatra",
+              "Hatshepsut",
+              "Nefertiti"
+            ],
+            "answer": 2,
+            "explain": "Hatshepsut was a famous female pharaoh who ruled Egypt during the New Kingdom. She was known for trade expeditions."
+          },
+          {
+            "id": "whm32",
+            "lesson": 2,
+            "part": "Part 4 · Egypt: People and daily life",
+            "num": 32,
+            "q": "32. Who promoted worship centered on the sun god Aten (Aton)?",
+            "choices": [
+              "Tutankhamun",
+              "Ramses",
+              "Narmer",
+              "Akhenaton"
+            ],
+            "answer": 3,
+            "explain": "Akhenaton promoted worship centered on the sun god Aten."
+          },
+          {
+            "id": "whm33",
+            "lesson": 2,
+            "part": "Part 4 · Egypt: People and daily life",
+            "num": 33,
+            "q": "33. Who became pharaoh at about age 10?",
+            "choices": [
+              "Tutankhamun",
+              "Hatshepsut",
+              "Narmer",
+              "Akhenaton"
+            ],
+            "answer": 0,
+            "explain": "Tutankhamun (King Tut) became pharaoh at about age 10."
+          },
+          {
+            "id": "whm34",
+            "lesson": 2,
+            "part": "Part 4 · Egypt: People and daily life",
+            "num": 34,
+            "q": "34. Who discovered King Tut's tomb in 1922?",
+            "choices": [
+              "Cleopatra",
+              "Howard Carter",
+              "Narmer",
+              "Akhenaton"
+            ],
+            "answer": 1,
+            "explain": "The archaeologist Howard Carter discovered King Tut's tomb in 1922."
+          },
+          {
+            "id": "whm35",
+            "lesson": 2,
+            "part": "Part 4 · Egypt: People and daily life",
+            "num": 35,
+            "q": "35. Who ruled near the end of ancient Egypt's rule by pharaohs?",
+            "choices": [
+              "Hatshepsut",
+              "Nefertiti",
+              "Cleopatra",
+              "Tutankhamun"
+            ],
+            "answer": 2,
+            "explain": "Cleopatra ruled near the end of ancient Egypt's rule by pharaohs, before Egypt became part of Rome."
+          },
+          {
+            "id": "whm36",
+            "lesson": 2,
+            "part": "Part 4 · Egypt: People and daily life",
+            "num": 36,
+            "q": "36. What job employed the most Egyptians?",
+            "choices": [
+              "Merchant",
+              "Scribe",
+              "Farmer",
+              "Architect"
+            ],
+            "answer": 2,
+            "explain": "Most Egyptians were farmers who grew crops along the Nile."
+          },
+          {
+            "id": "whm37",
+            "lesson": 2,
+            "part": "Part 4 · Egypt: People and daily life",
+            "num": 37,
+            "q": "37. What material was used for most ordinary buildings?",
+            "choices": [
+              "Stone",
+              "Unbaked mud brick",
+              "Glass",
+              "Iron"
+            ],
+            "answer": 1,
+            "explain": "Most ordinary buildings were made of unbaked mud brick. Stone was saved for temples and tombs."
+          },
+          {
+            "id": "whm38",
+            "lesson": 2,
+            "part": "Part 4 · Egypt: People and daily life",
+            "num": 38,
+            "q": "38. What is trading goods directly without money called?",
+            "choices": [
+              "Currency",
+              "Barter",
+              "Irrigation",
+              "Civil service"
+            ],
+            "answer": 1,
+            "explain": "Barter is trading goods directly without using money."
+          },
+          {
+            "id": "whm39",
+            "lesson": 2,
+            "part": "Part 4 · Egypt: People and daily life",
+            "num": 39,
+            "q": "39. Name two goods used for payment and where grain could be stored.",
+            "choices": [
+              "Papyrus and linen; in pyramids",
+              "Gold coins and silver; in temples only",
+              "Coins and silk; in a ziggurat",
+              "Grain and copper or other goods; in granaries"
+            ],
+            "answer": 3,
+            "explain": "Egyptians paid for things with goods such as grain and copper (or other goods). Grain could be stored in granaries."
+          },
+          {
+            "id": "whm40",
+            "lesson": 2,
+            "part": "Part 4 · Egypt: People and daily life",
+            "num": 40,
+            "q": "40. Which group was emphasized as most important in Egyptian society?",
+            "choices": [
+              "Merchants",
+              "Architects",
+              "Scribes",
+              "Family"
+            ],
+            "answer": 3,
+            "explain": "Family was emphasized as the most important group in Egyptian society."
+          },
+          {
+            "id": "whm41",
+            "lesson": 2,
+            "part": "Part 4 · Egypt: People and daily life",
+            "num": 41,
+            "q": "41. Name two legal rights Egyptian women had, according to the guides.",
+            "choices": [
+              "They could own property and go to court",
+              "They had no legal rights at all",
+              "They could become pharaoh and lead armies, but could not own anything",
+              "They could vote for the pharaoh and write laws"
+            ],
+            "answer": 0,
+            "explain": "Egyptian women had legal rights, such as owning property and going to court (for example, to make contracts or seek a divorce)."
+          },
+          {
+            "id": "whm42",
+            "lesson": 2,
+            "part": "Part 5 · Egypt: Writing and the afterlife",
+            "num": 42,
+            "q": "42. What was Egyptian picture-based writing called?",
+            "choices": [
+              "Cuneiform",
+              "Hieroglyphics",
+              "Characters",
+              "Alphabet"
+            ],
+            "answer": 1,
+            "explain": "Egyptian picture-based writing was called hieroglyphics."
+          },
+          {
+            "id": "whm43",
+            "lesson": 2,
+            "part": "Part 5 · Egypt: Writing and the afterlife",
+            "num": 43,
+            "q": "43. What object helped scholars decode Egyptian writing?",
+            "choices": [
+              "An oracle bone",
+              "The double crown",
+              "The Rosetta Stone",
+              "A canopic jar"
+            ],
+            "answer": 2,
+            "explain": "The Rosetta Stone had the same message in Greek and Egyptian writing, which helped scholars decode hieroglyphics."
+          },
+          {
+            "id": "whm44",
+            "lesson": 2,
+            "part": "Part 5 · Egypt: Writing and the afterlife",
+            "num": 44,
+            "q": "44. What plant was used to make writing sheets, baskets and sandals?",
+            "choices": [
+              "Bamboo",
+              "Lotus",
+              "Flax",
+              "Papyrus"
+            ],
+            "answer": 3,
+            "explain": "Papyrus, a reed plant that grew along the Nile, was used to make writing sheets, baskets and sandals."
+          },
+          {
+            "id": "whm45",
+            "lesson": 2,
+            "part": "Part 5 · Egypt: Writing and the afterlife",
+            "num": 45,
+            "q": "45. Name the Egyptian sun god.",
+            "choices": [
+              "Ra",
+              "Osiris",
+              "Anubis",
+              "Horus"
+            ],
+            "answer": 0,
+            "explain": "Ra (also called Re) was the Egyptian sun god."
+          },
+          {
+            "id": "whm46",
+            "lesson": 2,
+            "part": "Part 5 · Egypt: Writing and the afterlife",
+            "num": 46,
+            "q": "46. Name the god associated with embalming and weighing the heart.",
+            "choices": [
+              "Aten",
+              "Anubis",
+              "Hapi",
+              "Ra"
+            ],
+            "answer": 1,
+            "explain": "Anubis, the jackal-headed god, was associated with embalming and weighing the heart."
+          },
+          {
+            "id": "whm47",
+            "lesson": 2,
+            "part": "Part 5 · Egypt: Writing and the afterlife",
+            "num": 47,
+            "q": "47. Name the god who ruled the underworld and judged the dead.",
+            "choices": [
+              "Aten",
+              "Ra",
+              "Osiris",
+              "Anubis"
+            ],
+            "answer": 2,
+            "explain": "Osiris ruled the underworld and judged the dead."
+          },
+          {
+            "id": "whm48",
+            "lesson": 2,
+            "part": "Part 5 · Egypt: Writing and the afterlife",
+            "num": 48,
+            "q": "48. What is the belief in life after death called?",
+            "choices": [
+              "Polytheism",
+              "Theocracy",
+              "Philosophy",
+              "The afterlife"
+            ],
+            "answer": 3,
+            "explain": "The belief in life after death is called the afterlife. Egyptians prepared for it with mummies, tombs and goods."
+          },
+          {
+            "id": "whm49",
+            "lesson": 2,
+            "part": "Part 5 · Egypt: Writing and the afterlife",
+            "num": 49,
+            "q": "49. What Egyptian symbol represented life?",
+            "choices": [
+              "The ankh",
+              "The scarab",
+              "The double crown",
+              "The crook"
+            ],
+            "answer": 0,
+            "explain": "The ankh, shaped like a cross with a loop on top, represented life."
+          },
+          {
+            "id": "whm50",
+            "lesson": 2,
+            "part": "Part 5 · Egypt: Writing and the afterlife",
+            "num": 50,
+            "q": "50. What did the Book of the Dead contain to help the dead?",
+            "choices": [
+              "Recipes for making papyrus",
+              "Spells and prayers to guide and protect them in the afterlife",
+              "Maps of the Nile and trade routes",
+              "Lists of the pharaoh's laws"
+            ],
+            "answer": 1,
+            "explain": "The Book of the Dead contained spells and prayers to guide and protect the dead on their journey to the afterlife."
+          },
+          {
+            "id": "whm51",
+            "lesson": 2,
+            "part": "Part 5 · Egypt: Writing and the afterlife",
+            "num": 51,
+            "q": "51. What was the heart weighed against, and what did it symbolize?",
+            "choices": [
+              "A stone; strength",
+              "A gold coin; wealth",
+              "A feather; truth, justice and rightness",
+              "A papyrus scroll; knowledge"
+            ],
+            "answer": 2,
+            "explain": "The heart was weighed against a feather, which symbolized truth, justice and rightness (Ma'at). A heart heavier than the feather meant a life that was not good."
+          },
+          {
+            "id": "whm61",
+            "lesson": 3,
+            "part": "Part 7 · China: Geography and vocabulary",
+            "num": 61,
+            "q": "61. Name the Huang River's other name and explain why it has that color.",
+            "choices": [
+              "The Yellow River, because of yellow flowers on its banks",
+              "The Pearl River, because of white sand",
+              "The Yangtze River, because it carries red clay",
+              "The Yellow River, because it carries yellow silt called loess"
+            ],
+            "answer": 3,
+            "explain": "The Huang River is also called the Yellow River because it carries yellow silt called loess."
+          },
+          {
+            "id": "whm62",
+            "lesson": 3,
+            "part": "Part 7 · China: Geography and vocabulary",
+            "num": 62,
+            "q": "62. Why was the Huang River called China's Sorrow?",
+            "choices": [
+              "Its floods destroyed homes, crops and lives",
+              "It flowed through the desert",
+              "It dried up every summer",
+              "It was too cold for farming"
+            ],
+            "answer": 0,
+            "explain": "The Huang River was called China's Sorrow because its terrible floods destroyed homes and crops and killed many people."
+          },
+          {
+            "id": "whm63",
+            "lesson": 3,
+            "part": "Part 7 · China: Geography and vocabulary",
+            "num": 63,
+            "q": "63. What is another name for the Chang River, and what crop was associated with its region?",
+            "choices": [
+              "Yellow River; millet",
+              "Yangtze River; rice",
+              "Pearl River; wheat",
+              "Nile River; barley"
+            ],
+            "answer": 1,
+            "explain": "The Chang River is also called the Yangtze River. The warmer, wetter lands along it were good for growing rice."
+          },
+          {
+            "id": "whm64",
+            "lesson": 3,
+            "part": "Part 7 · China: Geography and vocabulary",
+            "num": 64,
+            "q": "64. What is loess, and why was it useful?",
+            "choices": [
+              "A kind of silk cloth; used for trade",
+              "A writing tool; used by scribes",
+              "Fine yellow soil; it made the land fertile for farming",
+              "A type of bronze; used for weapons"
+            ],
+            "answer": 2,
+            "explain": "Loess is fine yellow soil carried by the Huang River. It was useful because it made the land fertile for farming."
+          },
+          {
+            "id": "whm65",
+            "lesson": 3,
+            "part": "Part 7 · China: Geography and vocabulary",
+            "num": 65,
+            "q": "65. What mountain range separated China and India?",
+            "choices": [
+              "The Alps",
+              "The Andes",
+              "The Rocky Mountains",
+              "The Himalayas"
+            ],
+            "answer": 3,
+            "explain": "The Himalayas, the tallest mountains in the world, separated China and India."
+          },
+          {
+            "id": "whm66",
+            "lesson": 3,
+            "part": "Part 7 · China: Geography and vocabulary",
+            "num": 66,
+            "q": "66. Name three kinds of natural barriers that made contact with other regions difficult.",
+            "choices": [
+              "Mountains, deserts and oceans",
+              "Rivers, lakes and forests",
+              "Valleys, plains and grasslands",
+              "Canals, walls and roads"
+            ],
+            "answer": 0,
+            "explain": "Mountains (like the Himalayas), deserts (like the Gobi) and oceans (the Pacific) made contact with other regions difficult."
+          },
+          {
+            "id": "whm67",
+            "lesson": 3,
+            "part": "Part 7 · China: Geography and vocabulary",
+            "num": 67,
+            "q": "67. What is currency?",
+            "choices": [
+              "A type of government",
+              "Something used as money to pay for goods and services",
+              "A religious ceremony",
+              "A system of canals"
+            ],
+            "answer": 1,
+            "explain": "Currency is something used as money to pay for goods and services."
+          },
+          {
+            "id": "whm68",
+            "lesson": 3,
+            "part": "Part 7 · China: Geography and vocabulary",
+            "num": 68,
+            "q": "68. What is silk made from?",
+            "choices": [
+              "Flax",
+              "Cotton plants",
+              "Silkworms",
+              "Sheep's wool"
+            ],
+            "answer": 2,
+            "explain": "Silk is made from the cocoons of silkworms."
+          },
+          {
+            "id": "whm69",
+            "lesson": 3,
+            "part": "Part 7 · China: Geography and vocabulary",
+            "num": 69,
+            "q": "69. What is civil service?",
+            "choices": [
+              "Military service during a war",
+              "Working as a farmer for the king",
+              "Trading goods along the Silk Road",
+              "Government work and the people who do it, often chosen by ability or exams"
+            ],
+            "answer": 3,
+            "explain": "Civil service is government work — the officials who run the government. In China, many officials were chosen for their ability, often by exams."
+          },
+          {
+            "id": "whm70",
+            "lesson": 3,
+            "part": "Part 7 · China: Geography and vocabulary",
+            "num": 70,
+            "q": "70. What is philosophy?",
+            "choices": [
+              "The study of ideas about life, knowledge, right and wrong, and how people should live",
+              "The study of past wars",
+              "The study of how to grow crops",
+              "The study of maps and landforms"
+            ],
+            "answer": 0,
+            "explain": "Philosophy is the study of ideas about life, knowledge, right and wrong, and how people should live."
+          },
+          {
+            "id": "whm71",
+            "lesson": 3,
+            "part": "Part 8 · China: Shang and Zhou dynasties",
+            "num": 71,
+            "q": "71. Describe the Shang Dynasty's government and social structure.",
+            "choices": [
+              "The Shang were ruled by the emperor of the Qin",
+              "Shang kings ruled with the help of nobles (warlords) and armies; most people were farmers",
+              "Shang kings were elected by farmers every year",
+              "The Shang had no king; priests ruled together"
+            ],
+            "answer": 1,
+            "explain": "Shang kings ruled with the help of nobles (warlords) and armies. Society had the king and nobles at the top, and most people were farmers."
+          },
+          {
+            "id": "whm72",
+            "lesson": 3,
+            "part": "Part 8 · China: Shang and Zhou dynasties",
+            "num": 72,
+            "q": "72. What were oracle bones used for, and how were they used?",
+            "choices": [
+              "To write laws; carved and displayed in temples",
+              "To count trade goods; stacked in piles",
+              "To ask questions of the gods and ancestors; heated until they cracked, then the cracks were read",
+              "To make weapons; sharpened and polished"
+            ],
+            "answer": 2,
+            "explain": "Oracle bones were used to ask questions of the gods and ancestors. They were heated until they cracked, and the cracks were read to find the answer. Shang rulers talked to the gods this way."
+          },
+          {
+            "id": "whm73",
+            "lesson": 3,
+            "part": "Part 8 · China: Shang and Zhou dynasties",
+            "num": 73,
+            "q": "73. Why did Shang people practice ancestor worship?",
+            "choices": [
+              "They wanted to stop floods on the Yellow River",
+              "They were ordered to by the Zhou",
+              "They believed ancestors became gods who lived in the Nile",
+              "They believed their ancestors could influence events and help or harm the living"
+            ],
+            "answer": 3,
+            "explain": "Shang people believed their ancestors could influence events in the living world, so they honored them and asked them for help and advice."
+          },
+          {
+            "id": "whm74",
+            "lesson": 3,
+            "part": "Part 8 · China: Shang and Zhou dynasties",
+            "num": 74,
+            "q": "74. What metal technology was associated with the Shang?",
+            "choices": [
+              "Bronze",
+              "Gold coins",
+              "Iron",
+              "Steel"
+            ],
+            "answer": 0,
+            "explain": "The Shang were known for bronze. They made bronze weapons and vessels, some of the finest bronze artifacts ever made."
+          },
+          {
+            "id": "whm75",
+            "lesson": 3,
+            "part": "Part 8 · China: Shang and Zhou dynasties",
+            "num": 75,
+            "q": "75. Name one Shang achievement and explain why the dynasty fell.",
+            "choices": [
+              "Built the Great Wall; invaders from Rome",
+              "Bronze work and writing; the Shang lost the people's support because the kings were cruel and lived in luxury",
+              "Invented paper; a flood destroyed the capital",
+              "Unified China; harsh laws"
+            ],
+            "answer": 1,
+            "explain": "Shang achievements include fine bronze work and the first Chinese writing. The dynasty fell when Shang kings lost the people's support because they lived in luxury and treated people cruelly; the Zhou overthrew them."
+          },
+          {
+            "id": "whm76",
+            "lesson": 3,
+            "part": "Part 8 · China: Shang and Zhou dynasties",
+            "num": 76,
+            "q": "76. What was the Mandate of Heaven, and how did the Zhou use it?",
+            "choices": [
+              "A list of laws; to punish criminals",
+              "A religious festival; to honor ancestors",
+              "The belief that Heaven gave a ruler the right to rule; the Zhou used it to explain why they overthrew the Shang",
+              "A trade agreement; to tax merchants"
+            ],
+            "answer": 2,
+            "explain": "The Mandate of Heaven was the belief that Heaven gave a ruler the right to rule. The Zhou used it to explain why they had the right to overthrow the Shang, and said an unjust ruler could lose the mandate."
+          },
+          {
+            "id": "whm77",
+            "lesson": 3,
+            "part": "Part 8 · China: Shang and Zhou dynasties",
+            "num": 77,
+            "q": "77. What is the dynastic cycle?",
+            "choices": [
+              "The cycle of floods on the Yellow River",
+              "The yearly farming calendar",
+              "The order of kings within one family",
+              "The pattern of dynasties rising, ruling, declining and being replaced by a new dynasty"
+            ],
+            "answer": 3,
+            "explain": "The dynastic cycle is the pattern in which a dynasty rises and rules well, then declines and loses the Mandate of Heaven, and is replaced by a new dynasty."
+          },
+          {
+            "id": "whm78",
+            "lesson": 3,
+            "part": "Part 8 · China: Shang and Zhou dynasties",
+            "num": 78,
+            "q": "78. What was feudalism?",
+            "choices": [
+              "A system in which kings gave land to nobles in exchange for loyalty and military service",
+              "A system of trading goods without money",
+              "A government run by priests",
+              "Choosing officials by exams"
+            ],
+            "answer": 0,
+            "explain": "Feudalism was a system in which Zhou kings gave control of land to nobles in exchange for loyalty and military support."
+          },
+          {
+            "id": "whm79",
+            "lesson": 3,
+            "part": "Part 9 · China: Zhou, philosophies and Qin",
+            "num": 79,
+            "q": "79. What metal technology was associated with the Zhou?",
+            "choices": [
+              "Copper only",
+              "Iron",
+              "Steel",
+              "Bronze"
+            ],
+            "answer": 1,
+            "explain": "Iron technology was associated with the Zhou. Iron tools and weapons became common during the Zhou Dynasty."
+          },
+          {
+            "id": "whm80",
+            "lesson": 3,
+            "part": "Part 9 · China: Zhou, philosophies and Qin",
+            "num": 80,
+            "q": "80. What happened during the Warring States Period, and how did the Zhou end?",
+            "choices": [
+              "Egypt invaded China",
+              "China was peaceful and united under one king",
+              "Rival states fought for land and power, and the Zhou ended when the Qin conquered the other states",
+              "The Shang returned to power"
+            ],
+            "answer": 2,
+            "explain": "During the Warring States Period, rival states fought for land and power. The Zhou ended when the Qin conquered the rival states and unified China."
+          },
+          {
+            "id": "whm81",
+            "lesson": 3,
+            "part": "Part 9 · China: Zhou, philosophies and Qin",
+            "num": 81,
+            "q": "81. Which philosophy emphasized moral obligations and doing the right thing?",
+            "choices": [
+              "Legalism",
+              "Daoism",
+              "Buddhism",
+              "Confucianism"
+            ],
+            "answer": 3,
+            "explain": "Confucianism emphasized moral obligations, respect and doing the right thing."
+          },
+          {
+            "id": "whm82",
+            "lesson": 3,
+            "part": "Part 9 · China: Zhou, philosophies and Qin",
+            "num": 82,
+            "q": "82. Who taught Confucianism, and what is filial piety?",
+            "choices": [
+              "Confucius; respect and duty toward one's parents and elders",
+              "Hanfeizi; obeying strict laws",
+              "Qin Shi Huang; loyalty to the emperor only",
+              "Laozi; living in harmony with nature"
+            ],
+            "answer": 0,
+            "explain": "Confucius taught Confucianism. Filial piety is respect and duty toward one's parents and elders."
+          },
+          {
+            "id": "whm83",
+            "lesson": 3,
+            "part": "Part 9 · China: Zhou, philosophies and Qin",
+            "num": 83,
+            "q": "83. Which philosophy is known as the Way, and who was associated with it?",
+            "choices": [
+              "Buddhism; Siddhartha",
+              "Daoism; Laozi",
+              "Legalism; Hanfeizi",
+              "Confucianism; Confucius"
+            ],
+            "answer": 1,
+            "explain": "Daoism is known as the Way (the Dao). Laozi is associated with it."
+          },
+          {
+            "id": "whm84",
+            "lesson": 3,
+            "part": "Part 9 · China: Zhou, philosophies and Qin",
+            "num": 84,
+            "q": "84. What relationship with nature did Daoism emphasize?",
+            "choices": [
+              "Controlling nature with dams and walls",
+              "Ignoring nature completely",
+              "Living in harmony with nature",
+              "Worshipping nature gods with sacrifices"
+            ],
+            "answer": 2,
+            "explain": "Daoism emphasized living simply and in harmony with nature and the Dao."
+          },
+          {
+            "id": "whm85",
+            "lesson": 3,
+            "part": "Part 9 · China: Zhou, philosophies and Qin",
+            "num": 85,
+            "q": "85. Which philosophy emphasized strict laws and punishments?",
+            "choices": [
+              "Daoism",
+              "Ancestor worship",
+              "Confucianism",
+              "Legalism"
+            ],
+            "answer": 3,
+            "explain": "Legalism emphasized strict laws and harsh punishments to keep order."
+          },
+          {
+            "id": "whm86",
+            "lesson": 3,
+            "part": "Part 9 · China: Zhou, philosophies and Qin",
+            "num": 86,
+            "q": "86. Who was the first ruler to unify China as an empire?",
+            "choices": [
+              "Qin Shi Huang",
+              "Emperor Wu",
+              "Liu Bang",
+              "Confucius"
+            ],
+            "answer": 0,
+            "explain": "Qin Shi Huang was the first ruler to unify China as an empire, in 221 BCE."
+          },
+          {
+            "id": "whm87",
+            "lesson": 3,
+            "part": "Part 9 · China: Zhou, philosophies and Qin",
+            "num": 87,
+            "q": "87. What does a centralized government mean?",
+            "choices": [
+              "Each region rules itself with no leader",
+              "Power is held by one central authority, such as an emperor, who controls the whole country",
+              "Nobles each control their own land",
+              "The people vote for their leaders"
+            ],
+            "answer": 1,
+            "explain": "A centralized government means power is held by one central authority, like an emperor, who controls the whole country, often through appointed officials."
+          },
+          {
+            "id": "whm88",
+            "lesson": 3,
+            "part": "Part 9 · China: Zhou, philosophies and Qin",
+            "num": 88,
+            "q": "88. Name two things the Qin standardized.",
+            "choices": [
+              "Silk and rice",
+              "Oracle bones and bronze",
+              "Writing and money (also weights and measures)",
+              "Religion and philosophy"
+            ],
+            "answer": 2,
+            "explain": "The Qin standardized writing and money, as well as weights and measures, across the empire."
+          },
+          {
+            "id": "whm89",
+            "lesson": 3,
+            "part": "Part 10 · China: Qin, Han and the Silk Road",
+            "num": 89,
+            "q": "89. Why did Qin Shi Huang link earlier walls?",
+            "choices": [
+              "To keep the Yellow River from flooding",
+              "To mark the borders of farmland",
+              "To help traders travel to Egypt",
+              "To defend China from invaders from the north"
+            ],
+            "answer": 3,
+            "explain": "Qin Shi Huang linked earlier walls to defend China from invaders from the north. This became the start of the Great Wall."
+          },
+          {
+            "id": "whm90",
+            "lesson": 3,
+            "part": "Part 10 · China: Qin, Han and the Silk Road",
+            "num": 90,
+            "q": "90. What was the Terracotta Army and why was it buried?",
+            "choices": [
+              "Thousands of clay soldiers buried to protect the first emperor in the afterlife",
+              "Wooden ships buried to protect trade",
+              "Bronze statues buried as gifts to the gods",
+              "Stone tablets buried to record laws"
+            ],
+            "answer": 0,
+            "explain": "The Terracotta Army was thousands of life-sized clay soldiers. It was buried near Qin Shi Huang's tomb to protect him in the afterlife."
+          },
+          {
+            "id": "whm91",
+            "lesson": 3,
+            "part": "Part 10 · China: Qin, Han and the Silk Road",
+            "num": 91,
+            "q": "91. What controversial action involving books occurred under Qin rule?",
+            "choices": [
+              "Books were traded along the Silk Road",
+              "Books that disagreed with Qin ideas were burned",
+              "Books were written on oracle bones",
+              "Books were copied and given to every family"
+            ],
+            "answer": 1,
+            "explain": "Under Qin rule, books that disagreed with the emperor's ideas were burned, and some scholars were punished."
+          },
+          {
+            "id": "whm92",
+            "lesson": 3,
+            "part": "Part 10 · China: Qin, Han and the Silk Road",
+            "num": 92,
+            "q": "92. Explain one achievement and one weakness or cause of the fall of the Qin.",
+            "choices": [
+              "Achievement: spread Confucianism; weakness: too many schools",
+              "Achievement: invented paper; weakness: floods",
+              "Achievement: unified China; weakness: harsh rule and heavy demands that led to rebellions",
+              "Achievement: built the Silk Road; weakness: weak armies"
+            ],
+            "answer": 2,
+            "explain": "The Qin unified China (an achievement). Harsh rule, strict laws and heavy demands for labor caused resentment and rebellions that helped bring down the dynasty."
+          },
+          {
+            "id": "whm93",
+            "lesson": 3,
+            "part": "Part 10 · China: Qin, Han and the Silk Road",
+            "num": 93,
+            "q": "93. Name the two Han rulers listed in the guide.",
+            "choices": [
+              "Qin Shi Huang and Confucius",
+              "Laozi and Hanfeizi",
+              "Wen Wang and the Son of Heaven",
+              "Liu Bang (Gaozu) and Emperor Wu"
+            ],
+            "answer": 3,
+            "explain": "The two Han rulers are Liu Bang (Emperor Gaozu), who founded the Han Dynasty, and Emperor Wu, under whom the Han expanded."
+          },
+          {
+            "id": "whm94",
+            "lesson": 3,
+            "part": "Part 10 · China: Qin, Han and the Silk Road",
+            "num": 94,
+            "q": "94. Which philosophy influenced Han government?",
+            "choices": [
+              "Confucianism",
+              "Daoism",
+              "Polytheism",
+              "Legalism"
+            ],
+            "answer": 0,
+            "explain": "Confucianism influenced Han government. Confucian ideas and education became important for people preparing for government service."
+          },
+          {
+            "id": "whm95",
+            "lesson": 3,
+            "part": "Part 10 · China: Qin, Han and the Silk Road",
+            "num": 95,
+            "q": "95. Why is the Han called a Golden Age?",
+            "choices": [
+              "It conquered Egypt",
+              "It was a time of peace, prosperity, learning and great achievements and inventions",
+              "It lasted only a few years",
+              "It had no wars because it had no army"
+            ],
+            "answer": 1,
+            "explain": "The Han is called a Golden Age because it was a time of peace, prosperity, learning, and great achievements and inventions."
+          },
+          {
+            "id": "whm96",
+            "lesson": 3,
+            "part": "Part 10 · China: Qin, Han and the Silk Road",
+            "num": 96,
+            "q": "96. Name a Han invention or achievement and a cause of its fall.",
+            "choices": [
+              "Iron tools; floods",
+              "The Great Wall; book burning",
+              "Papermaking improved; rebellions and struggles for power weakened the government",
+              "Terracotta Army; harsh laws"
+            ],
+            "answer": 2,
+            "explain": "During the Han, papermaking improved. The dynasty fell as rebellions and struggles for power weakened the government."
+          },
+          {
+            "id": "whm97",
+            "lesson": 3,
+            "part": "Part 10 · China: Qin, Han and the Silk Road",
+            "num": 97,
+            "q": "97. What was the Silk Road?",
+            "choices": [
+              "A river used to carry silk to the ocean",
+              "A wall built to stop invaders",
+              "A single paved road inside China",
+              "A network of trade routes connecting China with Central Asia and lands farther west"
+            ],
+            "answer": 3,
+            "explain": "The Silk Road was a network of trade routes connecting China with Central Asia and lands farther west. Merchants carried goods like silk, and ideas spread along it too."
+          },
+          {
+            "id": "whm98",
+            "lesson": 3,
+            "part": "Part 10 · China: Qin, Han and the Silk Road",
+            "num": 98,
+            "q": "98. What is cultural diffusion?",
+            "choices": [
+              "The spread of ideas, goods and customs from one culture to another",
+              "Trading goods without money",
+              "The flooding of rivers each year",
+              "The fall of a dynasty"
+            ],
+            "answer": 0,
+            "explain": "Cultural diffusion is the spread of ideas, goods, technologies and customs from one culture to another, as happened along the Silk Road."
+          }
+        ]
+      },
+      {
+        "id": "whm-shuffled",
+        "name": "Full Midterm — shuffled",
+        "desc": "All 89 questions · question order and answer choices shuffled",
+        "shuffle": true,
+        "questions": [
+          {
+            "id": "whm1",
+            "lesson": 1,
+            "part": "Part 1 · Early civilizations and Mesopotamia",
+            "num": 1,
+            "q": "1. What is the time before written records called?",
+            "choices": [
+              "History",
+              "Prehistory",
+              "Geography",
+              "Civilization"
+            ],
+            "answer": 1,
+            "explain": "Prehistory is the time before people kept written records. History begins once people started writing things down."
+          },
+          {
+            "id": "whm2",
+            "lesson": 1,
+            "part": "Part 1 · Early civilizations and Mesopotamia",
+            "num": 2,
+            "q": "2. What studies places and how people interact with their environment?",
+            "choices": [
+              "Geography",
+              "History",
+              "Philosophy",
+              "Civil service"
+            ],
+            "answer": 0,
+            "explain": "Geography is the study of places and how people interact with their environment."
+          },
+          {
+            "id": "whm3",
+            "lesson": 1,
+            "part": "Part 1 · Early civilizations and Mesopotamia",
+            "num": 3,
+            "q": "3. What is the study of past people and events?",
+            "choices": [
+              "Trade",
+              "Geography",
+              "History",
+              "Irrigation"
+            ],
+            "answer": 2,
+            "explain": "History is the study of past people and events."
+          },
+          {
+            "id": "whm4",
+            "lesson": 1,
+            "part": "Part 1 · Early civilizations and Mesopotamia",
+            "num": 4,
+            "q": "4. What is a permanent community called?",
+            "choices": [
+              "Empire",
+              "Settlement",
+              "Temple",
+              "Dynasty"
+            ],
+            "answer": 1,
+            "explain": "A settlement is a permanent community where people live."
+          },
+          {
+            "id": "whm5",
+            "lesson": 1,
+            "part": "Part 1 · Early civilizations and Mesopotamia",
+            "num": 5,
+            "q": "5. What is a society with shared government and religion called?",
+            "choices": [
+              "Civilization",
+              "Currency",
+              "Silt",
+              "Barter"
+            ],
+            "answer": 0,
+            "explain": "A civilization is a society with a shared government, religion, and culture."
+          },
+          {
+            "id": "whm6",
+            "lesson": 1,
+            "part": "Part 1 · Early civilizations and Mesopotamia",
+            "num": 6,
+            "q": "6. Much of Mesopotamia was in what modern country?",
+            "choices": [
+              "Egypt",
+              "China",
+              "India",
+              "Iraq"
+            ],
+            "answer": 3,
+            "explain": "Most of ancient Mesopotamia lies in modern-day Iraq."
+          },
+          {
+            "id": "whm7",
+            "lesson": 1,
+            "part": "Part 1 · Early civilizations and Mesopotamia",
+            "num": 7,
+            "q": "7. Which rivers surrounded Mesopotamia?",
+            "choices": [
+              "Nile and Chang",
+              "Tigris and Euphrates",
+              "Huang and Chang",
+              "Nile and Tigris"
+            ],
+            "answer": 1,
+            "explain": "Mesopotamia means \"land between the rivers\" — the Tigris and Euphrates rivers."
+          },
+          {
+            "id": "whm8",
+            "lesson": 1,
+            "part": "Part 1 · Early civilizations and Mesopotamia",
+            "num": 8,
+            "q": "8. What nickname is given to Mesopotamia?",
+            "choices": [
+              "China's Sorrow",
+              "Golden Age",
+              "Cradle of Civilization",
+              "Land of the Pharaohs"
+            ],
+            "answer": 2,
+            "explain": "Mesopotamia is called the \"Cradle of Civilization\" because some of the world's first civilizations, like Sumer, grew there."
+          },
+          {
+            "id": "whm9",
+            "lesson": 1,
+            "part": "Part 1 · Early civilizations and Mesopotamia",
+            "num": 9,
+            "q": "9. Which civilization developed early in Mesopotamia?",
+            "choices": [
+              "Sumer",
+              "Han",
+              "Qin",
+              "Egypt"
+            ],
+            "answer": 0,
+            "explain": "Sumer was the early civilization that developed in southern Mesopotamia. The Han and Qin were in China, and Egypt was along the Nile."
+          },
+          {
+            "id": "whm10",
+            "lesson": 1,
+            "part": "Part 1 · Early civilizations and Mesopotamia",
+            "num": 10,
+            "q": "10. What fertile sediment was left by rivers?",
+            "choices": [
+              "Bronze",
+              "Silk",
+              "Silt",
+              "Papyrus"
+            ],
+            "answer": 2,
+            "explain": "Silt is the fertile sediment that rivers left behind after flooding, which made the soil good for farming."
+          },
+          {
+            "id": "whm11",
+            "lesson": 1,
+            "part": "Part 2 · Mesopotamia",
+            "num": 11,
+            "q": "11. What is the practice of bringing water to crops using canals, dams and levees?",
+            "choices": [
+              "Irrigation",
+              "Fertilization",
+              "Navigation",
+              "Barter"
+            ],
+            "answer": 0,
+            "explain": "Irrigation is bringing water to crops using canals, dams and levees. It let Sumerian farmers grow food even when rain was scarce."
+          },
+          {
+            "id": "whm12",
+            "lesson": 1,
+            "part": "Part 2 · Mesopotamia",
+            "num": 12,
+            "q": "12. What did each Sumerian city-state have to govern itself?",
+            "choices": [
+              "A council of traders from other lands",
+              "Its own government and ruler",
+              "A pharaoh chosen by the gods of Egypt",
+              "One emperor who ruled all of Mesopotamia"
+            ],
+            "answer": 1,
+            "explain": "Each Sumerian city-state was independent. It had its own government and ruler to govern itself and the farmland around it."
+          },
+          {
+            "id": "whm13",
+            "lesson": 1,
+            "part": "Part 2 · Mesopotamia",
+            "num": 13,
+            "q": "13. How did walls and armies help city-states?",
+            "choices": [
+              "They carried water to the crops",
+              "They helped scribes learn to write",
+              "They protected and defended the city-states",
+              "They kept the rivers from flooding the temples"
+            ],
+            "answer": 2,
+            "explain": "Walls and armies protected and defended the city-states from enemy attacks."
+          },
+          {
+            "id": "whm14",
+            "lesson": 1,
+            "part": "Part 2 · Mesopotamia",
+            "num": 14,
+            "q": "14. Name the two main parts of Sumer's economy.",
+            "choices": [
+              "Hunting and gathering",
+              "Silk making and bronze working",
+              "Mining and fishing",
+              "Farming and trade"
+            ],
+            "answer": 3,
+            "explain": "The two main parts of Sumer's economy were farming and trade. Farmers grew extra food, and traders exchanged goods with other lands."
+          },
+          {
+            "id": "whm15",
+            "lesson": 1,
+            "part": "Part 2 · Mesopotamia",
+            "num": 15,
+            "q": "15. What is belief in many gods called?",
+            "choices": [
+              "Polytheism",
+              "Ancestor worship",
+              "Monotheism",
+              "Philosophy"
+            ],
+            "answer": 0,
+            "explain": "Polytheism is belief in many gods. (Monotheism is belief in one god.) The Sumerians were polytheistic."
+          },
+          {
+            "id": "whm16",
+            "lesson": 1,
+            "part": "Part 2 · Mesopotamia",
+            "num": 16,
+            "q": "16. What was a Sumerian temple called, and who could enter its sacred shrine?",
+            "choices": [
+              "A pyramid; only the pharaoh",
+              "A ziggurat; only priests",
+              "A ziggurat; anyone in the city",
+              "A pagoda; only scribes"
+            ],
+            "answer": 1,
+            "explain": "A Sumerian temple was called a ziggurat. Only priests could enter its sacred shrine at the top."
+          },
+          {
+            "id": "whm17",
+            "lesson": 1,
+            "part": "Part 2 · Mesopotamia",
+            "num": 17,
+            "q": "17. Name the trained writers, their writing system, and the material they wrote on.",
+            "choices": [
+              "Priests; oracle bone writing; turtle shells",
+              "Scholars; characters; silk",
+              "Scribes; cuneiform; clay tablets",
+              "Scribes; hieroglyphics; papyrus"
+            ],
+            "answer": 2,
+            "explain": "Sumer's trained writers were scribes. They wrote in cuneiform (wedge-shaped writing) on clay tablets."
+          },
+          {
+            "id": "whm18",
+            "lesson": 1,
+            "part": "Part 2 · Mesopotamia",
+            "num": 18,
+            "q": "18. What is a long story about a hero called? Name the famous Mesopotamian hero.",
+            "choices": [
+              "An epic; Sargon",
+              "A fable; Hammurabi",
+              "A myth; Gilgamesh",
+              "An epic; Gilgamesh"
+            ],
+            "answer": 3,
+            "explain": "A long story about a hero is called an epic. The famous Mesopotamian hero was Gilgamesh, from the Epic of Gilgamesh."
+          },
+          {
+            "id": "whm19",
+            "lesson": 1,
+            "part": "Part 2 · Mesopotamia",
+            "num": 19,
+            "q": "19. Name three inventions or tools that helped Sumerians travel, trade or farm.",
+            "choices": [
+              "The wheel, the sail and the plow",
+              "The compass, paper and gunpowder",
+              "Pyramids, mummies and the ankh",
+              "Iron swords, coins and saddles"
+            ],
+            "answer": 0,
+            "explain": "The wheel, the sail and the plow helped Sumerians travel, trade and farm."
+          },
+          {
+            "id": "whm20",
+            "lesson": 1,
+            "part": "Part 2 · Mesopotamia",
+            "num": 20,
+            "q": "20. What financial problem could force families to sell their children?",
+            "choices": [
+              "High taxes on farmland",
+              "Debt",
+              "Losing a war",
+              "Inflation"
+            ],
+            "answer": 1,
+            "explain": "Debt — owing money or goods they could not pay back — could force families to sell their children."
+          },
+          {
+            "id": "whm21",
+            "lesson": 2,
+            "part": "Part 3 · Egypt: Geography and government",
+            "num": 21,
+            "q": "21. Which direction does the Nile flow toward the Mediterranean Sea?",
+            "choices": [
+              "South",
+              "East",
+              "North",
+              "West"
+            ],
+            "answer": 2,
+            "explain": "The Nile flows north toward the Mediterranean Sea."
+          },
+          {
+            "id": "whm22",
+            "lesson": 2,
+            "part": "Part 3 · Egypt: Geography and government",
+            "num": 22,
+            "q": "22. Where was Upper Egypt located?",
+            "choices": [
+              "South",
+              "North",
+              "East",
+              "West"
+            ],
+            "answer": 0,
+            "explain": "Upper Egypt was in the south, upstream, where the Nile begins its journey north."
+          },
+          {
+            "id": "whm23",
+            "lesson": 2,
+            "part": "Part 3 · Egypt: Geography and government",
+            "num": 23,
+            "q": "23. Where was Lower Egypt located?",
+            "choices": [
+              "South",
+              "West",
+              "East",
+              "North"
+            ],
+            "answer": 3,
+            "explain": "Lower Egypt was in the north, downstream, near the Nile Delta and the Mediterranean Sea."
+          },
+          {
+            "id": "whm24",
+            "lesson": 2,
+            "part": "Part 3 · Egypt: Geography and government",
+            "num": 24,
+            "q": "24. What is the fan-shaped area at the mouth of the Nile called?",
+            "choices": [
+              "Valley",
+              "Delta",
+              "Canal",
+              "Desert"
+            ],
+            "answer": 1,
+            "explain": "The fan-shaped area at the mouth of the Nile is called a delta."
+          },
+          {
+            "id": "whm25",
+            "lesson": 2,
+            "part": "Part 3 · Egypt: Geography and government",
+            "num": 25,
+            "q": "25. Who united Upper and Lower Egypt?",
+            "choices": [
+              "Akhenaton",
+              "Narmer",
+              "King Tut",
+              "Howard Carter"
+            ],
+            "answer": 1,
+            "explain": "Narmer, a king of Upper Egypt, united Upper and Lower Egypt."
+          },
+          {
+            "id": "whm26",
+            "lesson": 2,
+            "part": "Part 3 · Egypt: Geography and government",
+            "num": 26,
+            "q": "26. What symbol represented the union of the two kingdoms?",
+            "choices": [
+              "Ankh",
+              "Rosetta Stone",
+              "Double crown",
+              "Canopic jar"
+            ],
+            "answer": 2,
+            "explain": "The double crown, combining the crowns of Upper and Lower Egypt, represented the union of the two kingdoms."
+          },
+          {
+            "id": "whm27",
+            "lesson": 2,
+            "part": "Part 3 · Egypt: Geography and government",
+            "num": 27,
+            "q": "27. What did the word pharaoh originally mean?",
+            "choices": [
+              "Great house",
+              "Great river",
+              "Sun god",
+              "Royal tomb"
+            ],
+            "answer": 0,
+            "explain": "The word pharaoh originally meant \"great house,\" the palace where the king lived."
+          },
+          {
+            "id": "whm28",
+            "lesson": 2,
+            "part": "Part 3 · Egypt: Geography and government",
+            "num": 28,
+            "q": "28. What government closely connects religion and political authority?",
+            "choices": [
+              "Feudalism",
+              "Civil service",
+              "Barter",
+              "Theocracy"
+            ],
+            "answer": 3,
+            "explain": "A theocracy is a government that closely connects religion and political authority. Egyptians saw the pharaoh as both a king and a god."
+          },
+          {
+            "id": "whm29",
+            "lesson": 2,
+            "part": "Part 3 · Egypt: Geography and government",
+            "num": 29,
+            "q": "29. Which objects represented the pharaoh's power and responsibilities?",
+            "choices": [
+              "Papyrus and reed",
+              "Crook and flail",
+              "Ankh and jar",
+              "Wheel and plow"
+            ],
+            "answer": 1,
+            "explain": "The crook and flail represented the pharaoh's power and responsibilities."
+          },
+          {
+            "id": "whm30",
+            "lesson": 2,
+            "part": "Part 3 · Egypt: Geography and government",
+            "num": 30,
+            "q": "30. What was the title of the pharaoh's chief queen?",
+            "choices": [
+              "Scribe",
+              "Great Royal Wife",
+              "Priestess",
+              "Emperor"
+            ],
+            "answer": 1,
+            "explain": "The pharaoh's chief queen held the title Great Royal Wife."
+          },
+          {
+            "id": "whm31",
+            "lesson": 2,
+            "part": "Part 4 · Egypt: People and daily life",
+            "num": 31,
+            "q": "31. Which famous female pharaoh ruled during the New Kingdom?",
+            "choices": [
+              "Ma'at",
+              "Cleopatra",
+              "Hatshepsut",
+              "Nefertiti"
+            ],
+            "answer": 2,
+            "explain": "Hatshepsut was a famous female pharaoh who ruled Egypt during the New Kingdom. She was known for trade expeditions."
+          },
+          {
+            "id": "whm32",
+            "lesson": 2,
+            "part": "Part 4 · Egypt: People and daily life",
+            "num": 32,
+            "q": "32. Who promoted worship centered on the sun god Aten (Aton)?",
+            "choices": [
+              "Tutankhamun",
+              "Ramses",
+              "Narmer",
+              "Akhenaton"
+            ],
+            "answer": 3,
+            "explain": "Akhenaton promoted worship centered on the sun god Aten."
+          },
+          {
+            "id": "whm33",
+            "lesson": 2,
+            "part": "Part 4 · Egypt: People and daily life",
+            "num": 33,
+            "q": "33. Who became pharaoh at about age 10?",
+            "choices": [
+              "Tutankhamun",
+              "Hatshepsut",
+              "Narmer",
+              "Akhenaton"
+            ],
+            "answer": 0,
+            "explain": "Tutankhamun (King Tut) became pharaoh at about age 10."
+          },
+          {
+            "id": "whm34",
+            "lesson": 2,
+            "part": "Part 4 · Egypt: People and daily life",
+            "num": 34,
+            "q": "34. Who discovered King Tut's tomb in 1922?",
+            "choices": [
+              "Cleopatra",
+              "Howard Carter",
+              "Narmer",
+              "Akhenaton"
+            ],
+            "answer": 1,
+            "explain": "The archaeologist Howard Carter discovered King Tut's tomb in 1922."
+          },
+          {
+            "id": "whm35",
+            "lesson": 2,
+            "part": "Part 4 · Egypt: People and daily life",
+            "num": 35,
+            "q": "35. Who ruled near the end of ancient Egypt's rule by pharaohs?",
+            "choices": [
+              "Hatshepsut",
+              "Nefertiti",
+              "Cleopatra",
+              "Tutankhamun"
+            ],
+            "answer": 2,
+            "explain": "Cleopatra ruled near the end of ancient Egypt's rule by pharaohs, before Egypt became part of Rome."
+          },
+          {
+            "id": "whm36",
+            "lesson": 2,
+            "part": "Part 4 · Egypt: People and daily life",
+            "num": 36,
+            "q": "36. What job employed the most Egyptians?",
+            "choices": [
+              "Merchant",
+              "Scribe",
+              "Farmer",
+              "Architect"
+            ],
+            "answer": 2,
+            "explain": "Most Egyptians were farmers who grew crops along the Nile."
+          },
+          {
+            "id": "whm37",
+            "lesson": 2,
+            "part": "Part 4 · Egypt: People and daily life",
+            "num": 37,
+            "q": "37. What material was used for most ordinary buildings?",
+            "choices": [
+              "Stone",
+              "Unbaked mud brick",
+              "Glass",
+              "Iron"
+            ],
+            "answer": 1,
+            "explain": "Most ordinary buildings were made of unbaked mud brick. Stone was saved for temples and tombs."
+          },
+          {
+            "id": "whm38",
+            "lesson": 2,
+            "part": "Part 4 · Egypt: People and daily life",
+            "num": 38,
+            "q": "38. What is trading goods directly without money called?",
+            "choices": [
+              "Currency",
+              "Barter",
+              "Irrigation",
+              "Civil service"
+            ],
+            "answer": 1,
+            "explain": "Barter is trading goods directly without using money."
+          },
+          {
+            "id": "whm39",
+            "lesson": 2,
+            "part": "Part 4 · Egypt: People and daily life",
+            "num": 39,
+            "q": "39. Name two goods used for payment and where grain could be stored.",
+            "choices": [
+              "Papyrus and linen; in pyramids",
+              "Gold coins and silver; in temples only",
+              "Coins and silk; in a ziggurat",
+              "Grain and copper or other goods; in granaries"
+            ],
+            "answer": 3,
+            "explain": "Egyptians paid for things with goods such as grain and copper (or other goods). Grain could be stored in granaries."
+          },
+          {
+            "id": "whm40",
+            "lesson": 2,
+            "part": "Part 4 · Egypt: People and daily life",
+            "num": 40,
+            "q": "40. Which group was emphasized as most important in Egyptian society?",
+            "choices": [
+              "Merchants",
+              "Architects",
+              "Scribes",
+              "Family"
+            ],
+            "answer": 3,
+            "explain": "Family was emphasized as the most important group in Egyptian society."
+          },
+          {
+            "id": "whm41",
+            "lesson": 2,
+            "part": "Part 4 · Egypt: People and daily life",
+            "num": 41,
+            "q": "41. Name two legal rights Egyptian women had, according to the guides.",
+            "choices": [
+              "They could own property and go to court",
+              "They had no legal rights at all",
+              "They could become pharaoh and lead armies, but could not own anything",
+              "They could vote for the pharaoh and write laws"
+            ],
+            "answer": 0,
+            "explain": "Egyptian women had legal rights, such as owning property and going to court (for example, to make contracts or seek a divorce)."
+          },
+          {
+            "id": "whm42",
+            "lesson": 2,
+            "part": "Part 5 · Egypt: Writing and the afterlife",
+            "num": 42,
+            "q": "42. What was Egyptian picture-based writing called?",
+            "choices": [
+              "Cuneiform",
+              "Hieroglyphics",
+              "Characters",
+              "Alphabet"
+            ],
+            "answer": 1,
+            "explain": "Egyptian picture-based writing was called hieroglyphics."
+          },
+          {
+            "id": "whm43",
+            "lesson": 2,
+            "part": "Part 5 · Egypt: Writing and the afterlife",
+            "num": 43,
+            "q": "43. What object helped scholars decode Egyptian writing?",
+            "choices": [
+              "An oracle bone",
+              "The double crown",
+              "The Rosetta Stone",
+              "A canopic jar"
+            ],
+            "answer": 2,
+            "explain": "The Rosetta Stone had the same message in Greek and Egyptian writing, which helped scholars decode hieroglyphics."
+          },
+          {
+            "id": "whm44",
+            "lesson": 2,
+            "part": "Part 5 · Egypt: Writing and the afterlife",
+            "num": 44,
+            "q": "44. What plant was used to make writing sheets, baskets and sandals?",
+            "choices": [
+              "Bamboo",
+              "Lotus",
+              "Flax",
+              "Papyrus"
+            ],
+            "answer": 3,
+            "explain": "Papyrus, a reed plant that grew along the Nile, was used to make writing sheets, baskets and sandals."
+          },
+          {
+            "id": "whm45",
+            "lesson": 2,
+            "part": "Part 5 · Egypt: Writing and the afterlife",
+            "num": 45,
+            "q": "45. Name the Egyptian sun god.",
+            "choices": [
+              "Ra",
+              "Osiris",
+              "Anubis",
+              "Horus"
+            ],
+            "answer": 0,
+            "explain": "Ra (also called Re) was the Egyptian sun god."
+          },
+          {
+            "id": "whm46",
+            "lesson": 2,
+            "part": "Part 5 · Egypt: Writing and the afterlife",
+            "num": 46,
+            "q": "46. Name the god associated with embalming and weighing the heart.",
+            "choices": [
+              "Aten",
+              "Anubis",
+              "Hapi",
+              "Ra"
+            ],
+            "answer": 1,
+            "explain": "Anubis, the jackal-headed god, was associated with embalming and weighing the heart."
+          },
+          {
+            "id": "whm47",
+            "lesson": 2,
+            "part": "Part 5 · Egypt: Writing and the afterlife",
+            "num": 47,
+            "q": "47. Name the god who ruled the underworld and judged the dead.",
+            "choices": [
+              "Aten",
+              "Ra",
+              "Osiris",
+              "Anubis"
+            ],
+            "answer": 2,
+            "explain": "Osiris ruled the underworld and judged the dead."
+          },
+          {
+            "id": "whm48",
+            "lesson": 2,
+            "part": "Part 5 · Egypt: Writing and the afterlife",
+            "num": 48,
+            "q": "48. What is the belief in life after death called?",
+            "choices": [
+              "Polytheism",
+              "Theocracy",
+              "Philosophy",
+              "The afterlife"
+            ],
+            "answer": 3,
+            "explain": "The belief in life after death is called the afterlife. Egyptians prepared for it with mummies, tombs and goods."
+          },
+          {
+            "id": "whm49",
+            "lesson": 2,
+            "part": "Part 5 · Egypt: Writing and the afterlife",
+            "num": 49,
+            "q": "49. What Egyptian symbol represented life?",
+            "choices": [
+              "The ankh",
+              "The scarab",
+              "The double crown",
+              "The crook"
+            ],
+            "answer": 0,
+            "explain": "The ankh, shaped like a cross with a loop on top, represented life."
+          },
+          {
+            "id": "whm50",
+            "lesson": 2,
+            "part": "Part 5 · Egypt: Writing and the afterlife",
+            "num": 50,
+            "q": "50. What did the Book of the Dead contain to help the dead?",
+            "choices": [
+              "Recipes for making papyrus",
+              "Spells and prayers to guide and protect them in the afterlife",
+              "Maps of the Nile and trade routes",
+              "Lists of the pharaoh's laws"
+            ],
+            "answer": 1,
+            "explain": "The Book of the Dead contained spells and prayers to guide and protect the dead on their journey to the afterlife."
+          },
+          {
+            "id": "whm51",
+            "lesson": 2,
+            "part": "Part 5 · Egypt: Writing and the afterlife",
+            "num": 51,
+            "q": "51. What was the heart weighed against, and what did it symbolize?",
+            "choices": [
+              "A stone; strength",
+              "A gold coin; wealth",
+              "A feather; truth, justice and rightness",
+              "A papyrus scroll; knowledge"
+            ],
+            "answer": 2,
+            "explain": "The heart was weighed against a feather, which symbolized truth, justice and rightness (Ma'at). A heart heavier than the feather meant a life that was not good."
+          },
+          {
+            "id": "whm61",
+            "lesson": 3,
+            "part": "Part 7 · China: Geography and vocabulary",
+            "num": 61,
+            "q": "61. Name the Huang River's other name and explain why it has that color.",
+            "choices": [
+              "The Yellow River, because of yellow flowers on its banks",
+              "The Pearl River, because of white sand",
+              "The Yangtze River, because it carries red clay",
+              "The Yellow River, because it carries yellow silt called loess"
+            ],
+            "answer": 3,
+            "explain": "The Huang River is also called the Yellow River because it carries yellow silt called loess."
+          },
+          {
+            "id": "whm62",
+            "lesson": 3,
+            "part": "Part 7 · China: Geography and vocabulary",
+            "num": 62,
+            "q": "62. Why was the Huang River called China's Sorrow?",
+            "choices": [
+              "Its floods destroyed homes, crops and lives",
+              "It flowed through the desert",
+              "It dried up every summer",
+              "It was too cold for farming"
+            ],
+            "answer": 0,
+            "explain": "The Huang River was called China's Sorrow because its terrible floods destroyed homes and crops and killed many people."
+          },
+          {
+            "id": "whm63",
+            "lesson": 3,
+            "part": "Part 7 · China: Geography and vocabulary",
+            "num": 63,
+            "q": "63. What is another name for the Chang River, and what crop was associated with its region?",
+            "choices": [
+              "Yellow River; millet",
+              "Yangtze River; rice",
+              "Pearl River; wheat",
+              "Nile River; barley"
+            ],
+            "answer": 1,
+            "explain": "The Chang River is also called the Yangtze River. The warmer, wetter lands along it were good for growing rice."
+          },
+          {
+            "id": "whm64",
+            "lesson": 3,
+            "part": "Part 7 · China: Geography and vocabulary",
+            "num": 64,
+            "q": "64. What is loess, and why was it useful?",
+            "choices": [
+              "A kind of silk cloth; used for trade",
+              "A writing tool; used by scribes",
+              "Fine yellow soil; it made the land fertile for farming",
+              "A type of bronze; used for weapons"
+            ],
+            "answer": 2,
+            "explain": "Loess is fine yellow soil carried by the Huang River. It was useful because it made the land fertile for farming."
+          },
+          {
+            "id": "whm65",
+            "lesson": 3,
+            "part": "Part 7 · China: Geography and vocabulary",
+            "num": 65,
+            "q": "65. What mountain range separated China and India?",
+            "choices": [
+              "The Alps",
+              "The Andes",
+              "The Rocky Mountains",
+              "The Himalayas"
+            ],
+            "answer": 3,
+            "explain": "The Himalayas, the tallest mountains in the world, separated China and India."
+          },
+          {
+            "id": "whm66",
+            "lesson": 3,
+            "part": "Part 7 · China: Geography and vocabulary",
+            "num": 66,
+            "q": "66. Name three kinds of natural barriers that made contact with other regions difficult.",
+            "choices": [
+              "Mountains, deserts and oceans",
+              "Rivers, lakes and forests",
+              "Valleys, plains and grasslands",
+              "Canals, walls and roads"
+            ],
+            "answer": 0,
+            "explain": "Mountains (like the Himalayas), deserts (like the Gobi) and oceans (the Pacific) made contact with other regions difficult."
+          },
+          {
+            "id": "whm67",
+            "lesson": 3,
+            "part": "Part 7 · China: Geography and vocabulary",
+            "num": 67,
+            "q": "67. What is currency?",
+            "choices": [
+              "A type of government",
+              "Something used as money to pay for goods and services",
+              "A religious ceremony",
+              "A system of canals"
+            ],
+            "answer": 1,
+            "explain": "Currency is something used as money to pay for goods and services."
+          },
+          {
+            "id": "whm68",
+            "lesson": 3,
+            "part": "Part 7 · China: Geography and vocabulary",
+            "num": 68,
+            "q": "68. What is silk made from?",
+            "choices": [
+              "Flax",
+              "Cotton plants",
+              "Silkworms",
+              "Sheep's wool"
+            ],
+            "answer": 2,
+            "explain": "Silk is made from the cocoons of silkworms."
+          },
+          {
+            "id": "whm69",
+            "lesson": 3,
+            "part": "Part 7 · China: Geography and vocabulary",
+            "num": 69,
+            "q": "69. What is civil service?",
+            "choices": [
+              "Military service during a war",
+              "Working as a farmer for the king",
+              "Trading goods along the Silk Road",
+              "Government work and the people who do it, often chosen by ability or exams"
+            ],
+            "answer": 3,
+            "explain": "Civil service is government work — the officials who run the government. In China, many officials were chosen for their ability, often by exams."
+          },
+          {
+            "id": "whm70",
+            "lesson": 3,
+            "part": "Part 7 · China: Geography and vocabulary",
+            "num": 70,
+            "q": "70. What is philosophy?",
+            "choices": [
+              "The study of ideas about life, knowledge, right and wrong, and how people should live",
+              "The study of past wars",
+              "The study of how to grow crops",
+              "The study of maps and landforms"
+            ],
+            "answer": 0,
+            "explain": "Philosophy is the study of ideas about life, knowledge, right and wrong, and how people should live."
+          },
+          {
+            "id": "whm71",
+            "lesson": 3,
+            "part": "Part 8 · China: Shang and Zhou dynasties",
+            "num": 71,
+            "q": "71. Describe the Shang Dynasty's government and social structure.",
+            "choices": [
+              "The Shang were ruled by the emperor of the Qin",
+              "Shang kings ruled with the help of nobles (warlords) and armies; most people were farmers",
+              "Shang kings were elected by farmers every year",
+              "The Shang had no king; priests ruled together"
+            ],
+            "answer": 1,
+            "explain": "Shang kings ruled with the help of nobles (warlords) and armies. Society had the king and nobles at the top, and most people were farmers."
+          },
+          {
+            "id": "whm72",
+            "lesson": 3,
+            "part": "Part 8 · China: Shang and Zhou dynasties",
+            "num": 72,
+            "q": "72. What were oracle bones used for, and how were they used?",
+            "choices": [
+              "To write laws; carved and displayed in temples",
+              "To count trade goods; stacked in piles",
+              "To ask questions of the gods and ancestors; heated until they cracked, then the cracks were read",
+              "To make weapons; sharpened and polished"
+            ],
+            "answer": 2,
+            "explain": "Oracle bones were used to ask questions of the gods and ancestors. They were heated until they cracked, and the cracks were read to find the answer. Shang rulers talked to the gods this way."
+          },
+          {
+            "id": "whm73",
+            "lesson": 3,
+            "part": "Part 8 · China: Shang and Zhou dynasties",
+            "num": 73,
+            "q": "73. Why did Shang people practice ancestor worship?",
+            "choices": [
+              "They wanted to stop floods on the Yellow River",
+              "They were ordered to by the Zhou",
+              "They believed ancestors became gods who lived in the Nile",
+              "They believed their ancestors could influence events and help or harm the living"
+            ],
+            "answer": 3,
+            "explain": "Shang people believed their ancestors could influence events in the living world, so they honored them and asked them for help and advice."
+          },
+          {
+            "id": "whm74",
+            "lesson": 3,
+            "part": "Part 8 · China: Shang and Zhou dynasties",
+            "num": 74,
+            "q": "74. What metal technology was associated with the Shang?",
+            "choices": [
+              "Bronze",
+              "Gold coins",
+              "Iron",
+              "Steel"
+            ],
+            "answer": 0,
+            "explain": "The Shang were known for bronze. They made bronze weapons and vessels, some of the finest bronze artifacts ever made."
+          },
+          {
+            "id": "whm75",
+            "lesson": 3,
+            "part": "Part 8 · China: Shang and Zhou dynasties",
+            "num": 75,
+            "q": "75. Name one Shang achievement and explain why the dynasty fell.",
+            "choices": [
+              "Built the Great Wall; invaders from Rome",
+              "Bronze work and writing; the Shang lost the people's support because the kings were cruel and lived in luxury",
+              "Invented paper; a flood destroyed the capital",
+              "Unified China; harsh laws"
+            ],
+            "answer": 1,
+            "explain": "Shang achievements include fine bronze work and the first Chinese writing. The dynasty fell when Shang kings lost the people's support because they lived in luxury and treated people cruelly; the Zhou overthrew them."
+          },
+          {
+            "id": "whm76",
+            "lesson": 3,
+            "part": "Part 8 · China: Shang and Zhou dynasties",
+            "num": 76,
+            "q": "76. What was the Mandate of Heaven, and how did the Zhou use it?",
+            "choices": [
+              "A list of laws; to punish criminals",
+              "A religious festival; to honor ancestors",
+              "The belief that Heaven gave a ruler the right to rule; the Zhou used it to explain why they overthrew the Shang",
+              "A trade agreement; to tax merchants"
+            ],
+            "answer": 2,
+            "explain": "The Mandate of Heaven was the belief that Heaven gave a ruler the right to rule. The Zhou used it to explain why they had the right to overthrow the Shang, and said an unjust ruler could lose the mandate."
+          },
+          {
+            "id": "whm77",
+            "lesson": 3,
+            "part": "Part 8 · China: Shang and Zhou dynasties",
+            "num": 77,
+            "q": "77. What is the dynastic cycle?",
+            "choices": [
+              "The cycle of floods on the Yellow River",
+              "The yearly farming calendar",
+              "The order of kings within one family",
+              "The pattern of dynasties rising, ruling, declining and being replaced by a new dynasty"
+            ],
+            "answer": 3,
+            "explain": "The dynastic cycle is the pattern in which a dynasty rises and rules well, then declines and loses the Mandate of Heaven, and is replaced by a new dynasty."
+          },
+          {
+            "id": "whm78",
+            "lesson": 3,
+            "part": "Part 8 · China: Shang and Zhou dynasties",
+            "num": 78,
+            "q": "78. What was feudalism?",
+            "choices": [
+              "A system in which kings gave land to nobles in exchange for loyalty and military service",
+              "A system of trading goods without money",
+              "A government run by priests",
+              "Choosing officials by exams"
+            ],
+            "answer": 0,
+            "explain": "Feudalism was a system in which Zhou kings gave control of land to nobles in exchange for loyalty and military support."
+          },
+          {
+            "id": "whm79",
+            "lesson": 3,
+            "part": "Part 9 · China: Zhou, philosophies and Qin",
+            "num": 79,
+            "q": "79. What metal technology was associated with the Zhou?",
+            "choices": [
+              "Copper only",
+              "Iron",
+              "Steel",
+              "Bronze"
+            ],
+            "answer": 1,
+            "explain": "Iron technology was associated with the Zhou. Iron tools and weapons became common during the Zhou Dynasty."
+          },
+          {
+            "id": "whm80",
+            "lesson": 3,
+            "part": "Part 9 · China: Zhou, philosophies and Qin",
+            "num": 80,
+            "q": "80. What happened during the Warring States Period, and how did the Zhou end?",
+            "choices": [
+              "Egypt invaded China",
+              "China was peaceful and united under one king",
+              "Rival states fought for land and power, and the Zhou ended when the Qin conquered the other states",
+              "The Shang returned to power"
+            ],
+            "answer": 2,
+            "explain": "During the Warring States Period, rival states fought for land and power. The Zhou ended when the Qin conquered the rival states and unified China."
+          },
+          {
+            "id": "whm81",
+            "lesson": 3,
+            "part": "Part 9 · China: Zhou, philosophies and Qin",
+            "num": 81,
+            "q": "81. Which philosophy emphasized moral obligations and doing the right thing?",
+            "choices": [
+              "Legalism",
+              "Daoism",
+              "Buddhism",
+              "Confucianism"
+            ],
+            "answer": 3,
+            "explain": "Confucianism emphasized moral obligations, respect and doing the right thing."
+          },
+          {
+            "id": "whm82",
+            "lesson": 3,
+            "part": "Part 9 · China: Zhou, philosophies and Qin",
+            "num": 82,
+            "q": "82. Who taught Confucianism, and what is filial piety?",
+            "choices": [
+              "Confucius; respect and duty toward one's parents and elders",
+              "Hanfeizi; obeying strict laws",
+              "Qin Shi Huang; loyalty to the emperor only",
+              "Laozi; living in harmony with nature"
+            ],
+            "answer": 0,
+            "explain": "Confucius taught Confucianism. Filial piety is respect and duty toward one's parents and elders."
+          },
+          {
+            "id": "whm83",
+            "lesson": 3,
+            "part": "Part 9 · China: Zhou, philosophies and Qin",
+            "num": 83,
+            "q": "83. Which philosophy is known as the Way, and who was associated with it?",
+            "choices": [
+              "Buddhism; Siddhartha",
+              "Daoism; Laozi",
+              "Legalism; Hanfeizi",
+              "Confucianism; Confucius"
+            ],
+            "answer": 1,
+            "explain": "Daoism is known as the Way (the Dao). Laozi is associated with it."
+          },
+          {
+            "id": "whm84",
+            "lesson": 3,
+            "part": "Part 9 · China: Zhou, philosophies and Qin",
+            "num": 84,
+            "q": "84. What relationship with nature did Daoism emphasize?",
+            "choices": [
+              "Controlling nature with dams and walls",
+              "Ignoring nature completely",
+              "Living in harmony with nature",
+              "Worshipping nature gods with sacrifices"
+            ],
+            "answer": 2,
+            "explain": "Daoism emphasized living simply and in harmony with nature and the Dao."
+          },
+          {
+            "id": "whm85",
+            "lesson": 3,
+            "part": "Part 9 · China: Zhou, philosophies and Qin",
+            "num": 85,
+            "q": "85. Which philosophy emphasized strict laws and punishments?",
+            "choices": [
+              "Daoism",
+              "Ancestor worship",
+              "Confucianism",
+              "Legalism"
+            ],
+            "answer": 3,
+            "explain": "Legalism emphasized strict laws and harsh punishments to keep order."
+          },
+          {
+            "id": "whm86",
+            "lesson": 3,
+            "part": "Part 9 · China: Zhou, philosophies and Qin",
+            "num": 86,
+            "q": "86. Who was the first ruler to unify China as an empire?",
+            "choices": [
+              "Qin Shi Huang",
+              "Emperor Wu",
+              "Liu Bang",
+              "Confucius"
+            ],
+            "answer": 0,
+            "explain": "Qin Shi Huang was the first ruler to unify China as an empire, in 221 BCE."
+          },
+          {
+            "id": "whm87",
+            "lesson": 3,
+            "part": "Part 9 · China: Zhou, philosophies and Qin",
+            "num": 87,
+            "q": "87. What does a centralized government mean?",
+            "choices": [
+              "Each region rules itself with no leader",
+              "Power is held by one central authority, such as an emperor, who controls the whole country",
+              "Nobles each control their own land",
+              "The people vote for their leaders"
+            ],
+            "answer": 1,
+            "explain": "A centralized government means power is held by one central authority, like an emperor, who controls the whole country, often through appointed officials."
+          },
+          {
+            "id": "whm88",
+            "lesson": 3,
+            "part": "Part 9 · China: Zhou, philosophies and Qin",
+            "num": 88,
+            "q": "88. Name two things the Qin standardized.",
+            "choices": [
+              "Silk and rice",
+              "Oracle bones and bronze",
+              "Writing and money (also weights and measures)",
+              "Religion and philosophy"
+            ],
+            "answer": 2,
+            "explain": "The Qin standardized writing and money, as well as weights and measures, across the empire."
+          },
+          {
+            "id": "whm89",
+            "lesson": 3,
+            "part": "Part 10 · China: Qin, Han and the Silk Road",
+            "num": 89,
+            "q": "89. Why did Qin Shi Huang link earlier walls?",
+            "choices": [
+              "To keep the Yellow River from flooding",
+              "To mark the borders of farmland",
+              "To help traders travel to Egypt",
+              "To defend China from invaders from the north"
+            ],
+            "answer": 3,
+            "explain": "Qin Shi Huang linked earlier walls to defend China from invaders from the north. This became the start of the Great Wall."
+          },
+          {
+            "id": "whm90",
+            "lesson": 3,
+            "part": "Part 10 · China: Qin, Han and the Silk Road",
+            "num": 90,
+            "q": "90. What was the Terracotta Army and why was it buried?",
+            "choices": [
+              "Thousands of clay soldiers buried to protect the first emperor in the afterlife",
+              "Wooden ships buried to protect trade",
+              "Bronze statues buried as gifts to the gods",
+              "Stone tablets buried to record laws"
+            ],
+            "answer": 0,
+            "explain": "The Terracotta Army was thousands of life-sized clay soldiers. It was buried near Qin Shi Huang's tomb to protect him in the afterlife."
+          },
+          {
+            "id": "whm91",
+            "lesson": 3,
+            "part": "Part 10 · China: Qin, Han and the Silk Road",
+            "num": 91,
+            "q": "91. What controversial action involving books occurred under Qin rule?",
+            "choices": [
+              "Books were traded along the Silk Road",
+              "Books that disagreed with Qin ideas were burned",
+              "Books were written on oracle bones",
+              "Books were copied and given to every family"
+            ],
+            "answer": 1,
+            "explain": "Under Qin rule, books that disagreed with the emperor's ideas were burned, and some scholars were punished."
+          },
+          {
+            "id": "whm92",
+            "lesson": 3,
+            "part": "Part 10 · China: Qin, Han and the Silk Road",
+            "num": 92,
+            "q": "92. Explain one achievement and one weakness or cause of the fall of the Qin.",
+            "choices": [
+              "Achievement: spread Confucianism; weakness: too many schools",
+              "Achievement: invented paper; weakness: floods",
+              "Achievement: unified China; weakness: harsh rule and heavy demands that led to rebellions",
+              "Achievement: built the Silk Road; weakness: weak armies"
+            ],
+            "answer": 2,
+            "explain": "The Qin unified China (an achievement). Harsh rule, strict laws and heavy demands for labor caused resentment and rebellions that helped bring down the dynasty."
+          },
+          {
+            "id": "whm93",
+            "lesson": 3,
+            "part": "Part 10 · China: Qin, Han and the Silk Road",
+            "num": 93,
+            "q": "93. Name the two Han rulers listed in the guide.",
+            "choices": [
+              "Qin Shi Huang and Confucius",
+              "Laozi and Hanfeizi",
+              "Wen Wang and the Son of Heaven",
+              "Liu Bang (Gaozu) and Emperor Wu"
+            ],
+            "answer": 3,
+            "explain": "The two Han rulers are Liu Bang (Emperor Gaozu), who founded the Han Dynasty, and Emperor Wu, under whom the Han expanded."
+          },
+          {
+            "id": "whm94",
+            "lesson": 3,
+            "part": "Part 10 · China: Qin, Han and the Silk Road",
+            "num": 94,
+            "q": "94. Which philosophy influenced Han government?",
+            "choices": [
+              "Confucianism",
+              "Daoism",
+              "Polytheism",
+              "Legalism"
+            ],
+            "answer": 0,
+            "explain": "Confucianism influenced Han government. Confucian ideas and education became important for people preparing for government service."
+          },
+          {
+            "id": "whm95",
+            "lesson": 3,
+            "part": "Part 10 · China: Qin, Han and the Silk Road",
+            "num": 95,
+            "q": "95. Why is the Han called a Golden Age?",
+            "choices": [
+              "It conquered Egypt",
+              "It was a time of peace, prosperity, learning and great achievements and inventions",
+              "It lasted only a few years",
+              "It had no wars because it had no army"
+            ],
+            "answer": 1,
+            "explain": "The Han is called a Golden Age because it was a time of peace, prosperity, learning, and great achievements and inventions."
+          },
+          {
+            "id": "whm96",
+            "lesson": 3,
+            "part": "Part 10 · China: Qin, Han and the Silk Road",
+            "num": 96,
+            "q": "96. Name a Han invention or achievement and a cause of its fall.",
+            "choices": [
+              "Iron tools; floods",
+              "The Great Wall; book burning",
+              "Papermaking improved; rebellions and struggles for power weakened the government",
+              "Terracotta Army; harsh laws"
+            ],
+            "answer": 2,
+            "explain": "During the Han, papermaking improved. The dynasty fell as rebellions and struggles for power weakened the government."
+          },
+          {
+            "id": "whm97",
+            "lesson": 3,
+            "part": "Part 10 · China: Qin, Han and the Silk Road",
+            "num": 97,
+            "q": "97. What was the Silk Road?",
+            "choices": [
+              "A river used to carry silk to the ocean",
+              "A wall built to stop invaders",
+              "A single paved road inside China",
+              "A network of trade routes connecting China with Central Asia and lands farther west"
+            ],
+            "answer": 3,
+            "explain": "The Silk Road was a network of trade routes connecting China with Central Asia and lands farther west. Merchants carried goods like silk, and ideas spread along it too."
+          },
+          {
+            "id": "whm98",
+            "lesson": 3,
+            "part": "Part 10 · China: Qin, Han and the Silk Road",
+            "num": 98,
+            "q": "98. What is cultural diffusion?",
+            "choices": [
+              "The spread of ideas, goods and customs from one culture to another",
+              "Trading goods without money",
+              "The flooding of rivers each year",
+              "The fall of a dynasty"
+            ],
+            "answer": 0,
+            "explain": "Cultural diffusion is the spread of ideas, goods, technologies and customs from one culture to another, as happened along the Silk Road."
+          }
+        ]
+      }
+    ]
+  },
+  {
     id: "science",
     name: "Science",
     emoji: "🔬",
