@@ -377,6 +377,14 @@
         });
         return;
       }
+      if (t.sampleSize) {
+        // Sampled test: a fresh random set of sampleSize questions from t.questions on every start / retry.
+        defs.tests.push({
+          emoji: "🎲", name: t.name, desc: t.desc || (t.sampleSize + " random questions · new every time"), bank: true,
+          build: () => shuffle(t.questions).slice(0, t.sampleSize).map(withShuffledChoices)
+        });
+        return;
+      }
       defs.tests.push({
         emoji: "📝", name: t.name, desc: t.desc || (t.questions.length + " questions"),
         build: () => (t.shuffle ? shuffle(t.questions).map(withShuffledChoices) : t.questions.slice())
